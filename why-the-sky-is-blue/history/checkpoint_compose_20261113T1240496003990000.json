@@ -1,0 +1,137 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "pipeline_type": "animated-explainer",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-11-13T12:40:49.600399+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "projects/why-the-sky-is-blue/renders/final.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1920x1080",
+          "fps": 30,
+          "duration_seconds": 30.058667,
+          "file_size_bytes": 4104850,
+          "platform_target": "youtube_landscape"
+        }
+      ],
+      "render_grammar": "explainer-data",
+      "warnings": [
+        "First render attempt failed: Remotion rejected concurrency=8 on a 4-core machine. edit_decisions.bespoke.concurrency lowered to 4 and the render re-run. No content change.",
+        "In-tool subtitle_check reports subtitles_present=false because no external SRT/VTT exists. Expected for the atelier path: captions are drawn by the composition itself and were confirmed visible by frame inspection."
+      ],
+      "verification_notes": [
+        "ffprobe: 30.06s against a 30.0s target (+0.2%, inside the +/-5% tolerance); h264 1920x1080@30; aac stereo 48kHz; 3.91 MB.",
+        "Audio verified by RMS envelope rather than transcription: faster-whisper is not installed on this machine, so the transcriber tool could not run.",
+        "Envelope confirms all five narration segments present in their intended windows (-19.8/-22.1/-21.4/-20.1/-22.5 dBFS) against -29 to -37 dBFS in the gaps between them (music bed only). Peak -13.1 dBFS, no clipping.",
+        "8 frames sampled at scene midpoints from the rendered file and visually inspected; all 8 render as designed.",
+        "Rendered entirely through Remotion in one pass - no external audio mix, no FFmpeg subtitle burn."
+      ],
+      "decision_log_ref": "projects/why-the-sky-is-blue/artifacts/decision_log.json",
+      "final_review_ref": "projects/why-the-sky-is-blue/artifacts/final_review.json",
+      "metadata": {
+        "stage": "compose",
+        "project_id": "why-the-sky-is-blue",
+        "render_runtime": "remotion",
+        "composition_mode": "atelier",
+        "composition_id": "WhyTheSkyIsBlue",
+        "cost_usd": 0.0
+      }
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "projects/why-the-sky-is-blue/renders/final.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 30.058667,
+          "resolution": "1920x1080",
+          "fps": 30,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 4104850,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 8,
+          "frame_paths": [
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0000.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0001.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0002.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0003.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0004.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0005.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0006.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0007.png"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": [
+            "Minor, not blocking: scene-5's ledger lines are right-aligned ending ~6% from the frame edge - inside action-safe but tighter than title-safe.",
+            "Minor, not blocking: scene-7's caption sits on the saturated blue aperture at ~4.2:1 contrast. Acceptable at this type size and legible in the sampled frame, but the lowest-contrast moment in the piece.",
+            "Five defects were found and fixed during the pre-compose snapshot pass, before this render: scene-1 label collisions; a black wedge in the scene-3 flood; scene-5 rays dying mid-scene; scene-6 label overlap; scene-7 pull-back inverted."
+          ]
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": [
+            "Verified by RMS envelope, not transcription - faster-whisper is not installed, so word-accuracy against the script could not be computed."
+          ]
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "explainer-data",
+          "render_runtime_used": "remotion",
+          "silent_downgrade_detected": false,
+          "runtime_swap_detected": false,
+          "issues": []
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "issues": [
+            "Captions are drawn by the atelier composition rather than burned from an external file, so the tool's file-based check reported them missing. Confirmed present by frame inspection."
+          ]
+        }
+      },
+      "issues_found": [
+        "scene-5 ledger sits close to the right edge (cosmetic)",
+        "scene-7 caption contrast on the blue aperture is the lowest in the piece (cosmetic)",
+        "narration verified by audio envelope rather than transcript (tooling gap, not an output defect)"
+      ],
+      "recommended_action": "present_to_user"
+    }
+  },
+  "style_playbook": "why-the-sky-is-blue",
+  "review": {
+    "verdict": "passed",
+    "rounds": 2,
+    "critical": [],
+    "notes": [
+      "Round 1 failed on a machine constraint (concurrency 8 > 4 cores), not on content. Fixed and re-run.",
+      "Post-render review complete: ffprobe 30.06s / 1920x1080@30 / aac stereo; 8 frames inspected; audio verified by envelope since faster-whisper is unavailable",
+      "runtime_swap_detected=false - remotion/atelier as promised at proposal",
+      "Two cosmetic notes recorded in final_review.visual_spotcheck; neither blocks delivery"
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "pipeline_type": "animated-explainer",
+  "stage": "publish",
+  "status": "completed",
+  "timestamp": "2026-11-13T13:22:42.890848+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "publish_log": {
+      "version": "1.0",
+      "entries": [
+        {
+          "platform": "local",
+          "status": "exported",
+          "export_path": "C:\\Users\\Sohar\\Documents\\OpenMontage\\projects\\why-the-sky-is-blue\\exports",
+          "timestamp": "2026-11-13T13:22:41.666755+00:00",
+          "metadata_used": {
+            "title": "The Sky Should Be Violet",
+            "description": "Violet scatters harder than blue. By rights the sky should be violet \u2014 and it never is. The missing half of the answer isn't in the atmosphere. It's in your eye.\n\nMost explanations of the blue sky stop at Rayleigh scattering: short wavelengths scatter more, blue is short, done. But violet is shorter still and scatters about 1.6x more strongly than blue. Two atmospheric facts close part of the gap \u2014 the Sun emits less violet, and some violet is absorbed high up \u2014 and neither is enough. The rest is human colour vision: the S-cone peaks around 440nm and answers violet weakly, so the signal your brain reads comes out blue.\n\nA 30-second animated explainer, drawn at honest numbers: wavelength periods at true 650/450/400 ratios, cone sensitivity peaks at S 440nm, M 545nm and L 565nm, and blue scattering 4.3x more than red.\n\nSources include The Conversation, the Met Office, NCBI's colour-vision literature and Brian Koberlein.\n\nMarkers (too short for YouTube chapters, which need three chapters of 10s or more):\n0:00 The answer you were given\n0:05 But violet is shorter\n0:12 The insufficient answers\n0:19 The rest is you\n0:27 Landing\n\nMusic: \"Drone Ambient\" by mirostar, via Pixabay (Pixabay Content Licence).\nNarration: Piper (en_US-lessac-medium), rendered locally.\n",
+            "hashtags": [
+              "#science",
+              "#physics",
+              "#optics",
+              "#explainer",
+              "#colourvision"
+            ],
+            "chapters": [
+              {
+                "start_seconds": 0,
+                "title": "The answer you were given"
+              },
+              {
+                "start_seconds": 5,
+                "title": "But violet is shorter"
+              },
+              {
+                "start_seconds": 12,
+                "title": "The insufficient answers"
+              },
+              {
+                "start_seconds": 19.5,
+                "title": "The rest is you"
+              },
+              {
+                "start_seconds": 27,
+                "title": "Landing"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "style_playbook": "why-the-sky-is-blue",
+  "review": {
+    "verdict": "passed",
+    "rounds": 2,
+    "critical": [],
+    "notes": [
+      "Gate passed under the user full-run pre-authorization logged as decision_log d-010",
+      "Re-packaged after the cosmetic re-render so the exported copy is the current video",
+      "export_bundle is local and offline - nothing was uploaded anywhere",
+      "Chapter markers written, with the caveat in the description that a 30s video cannot carry YouTube chapters",
+      "Thumbnail delivered as a concept: no image_generation provider is configured on this machine"
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}

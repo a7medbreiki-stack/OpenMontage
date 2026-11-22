@@ -1,0 +1,463 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "pipeline_type": "animated-explainer",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2026-11-13T11:51:46.460410+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "Why the sky is blue",
+      "research_date": "2026-11-13",
+      "research_summary": "The real insight is that the famous one-line answer \u2014 'blue light scatters more' \u2014 is incomplete, and every serious explainer stumbles on the same crack: if shorter wavelengths scatter more, the sky should be VIOLET, not blue. Violet scatters roughly 1.6x more strongly than blue, yet we never see a violet sky. The resolution is that the sky's color is only half physics; the other half is human biology. The Sun emits less violet than blue, some violet is absorbed high in the atmosphere, and critically our S-cones peak around 420-440nm with weak response while our L and M cones also fire on violet \u2014 so our visual system reports 'blue' from a spectrum that is physically violet-weighted and, strictly, bluish-white rather than pure blue. The gap in the content landscape is clear: the tiny-format explainers (NASA Space Place, minutephysics) give the clean Rayleigh answer and stop; the long-format channels (Veritasium, SciShow) go into the eye but cost 6-9 minutes. Nobody owns the 30-second slot that delivers the twist \u2014 scattering sets the stage, your eye picks the color. That two-beat structure (physics -> biology) is the spine this video should be built on, because it is the one thing a viewer who already 'knows' the answer does not know.",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "Why is the sky blue?",
+            "url": "https://spaceplace.nasa.gov/blue-sky/",
+            "source": "web (NASA Space Place)",
+            "angle": "Kid-facing canonical explanation",
+            "what_it_covers": "Sunlight is made of all colors; air molecules scatter blue more because it travels as shorter, smaller waves; blue gets scattered in all directions across the sky.",
+            "what_it_misses": "Never addresses the violet paradox at all. Stops at 'blue scatters more', which is the exact point where a curious viewer's real question begins.",
+            "engagement_signal": "Top-ranked result for the query; the de facto canonical answer most people land on"
+          },
+          {
+            "title": "Why the Sky ISN'T Blue",
+            "url": "https://www.youtube.com/user/veritasium",
+            "source": "youtube (Veritasium)",
+            "angle": "Contrarian debunk \u2014 the sky is not actually blue",
+            "what_it_covers": "Argues the sky is bluish-white rather than blue; covers the solar spectrum, Rayleigh scattering, and why violet does not win.",
+            "what_it_misses": "Runs roughly 8 minutes. The payoff is excellent but gated behind a long build \u2014 no short-form version of this argument exists.",
+            "engagement_signal": "Major science channel; the title itself is the proof that the contrarian framing travels"
+          },
+          {
+            "title": "World's Most Asked Questions: Why is the Sky Blue?",
+            "url": "https://www.youtube.com/watch?v=_Yli-yvNy-k",
+            "source": "youtube (SciShow)",
+            "angle": "Most-asked-question framing with a human-perception twist",
+            "what_it_covers": "Rayleigh scattering plus how being human \u2014 our specific eyes \u2014 affects the color we perceive.",
+            "what_it_misses": "Long-format pacing; the perception beat arrives late rather than being the hook.",
+            "engagement_signal": "Part of SciShow's 'World's Most Asked Questions' series \u2014 confirms the query's enormous search demand"
+          },
+          {
+            "title": "Why is the Sun Yellow and the Sky Blue?",
+            "url": "https://www.youtube.com/user/minutephysics",
+            "source": "youtube (minutephysics)",
+            "angle": "Sub-2-minute whiteboard sketch explainer",
+            "what_it_covers": "Scattering of sunlight makes the sky look blue and the Sun look yellow; hand-drawn stick-figure style with sparse color accents.",
+            "what_it_misses": "Visually deliberately crude (stick figures, minimal detail) \u2014 leaves room for a version where the visuals themselves carry the physics.",
+            "engagement_signal": "One of the highest-profile short science explainers on the topic"
+          },
+          {
+            "title": "Why is the sky blue? The answer is more complex than you might think",
+            "url": "https://www.sciencealert.com/why-is-the-sky-blue-the-answer-is-more-complex-than-you-might-think",
+            "source": "blog (ScienceAlert)",
+            "angle": "Text long-read \u2014 'the simple answer is wrong'",
+            "what_it_covers": "Full treatment including the violet problem and eye sensitivity.",
+            "what_it_misses": "Text only. No visual treatment of the scattering mechanism, which is the part that genuinely needs animation.",
+            "engagement_signal": "High-traffic science site; headline confirms 'it's more complex' is the commercially proven angle"
+          },
+          {
+            "title": "Why is the sky blue?",
+            "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+            "source": "web (Royal Museums Greenwich)",
+            "angle": "Institutional myth-busting",
+            "what_it_covers": "Explicitly debunks the ocean-reflection myth; attributes the blue to atmospheric scattering.",
+            "what_it_misses": "Static text and stills; no motion treatment of the mechanism.",
+            "engagement_signal": "Authoritative institution page ranking on page one"
+          }
+        ],
+        "saturated_angles": [
+          "The plain Rayleigh recap: 'sunlight is many colors, blue scatters most, done' \u2014 NASA, Met Office, Live Science, Scientific American and a hundred blogs all occupy this identically",
+          "The ocean-reflection myth-bust as the main event \u2014 RMG, Big Think, Live Science have all run it; it is a 5-second aside now, not a video premise",
+          "'Why are sunsets red' as the closing beat \u2014 present in essentially every existing explainer",
+          "Kid-facing ELI5 framing with cartoon sun characters \u2014 NASA Space Place and Scout Life own this register"
+        ],
+        "underserved_gaps": [
+          "NO short-form (sub-60s) video delivers the violet paradox and its resolution. It is either omitted entirely (short explainers) or buried 4+ minutes deep (long explainers).",
+          "The biology half of the answer \u2014 that your cones, not just the air, decide the sky is blue \u2014 is almost never given equal billing with the physics half.",
+          "Nobody visualizes the actual asymmetry: violet scatters MORE than blue, yet loses. The competition between violet and blue is a perfect animation subject and is always described in words rather than shown.",
+          "The 'the sky is bluish-white, not blue' finding is Veritasium's territory in long form and nobody's in short form.",
+          "Existing visual treatments are either crude whiteboard sketches (minutephysics) or illustrated-character flat design (Kurzgesagt-like). A precise, diagrammatic motion-graphics treatment where the wavelengths themselves are the characters is unoccupied."
+        ]
+      },
+      "trending": {
+        "recent_developments": [],
+        "active_discussions": [
+          {
+            "platform": "reddit",
+            "topic_or_url": "https://www.reddit.com/r/explainlikeimfive/comments/8o4yip/",
+            "sentiment": "Confusion that survives the standard answer \u2014 people accept 'blue scatters more' and then immediately get stuck",
+            "key_quotes": [
+              "Imagine air particles acting like tiny mirrors in random directions, reflecting only blue light",
+              "If shorter wavelengths scatter more, then why don't we see a purple sky?"
+            ]
+          },
+          {
+            "platform": "physicsforums",
+            "topic_or_url": "https://www.physicsforums.com/threads/lights-properties-why-isnt-the-sky-violet.1048982/",
+            "sentiment": "Sustained technical debate \u2014 the violet question is durable enough to generate dedicated multi-page threads",
+            "key_quotes": [
+              "Human color perception is not linear in wavelength, so a violet-heavy mix looks bluer than a simple calculation would predict"
+            ]
+          }
+        ],
+        "timeliness_window": "evergreen"
+      },
+      "data_points": [
+        {
+          "claim": "Rayleigh scattering intensity scales as the inverse fourth power of wavelength (1/lambda^4), so 450nm blue light is scattered about 4.3-4.4x more strongly than 650nm red light.",
+          "source_url": "https://theconversation.com/explainer-why-is-the-sky-blue-10821",
+          "source_name": "The Conversation \u2014 Explainer: why is the sky blue?",
+          "credibility": "secondary_source",
+          "surprise_factor": "notable",
+          "usable_as": "stat_card \u2014 the single hard number the whole physics half rests on"
+        },
+        {
+          "claim": "Violet light (~400nm) is scattered roughly 1.6x more strongly than blue light (~450nm) \u2014 violet wins the scattering competition outright, yet the sky is not violet.",
+          "source_url": "https://briankoberlein.com/blog/violet-sky/",
+          "source_name": "Brian Koberlein \u2014 Violet Sky",
+          "credibility": "secondary_source",
+          "surprise_factor": "counterintuitive",
+          "usable_as": "hook \u2014 this is the contradiction the whole video turns on"
+        },
+        {
+          "claim": "Human S-cones peak near 420-440nm with comparatively weak response, and our L-cones respond to violet slightly more than our M-cones do \u2014 so the visual system reports violet-heavy skylight as blue.",
+          "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK11538/",
+          "source_name": "NCBI Bookshelf \u2014 Neuroscience, cone spectral sensitivity",
+          "credibility": "primary_source",
+          "surprise_factor": "surprising",
+          "usable_as": "script_anchor \u2014 the biology half of the resolution"
+        },
+        {
+          "claim": "The scattering is done by nitrogen and oxygen molecules themselves, not by dust. There are on the order of a thousand trillion times more gas molecules than dust particles, and scattering off dust is not Rayleigh scattering at all \u2014 it desaturates the blue toward milky white.",
+          "source_url": "https://atoptics.co.uk/blog/why-is-the-sky-blue/",
+          "source_name": "Atmospheric Optics \u2014 Why is the Sky Blue?",
+          "credibility": "primary_source",
+          "surprise_factor": "surprising",
+          "usable_as": "script_anchor \u2014 corrects the Tyndall/dust mix-up in one line"
+        },
+        {
+          "claim": "Looking at the horizon, your sightline crosses roughly 10x or more the air path of looking straight up, so light is scattered repeatedly until red and green build up to match blue \u2014 which is why the sky is palest near the horizon and deepest overhead.",
+          "source_url": "https://atoptics.co.uk/blog/why-is-the-sky-blue/",
+          "source_name": "Atmospheric Optics \u2014 Why is the Sky Blue?",
+          "credibility": "primary_source",
+          "surprise_factor": "notable",
+          "usable_as": "closing_punch \u2014 a visible everyday proof the viewer can check tomorrow"
+        },
+        {
+          "claim": "The sky is not a pure saturated blue but bluish-white, and near the horizon reads as a lighter cyan \u2014 the saturated blue of illustration is a convention, not a measurement.",
+          "source_url": "https://bigthink.com/starts-with-a-bang/why-the-sky-is-blue-according-to-science/",
+          "source_name": "Big Think \u2014 Starts With A Bang",
+          "credibility": "secondary_source",
+          "surprise_factor": "counterintuitive",
+          "usable_as": "closing_punch"
+        },
+        {
+          "claim": "Mars inverts the whole arrangement: iron-rich dust makes its daytime sky butterscotch and its SUNSETS blue \u2014 the opposite of Earth \u2014 because Mie scattering from dust dominates over the thin atmosphere's weak Rayleigh scattering.",
+          "source_url": "https://www.scienceabc.com/nature/universe/why-do-sunsets-on-mars-look-blue.html",
+          "source_name": "ScienceABC \u2014 Why do sunsets on Mars look blue?",
+          "credibility": "secondary_source",
+          "surprise_factor": "counterintuitive",
+          "usable_as": "closing_punch \u2014 proves the color is a property of the air, not of the sky"
+        },
+        {
+          "claim": "Tyndall observed the scattering effect in 1869; Lord Rayleigh supplied the quantitative wavelength-dependent explanation in 1871 \u2014 and the Tyndall effect (particles near the wavelength's size) is routinely and incorrectly cited as the cause of the blue sky.",
+          "source_url": "https://www.britannica.com/science/Tyndall-effect",
+          "source_name": "Britannica \u2014 Tyndall effect",
+          "credibility": "secondary_source",
+          "surprise_factor": "notable",
+          "usable_as": "script_anchor"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "If shorter wavelengths scatter more, why isn't the sky purple/violet? (the dominant unresolved follow-up across Reddit, PhysicsForums and Straight Dope)",
+          "Does the sky look blue because it reflects the ocean?",
+          "Why is the sky red at sunset if it's blue during the day?",
+          "Why is the sky black in space / on the Moon if the Sun is still shining?",
+          "Why is the sky paler near the horizon and darker straight overhead?",
+          "Is it the dust in the air that makes the sky blue?",
+          "What color is the sky actually, if not blue?"
+        ],
+        "misconceptions": [
+          {
+            "myth": "The sky is blue because it reflects the blue of the ocean.",
+            "reality": "Scattering by air molecules causes it. Landlocked deserts thousands of miles from any ocean have the same blue sky. The ocean is blue largely because water absorbs long wavelengths \u2014 a separate mechanism.",
+            "source": "Royal Museums Greenwich; Live Science"
+          },
+          {
+            "myth": "Dust and particles in the air scatter the light that makes the sky blue (the Tyndall effect).",
+            "reality": "Nitrogen and oxygen molecules themselves do it, and they outnumber dust particles by a factor on the order of 10^15. Dust does the opposite \u2014 it washes the blue toward milky white.",
+            "source": "Atmospheric Optics; Wikipedia Rayleigh scattering"
+          },
+          {
+            "myth": "'Blue scatters the most' is the complete answer.",
+            "reality": "Violet scatters more than blue and still loses. The Sun emits less violet, some is absorbed, and our cones respond weakly to it \u2014 the color is decided jointly by the atmosphere and the eye.",
+            "source": "Brian Koberlein; Met Office; ScienceAlert"
+          },
+          {
+            "myth": "The sky is a pure saturated blue.",
+            "reality": "It is bluish-white, and cyan-ish near the horizon. The saturated blue is an artistic convention.",
+            "source": "Veritasium; Big Think"
+          }
+        ],
+        "knowledge_level": "Near-universal surface familiarity, near-zero depth. Essentially every adult has heard 'light scatters' and can produce the phrase 'the sky is blue because of scattering' \u2014 so the video earns nothing by delivering it. What almost nobody has is the violet paradox and its resolution. This is the rare topic where the audience's confidence is high and their actual understanding is one question deep, which means the hook must immediately threaten the answer they already hold rather than confirm it.",
+        "pain_points": [
+          "Being given an explanation that is satisfying for about four seconds, until the obvious follow-up question breaks it",
+          "Adults needing to answer a child's question and discovering mid-sentence that they cannot actually explain it",
+          "Explanations that hide behind 'wavelength' and 'scattering' as words without ever showing what physically happens",
+          "Having to sit through 8 minutes of build-up to reach the one interesting part"
+        ]
+      },
+      "expert_voices": [
+        {
+          "name": "Lord Rayleigh (John William Strutt)",
+          "title_or_affiliation": "Physicist, Nobel laureate",
+          "position": "Published the 1871 papers quantifying skylight color and polarization, establishing the inverse-fourth-power wavelength dependence that bears his name.",
+          "source_url": "https://www.britannica.com/science/Tyndall-effect",
+          "contrarian": false
+        },
+        {
+          "name": "John Tyndall",
+          "title_or_affiliation": "Physicist, Royal Institution",
+          "position": "Observed in 1869 that light scattering off tiny particles had a faint blue tint and proposed it explained the sky \u2014 but could not explain why blue was favored. Frequently miscredited with the full explanation.",
+          "source_url": "https://www.encyclopedia.com/people/science-and-technology/physics-biographies/john-tyndall",
+          "contrarian": false
+        },
+        {
+          "name": "Derek Muller (Veritasium)",
+          "title_or_affiliation": "Science communicator, PhD in physics education research",
+          "position": "Argues directly against the premise: the sky isn't blue, it's bluish-white, and the standard explanation misleads.",
+          "source_url": "https://www.youtube.com/user/veritasium",
+          "contrarian": true
+        },
+        {
+          "name": "Brian Koberlein",
+          "title_or_affiliation": "Astrophysicist and science writer",
+          "position": "Violet is scattered most by Earth's atmosphere, but our blue cones aren't as sensitive to it, and our red cones respond to violet more than our green cones do \u2014 making the sky's color a fact about human eyes.",
+          "source_url": "https://briankoberlein.com/blog/violet-sky/",
+          "contrarian": true
+        }
+      ],
+      "angles_discovered": [
+        {
+          "name": "The Sky Should Be Violet \u2014 Here's Why It Isn't",
+          "hook": "Violet scatters more than blue. So why have you never once seen a violet sky?",
+          "type": "contrarian",
+          "why_now": "This is the single highest-value gap found in the research. It is the #1 follow-up question on Reddit ELI5, it sustains dedicated multi-page PhysicsForums threads, and NO short-form video answers it \u2014 it is either omitted (NASA, minutephysics) or buried minutes deep (Veritasium, SciShow). It attacks an answer the viewer already believes they own, which is the strongest possible opening for a topic with universal surface familiarity.",
+          "grounded_in": [
+            "data_point: violet scatters ~1.6x more strongly than blue yet never appears",
+            "data_point: S-cone peak 420-440nm with weak response; L-cones also fire on violet",
+            "audience_insight: 'why isn't the sky purple' is the dominant unresolved follow-up",
+            "landscape gap: no sub-60s treatment of the violet paradox exists"
+          ]
+        },
+        {
+          "name": "Your Eyes Decide What Color The Sky Is",
+          "hook": "The sky's color isn't a fact about the sky. It's a fact about you.",
+          "type": "narrative",
+          "why_now": "Reframes a physics question as a biology question, which is both true and almost never the headline. Grounded in cone sensitivity data and in SciShow's observation that being human shapes the perceived color \u2014 but SciShow treats it as a late aside rather than the thesis. Gives the video a genuinely memorable one-line takeaway that survives the viewer forgetting the physics.",
+          "grounded_in": [
+            "data_point: S-cone peak 420-440nm, weak violet response, L-cone violet contribution",
+            "data_point: the sky is bluish-white rather than saturated blue",
+            "audience_insight: misconception that 'blue scatters most' is the complete answer"
+          ]
+        },
+        {
+          "name": "A Collision Course: What Light Hits On The Way Down",
+          "hook": "Every color in sunlight races toward you. Only one keeps getting knocked off course.",
+          "type": "evergreen",
+          "why_now": "The purely mechanistic treatment, told as a journey. It is the most animation-native angle \u2014 the 1/lambda^4 relationship, the molecular collisions, and the path-length difference between overhead and horizon are all things motion can show and prose cannot. Grounded in the Rayleigh 4.3x figure and the 10x horizon path-length finding. Weakness: it is the closest of the four to the saturated territory.",
+          "grounded_in": [
+            "data_point: 1/lambda^4, blue scattered 4.3-4.4x more than red",
+            "data_point: horizon sightline crosses 10x+ the air path, causing multiple scattering and whitening",
+            "data_point: nitrogen and oxygen molecules do the scattering, not dust"
+          ]
+        },
+        {
+          "name": "Mars Has Blue Sunsets. Earth Doesn't.",
+          "hook": "On Mars the sky is butterscotch and the sunsets are blue \u2014 exactly backwards from here.",
+          "type": "data_driven",
+          "why_now": "Uses contrast as the teaching device: by showing a planet where the answer comes out inverted, the mechanism becomes visible rather than asserted. Grounded in the Mars Mie-vs-Rayleigh finding. Strong novelty \u2014 no explainer in the landscape scan leads with Mars. Weakness: spends its 30 seconds on a comparison, so the Earth mechanism itself gets compressed.",
+          "grounded_in": [
+            "data_point: Mars butterscotch sky, blue sunsets, Mie scattering from iron-rich dust dominating weak Rayleigh",
+            "data_point: dust desaturates blue toward white on Earth too",
+            "audience_insight: 'why is the sky black in space' is a top-5 question"
+          ]
+        },
+        {
+          "name": "Four Things You Believe About The Blue Sky That Are Wrong",
+          "hook": "It's not the ocean. It's not the dust. It's not even really blue.",
+          "type": "contrarian",
+          "why_now": "Rapid myth-bust structure, grounded in the four documented misconceptions. Highest information density per second and strong retention mechanics. Weakness: the research shows the ocean myth is already heavily covered by RMG, Big Think and Live Science, so one of its four beats is saturated, and 30 seconds across four claims leaves no room to actually explain the mechanism.",
+          "grounded_in": [
+            "audience_insight: four documented misconceptions (ocean, dust/Tyndall, 'blue scatters most', saturated blue)",
+            "data_point: gas molecules outnumber dust ~10^15 to 1",
+            "data_point: the sky is bluish-white"
+          ]
+        }
+      ],
+      "visual_references": [
+        {
+          "description": "minutephysics \u2014 hand-drawn whiteboard sketch style, stick figures and objects rapidly sketched with minimal detail, accented sparingly with scant dabs of color",
+          "url": "https://www.youtube.com/user/minutephysics",
+          "what_works": "The sparse color accenting is unusually apt for this topic: when nearly everything on screen is monochrome line work, a single wavelength rendered in color carries enormous weight. Directly reusable idea \u2014 desaturate the world, let only the light have color."
+        },
+        {
+          "description": "Kurzgesagt \u2014 saturated flat vector illustration with round shapes and bright palette, 2D flat animation combined with 3D elements, complex ideas represented by simple recurring characters",
+          "url": "https://kurzgesagt.org/youtube/",
+          "what_works": "The recurring-character device maps perfectly onto this topic: blue and violet as two competing characters racing through the atmosphere. Caution \u2014 it is the most imitated style in science animation, so adopting it wholesale guarantees the video looks like everything else."
+        },
+        {
+          "description": "Volumetric light-ray / god-ray treatment used in motion graphics to show light travelling through a medium",
+          "url": "https://www.alanzucconi.com/2017/10/10/atmospheric-scattering-1/",
+          "what_works": "Makes the invisible medium visible \u2014 the viewer sees light interacting with something rather than travelling through emptiness. The key visual problem this video must solve is that air looks like nothing; volumetric treatment is the established answer."
+        },
+        {
+          "description": "Scientific diagram convention \u2014 labelled wavelength sine waves at different frequencies travelling toward a molecule, with scatter vectors radiating outward",
+          "url": "https://scijinks.gov/blue-sky/",
+          "what_works": "Shows the actual physical asymmetry rather than asserting it. A long red wave sailing past a molecule untouched next to a short blue wave ricocheting off it communicates 1/lambda^4 instantly and without a single number."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://spaceplace.nasa.gov/blue-sky/",
+          "title": "NASA Space Place \u2014 Why is the sky blue?",
+          "used_for": "landscape, canonical explanation baseline",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://scijinks.gov/blue-sky/",
+          "title": "NOAA SciJinks \u2014 Why is the sky blue?",
+          "used_for": "landscape, visual_references",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://atoptics.co.uk/blog/why-is-the-sky-blue/",
+          "title": "Atmospheric Optics \u2014 Why is the Sky Blue?",
+          "used_for": "data_points (molecules vs dust, horizon path length, multiple scattering)",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK11538/",
+          "title": "NCBI Bookshelf \u2014 Neuroscience: cone spectral sensitivity",
+          "used_for": "data_points (S/M/L cone peaks and violet response)",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://briankoberlein.com/blog/violet-sky/",
+          "title": "Brian Koberlein \u2014 Violet Sky",
+          "used_for": "data_points (violet scatters more), expert_voices, angles_discovered",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://theconversation.com/explainer-why-is-the-sky-blue-10821",
+          "title": "The Conversation \u2014 Explainer: why is the sky blue?",
+          "used_for": "data_points (1/lambda^4, 4.3x blue vs red)",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.sciencealert.com/why-is-the-sky-blue-the-answer-is-more-complex-than-you-might-think",
+          "title": "ScienceAlert \u2014 The answer is more complex than you might think",
+          "used_for": "landscape, audience_insights (misconceptions)",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+          "title": "Royal Museums Greenwich \u2014 Why is the sky blue?",
+          "used_for": "landscape, audience_insights (ocean myth)",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://bigthink.com/starts-with-a-bang/why-the-sky-is-blue-according-to-science/",
+          "title": "Big Think \u2014 Why the sky is blue, according to science",
+          "used_for": "data_points (bluish-white, cyan horizon)",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/why-is-the-sky-blue",
+          "title": "Scientific American \u2014 Why is the sky blue?",
+          "used_for": "landscape, mechanism confirmation",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.livescience.com/planet-earth/why-is-the-sky-blue",
+          "title": "Live Science \u2014 Why is the sky blue?",
+          "used_for": "landscape, audience_insights",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.scienceabc.com/nature/universe/why-do-sunsets-on-mars-look-blue.html",
+          "title": "ScienceABC \u2014 Why do sunsets on Mars look blue?",
+          "used_for": "data_points (Mars inversion), angles_discovered",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.britannica.com/science/Tyndall-effect",
+          "title": "Britannica \u2014 Tyndall effect",
+          "used_for": "data_points (Tyndall 1869 vs Rayleigh 1871), expert_voices",
+          "reliability": "secondary"
+        },
+        {
+          "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/optical-effects/why-is-the-sky-blue",
+          "title": "Met Office \u2014 Why is the sky blue?",
+          "used_for": "data_points (less violet in sunlight, eye sensitivity)",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://www.reddit.com/r/explainlikeimfive/comments/8o4yip/",
+          "title": "r/explainlikeimfive \u2014 why is the sky blue thread",
+          "used_for": "audience_insights (common_questions, quotes)",
+          "reliability": "anecdotal"
+        },
+        {
+          "url": "https://www.physicsforums.com/threads/lights-properties-why-isnt-the-sky-violet.1048982/",
+          "title": "PhysicsForums \u2014 Why isn't the sky violet?",
+          "used_for": "audience_insights (the durable violet question)",
+          "reliability": "anecdotal"
+        },
+        {
+          "url": "https://kurzgesagt.org/youtube/",
+          "title": "Kurzgesagt \u2014 Our video process",
+          "used_for": "visual_references",
+          "reliability": "primary"
+        },
+        {
+          "url": "https://www.alanzucconi.com/2017/10/10/atmospheric-scattering-1/",
+          "title": "Alan Zucconi \u2014 Volumetric Atmospheric Scattering",
+          "used_for": "visual_references",
+          "reliability": "secondary"
+        }
+      ],
+      "metadata": {
+        "searches_executed": 15,
+        "stage": "research",
+        "pipeline": "animated-explainer",
+        "project_id": "why-the-sky-is-blue",
+        "reference_driven": false
+      }
+    }
+  },
+  "review": {
+    "verdict": "passed",
+    "rounds": 1,
+    "critical": [],
+    "suggestions": [],
+    "notes": [
+      "6 existing pieces mapped (min 3)",
+      "8 data points, all with source URLs and specific figures (min 3)",
+      "Audience questions sourced from r/explainlikeimfive and PhysicsForums with direct quotes",
+      "5 angles across 4 distinct types, each grounded_in named findings (min 3)",
+      "18 sources, 6 primary (min 5)"
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "pipeline_type": "animated-explainer",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-11-13T15:11:09.541152+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "projects/why-the-sky-is-blue/renders/final.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1920x1080",
+          "fps": 30,
+          "duration_seconds": 30.058667,
+          "file_size_bytes": 4110358,
+          "platform_target": "youtube_landscape"
+        }
+      ],
+      "render_grammar": "explainer-data",
+      "warnings": [
+        "Earlier render attempt failed on a machine constraint: Remotion rejected concurrency=8 on a 4-core machine. edit_decisions.bespoke.concurrency lowered to 4. No content change.",
+        "In-tool subtitle_check reports subtitles_present=false because no external SRT/VTT exists. Expected for the atelier path: captions are drawn by the composition itself and were confirmed visible by frame inspection."
+      ],
+      "verification_notes": [
+        "ffprobe: 30.06s against a 30.0s target (+0.2%, inside the +/-5% tolerance); h264 1920x1080@30; aac stereo 48kHz; 3.91 MB.",
+        "Audio verified by RMS envelope rather than transcription: faster-whisper is not installed on this machine, so the transcriber tool could not run.",
+        "Envelope confirms all five narration segments present in their intended windows (-19.8/-22.1/-21.4/-20.1/-22.5 dBFS) against -29 to -37 dBFS in the gaps between them (music bed only). Peak -13.1 dBFS, no clipping.",
+        "8 frames sampled at scene midpoints from the rendered file and visually inspected; all 8 render as designed.",
+        "Rendered entirely through Remotion in one pass - no external audio mix, no FFmpeg subtitle burn.",
+        "Re-rendered after two cosmetic fixes requested by the user: scene-5's ledger right edge moved from a 6% to a 10% title-safe margin, and the caption given a tight ground-coloured halo so it reads on scene 7's blue aperture. Both verified in the new render; the halo is invisible on the dark scenes, which are unchanged."
+      ],
+      "decision_log_ref": "projects/why-the-sky-is-blue/artifacts/decision_log.json",
+      "final_review_ref": "projects/why-the-sky-is-blue/artifacts/final_review.json",
+      "metadata": {
+        "stage": "compose",
+        "project_id": "why-the-sky-is-blue",
+        "render_runtime": "remotion",
+        "composition_mode": "atelier",
+        "composition_id": "WhyTheSkyIsBlue",
+        "cost_usd": 0.0
+      },
+      "render_time_seconds": 113.1
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "projects/why-the-sky-is-blue/renders/final.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 30.058667,
+          "resolution": "1920x1080",
+          "fps": 30,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 4110358,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 8,
+          "frame_paths": [
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0000.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0001.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0002.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0003.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0004.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0005.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0006.png",
+            "projects/why-the-sky-is-blue/renders/review-frames/frame_0007.png"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": [
+            "Resolved: scene-5's ledger now holds a 10% title-safe right margin (was ~6%). Verified at 19.0s in the new render.",
+            "Resolved: the caption carries a tight ground-coloured halo, so it reads cleanly on scene 7's blue aperture without a box behind it. Verified at 25.5s; the dark scenes are visually unchanged.",
+            "Five defects were found and fixed during the pre-compose snapshot pass: scene-1 label collisions; a black wedge in the scene-3 flood; scene-5 rays dying mid-scene; scene-6 label overlap; scene-7 pull-back inverted."
+          ]
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": [
+            "Verified by RMS envelope, not transcription - faster-whisper is not installed, so word-accuracy against the script could not be computed."
+          ]
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "explainer-data",
+          "render_runtime_used": "remotion",
+          "silent_downgrade_detected": false,
+          "runtime_swap_detected": false,
+          "issues": []
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "issues": [
+            "Captions are drawn by the atelier composition rather than burned from an external file, so the tool's file-based check reported them missing. Confirmed present by frame inspection."
+          ]
+        }
+      },
+      "issues_found": [
+        "narration verified by audio envelope rather than transcript (tooling gap, not an output defect)"
+      ],
+      "recommended_action": "present_to_user"
+    },
+    "render_report_vertical": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "projects/why-the-sky-is-blue/renders/final_vertical.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1920",
+          "fps": 30,
+          "duration_seconds": 30.058667,
+          "file_size_bytes": 5497044,
+          "platform_target": "tiktok"
+        }
+      ],
+      "render_grammar": "explainer-data",
+      "warnings": [
+        "This is a second delivery target, not a replacement. The approved 16:9 master at renders/final.mp4 is untouched and was not re-rendered.",
+        "Tool subtitle_check reports subtitles_present=false for the same reason as the 16:9 cut: captions are drawn by the composition, not burned from an external file."
+      ],
+      "verification_notes": [
+        "ffprobe: 30.06s, 1080x1920 @30, h264 + aac stereo, 5.24 MB.",
+        "Audio is bit-for-bit the same source set as the 16:9 cut; envelope re-measured on this render and matches exactly (-19.8/-22.1/-21.4/-20.1/-22.5 dBFS in the narration windows, -29 to -37 dBFS between them, peak -13.1 dBFS).",
+        "Re-authored rather than cropped: 8 scenes re-laid-out for 1080x1920 as composition WhyTheSkyIsBlueVertical. See decision_log d-011.",
+        "Platform safe areas honoured: captions sit at y~1540 and no primary subject crosses x>930, clear of TikTok's bottom caption strip and right action rail.",
+        "Four vertical-only layout defects found by snapshot review and fixed before delivery: a molecule dot smudging the 450nm label; scatter trees sitting too high; the leftmost absorption ray drawn through the 'upper atmosphere' label; the 'response' label crossed by the M-cone tail."
+      ],
+      "render_time_seconds": 95.9,
+      "decision_log_ref": "projects/why-the-sky-is-blue/artifacts/decision_log.json",
+      "final_review_ref": "projects/why-the-sky-is-blue/artifacts/final_review_vertical.json",
+      "metadata": {
+        "stage": "compose",
+        "project_id": "why-the-sky-is-blue",
+        "render_runtime": "remotion",
+        "composition_mode": "atelier",
+        "composition_id": "WhyTheSkyIsBlueVertical",
+        "delivery_target": "tiktok_vertical",
+        "decision_ref": "d-011",
+        "cost_usd": 0.0
+      }
+    },
+    "final_review_vertical": {
+      "version": "1.0",
+      "output_path": "projects/why-the-sky-is-blue/renders/final_vertical.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 30.058667,
+          "resolution": "1080x1920",
+          "fps": 30,
+          "has_audio": true,
+          "codec": "h264",
+          "file_size_bytes": 5497044,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 8,
+          "frame_paths": [
+            "projects/why-the-sky-is-blue/renders/review-vertical/v_2.5.png",
+            "projects/why-the-sky-is-blue/renders/review-vertical/v_6.75.png",
+            "projects/why-the-sky-is-blue/renders/review-vertical/v_10.25.png",
+            "projects/why-the-sky-is-blue/renders/review-vertical/v_14.0.png",
+            "projects/why-the-sky-is-blue/renders/review-vertical/v_19.0.png",
+            "projects/why-the-sky-is-blue/renders/review-vertical/v_22.5.png",
+            "projects/why-the-sky-is-blue/renders/review-vertical/v_25.5.png",
+            "projects/why-the-sky-is-blue/renders/review-vertical/v_28.5.png"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": [
+            "Four vertical-only defects were found in snapshot review and fixed before this render: molecule dot on the 450nm label; trees too high leaving a dead band; leftmost ray through the 'upper atmosphere' label; 'response' label crossed by the M-cone tail.",
+            "Scene 2's violet tree reaches x~890, just inside the 930 limit set for TikTok's action rail. Its outermost twigs are the only thing near that edge."
+          ]
+        },
+        "audio_spotcheck": {
+          "narration_present": true,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": [
+            "Verified by RMS envelope, not transcription - faster-whisper is not installed."
+          ]
+        },
+        "promise_preservation": {
+          "delivery_promise_honored": true,
+          "renderer_family_used": "explainer-data",
+          "render_runtime_used": "remotion",
+          "silent_downgrade_detected": false,
+          "runtime_swap_detected": false,
+          "issues": [
+            "Aspect ratio differs from the 16:9 locked at proposal. This is an additional delivery target requested by the user after the master was delivered, logged as decision d-011, not a silent change to the approved piece."
+          ]
+        },
+        "subtitle_check": {
+          "subtitles_expected": true,
+          "subtitles_present": true,
+          "issues": [
+            "Drawn by the composition rather than burned; confirmed present by frame inspection. Positioned higher than the 16:9 cut to clear the platform's own caption overlay."
+          ]
+        }
+      },
+      "issues_found": [
+        "narration verified by audio envelope rather than transcript (tooling gap, not an output defect)"
+      ],
+      "recommended_action": "present_to_user"
+    }
+  },
+  "style_playbook": "why-the-sky-is-blue",
+  "review": {
+    "verdict": "passed",
+    "rounds": 5,
+    "critical": [],
+    "notes": [
+      "16:9 master: 3 rounds (concurrency constraint, clean render, cosmetic fixes). Unchanged by the vertical work.",
+      "9:16 TikTok cut: 2 rounds. Re-authored for 1080x1920 as a sibling atelier composition, not cropped (decision d-011).",
+      "Snapshot review of the vertical found 4 layout defects, all fixed before the delivered render",
+      "Both cuts: ffprobe clean, audio envelope identical, runtime_swap_detected=false"
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}

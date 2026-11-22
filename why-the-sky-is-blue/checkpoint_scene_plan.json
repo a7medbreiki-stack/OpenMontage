@@ -1,0 +1,444 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "pipeline_type": "animated-explainer",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-11-13T12:18:35.339894+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "style_playbook": "why-the-sky-is-blue",
+      "scenes": [
+        {
+          "id": "scene-1",
+          "type": "animation",
+          "description": "THE ATMOSPHERIC CORRIDOR. Open on near-black (#0A0C10). A sparse field of small grey molecule dots fills a vertical column. Two true sine waves enter at the top and descend: red at a 650-unit period, long and lazy; blue at 450, visibly tighter. Red crosses the whole field in a straight line and exits the bottom untouched. Blue strikes a molecule mid-descent and its path breaks sideways. Honest relative periods \u2014 this is the one numerical cheat an audience feels without being able to name it. All structure in instrument grey; the only colored elements on screen are the two waves. Mechanics: Remotion interpolate() on a parametric sine path, seeded molecule positions via random('mol-field') so the field does not flicker across frames.",
+          "start_seconds": 0,
+          "end_seconds": 5.0,
+          "script_section_id": "s1",
+          "framing": "Wide vertical field. The corridor occupies the full frame height; waves enter frame-top, exit frame-bottom. Visual center is the blue wave's deflection point, placed slightly below center so the descent has room to read.",
+          "movement": "Steady downward translation at constant velocity. No camera move \u2014 the subjects move, the frame does not.",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "overlay_notes": "At 3.2s a thin tracked-wide grey label appears beside the blue deflection point: 'scatters 4.3x more than red'. Instrument-panel type, no box, no glow, no rule. Overlay only \u2014 not part of the scene's depth axis.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "static",
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Establish the physical stage and the baseline claim in one image, flat and unremarkable, so the reversal has something plain to overturn.",
+          "narrative_role": "establish_context",
+          "information_role": "Carries the familiar answer: short waves scatter, long waves don't.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "thin stroke",
+            "instrument grey",
+            "near-black ground",
+            "no fills",
+            "parametric sine"
+          ],
+          "required_assets": [
+            {
+              "type": "narration_audio",
+              "description": "Section s1 narration via piper_tts: 'Short waves scatter. Blue scatters most. That's the answer you were given.'",
+              "source": "generate"
+            },
+            {
+              "type": "bespoke_composition",
+              "description": "Hand-authored Remotion scene component: parametric dual-sine descent through a seeded molecule field with a single scatter deflection event on the blue path.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-2",
+          "type": "animation",
+          "description": "THE COMPETITOR. Primary subject changes: now two scatter-trees compete side by side, in a horizontal pairing rather than a vertical descent. A violet wave (400-unit period, visibly tighter than blue's 450) enters above the blue one. Each strikes a molecule and branches into a scatter-tree; violet's tree branches harder, wider and more often, visibly out-competing blue's, while blue's branches dim back as violet's multiply. THE CRITICAL BEAT OF THE PIECE: the asymmetry must be legible as motion and branch density, never as a number on screen. Motion principle: exaggeration plus staging \u2014 violet is given the stronger arc and the later, louder beat.",
+          "start_seconds": 5.0,
+          "end_seconds": 8.5,
+          "script_section_id": "s2",
+          "framing": "Paired medium shot, two trees sharing the frame left and right of a weak vertical axis. Scale pulled in from scene-1 \u2014 molecules now read as individuals rather than a field.",
+          "movement": "Two staggered branch cascades. Violet's begins ~0.3s after blue's and overtakes it, so the eye reads the overtake rather than a simultaneous bloom.",
+          "transition_in": "crossfade",
+          "transition_out": "cut",
+          "overlay_notes": "None. This beat carries no type at all \u2014 the only scene in the piece with a bare frame, so the branch asymmetry has nothing to compete with.",
+          "shot_language": {
+            "shot_size": "medium",
+            "camera_movement": "static",
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Show, as pure motion, that violet beats blue at the very thing the previous scene credited blue with.",
+          "narrative_role": "build_tension",
+          "information_role": "Violet is shorter than blue and scatters harder \u2014 the contradiction, demonstrated rather than asserted.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "branching",
+            "scatter-tree",
+            "staggered cascade",
+            "bare frame",
+            "true spectral hue"
+          ],
+          "required_assets": [
+            {
+              "type": "narration_audio",
+              "description": "Section s2 narration via piper_tts: 'But violet is shorter than blue. It scatters harder. By rights, the sky should be violet.' \u2014 THIS IS THE SAMPLE SECTION; approve the voice on this before batch synthesis.",
+              "source": "generate"
+            },
+            {
+              "type": "bespoke_composition",
+              "description": "Hand-authored Remotion scene: two recursive scatter-tree generators with staggered spring timing and divergent branch factors; violet branch factor strictly greater than blue's.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-3",
+          "type": "animation",
+          "description": "THE VIOLET VERDICT \u2014 SIGNATURE DEVICE, USED ONCE IN THE PIECE. The frame floods violet (true ~400nm hue), edge to edge. Molecules and structure survive only as grey silhouettes against it. Then it simply holds, still and silent, for roughly 0.9s \u2014 the only genuine stillness in thirty seconds, and the only full-frame color. This is the physics' verdict rendered as an assertion, shown immediately before it gets contradicted. Its scarcity is what gives it weight; it must not reappear anywhere later in the piece.",
+          "start_seconds": 8.5,
+          "end_seconds": 12.0,
+          "script_section_id": "s2",
+          "framing": "Full-frame color field. No focal point, no hierarchy \u2014 deliberately the flattest composition in the video, immediately after its busiest.",
+          "movement": "Rapid flood-in (~0.35s, ease-out), then a held still. Slow-in/slow-out applied hard: the arrival is fast, the hold is absolute.",
+          "transition_in": "cut",
+          "transition_out": "crossfade",
+          "overlay_notes": "None during the flood. The held silence is the point; type would break it.",
+          "shot_language": {
+            "shot_size": "extreme_wide",
+            "camera_movement": "static",
+            "lighting_key": "silhouette",
+            "depth_of_field": "deep",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Let the wrong answer fully occupy the screen, so that overturning it costs something.",
+          "narrative_role": "deliver_payload",
+          "information_role": "By rights, the sky should be violet \u2014 stated visually and without hedging.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "full-frame flood",
+            "silhouette",
+            "stillness",
+            "single hue",
+            "scarcity"
+          ],
+          "required_assets": [
+            {
+              "type": "bespoke_composition",
+              "description": "Hand-authored Remotion scene: full-frame violet flood with molecule silhouette mask and a held still. No narration of its own \u2014 s2's audio tail runs under it.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-4",
+          "type": "diagram",
+          "description": "THE SOLAR EMISSION CURVE. Hard change of scene family: from light-in-air to instrument panel. A horizontal wavelength axis draws itself left to right in instrument grey, and the Sun's emission curve rises over it. The violet end sits measurably lower than the blue end; a thin grey tick and bracket mark the deficit. Nothing moves except the line drawing itself and the bracket landing. This is the first of the two insufficient answers, presented as evidence on a panel rather than as an event in the sky. Mechanics: a single SVG path with a draw-on reveal (strokeDasharray interpolation), not a stock chart component.",
+          "start_seconds": 12.0,
+          "end_seconds": 16.0,
+          "script_section_id": "s3",
+          "framing": "Horizontal instrument panel, axis on the lower third, curve occupying the middle band. Visual center is the violet-end deficit, sitting left of frame center.",
+          "movement": "Left-to-right line draw (~1.6s), then the bracket and tick land with a short settle.",
+          "transition_in": "crossfade",
+          "transition_out": "cut",
+          "overlay_notes": "Axis end-labels only, in grey: 'violet' at left, 'red' at right. No title, no legend.",
+          "shot_language": {
+            "shot_size": "medium_wide",
+            "camera_movement": "static",
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "neutral"
+          },
+          "shot_intent": "Change register from phenomenon to measurement, so the explanation feels like it is being audited.",
+          "narrative_role": "evidence",
+          "information_role": "The Sun emits less violet than blue \u2014 true, and not enough.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "draw-on line",
+            "axis",
+            "bracket",
+            "instrument panel",
+            "measurement"
+          ],
+          "required_assets": [
+            {
+              "type": "narration_audio",
+              "description": "Section s3 narration via piper_tts: 'It never is. The Sun emits less violet, and some gets absorbed high up. Still not enough.'",
+              "source": "generate"
+            },
+            {
+              "type": "bespoke_composition",
+              "description": "Hand-authored Remotion scene: hand-plotted solar emission curve as an SVG path with strokeDasharray draw-on, plus axis and deficit bracket. Explicitly NOT the stock line_chart component.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-5",
+          "type": "diagram",
+          "description": "THE LEDGER. Primary subject is type, not geometry \u2014 the only typographic beat before the landing. At frame top, a thin absorption band across the upper air column catches a fraction of the incoming violet rays, which fade out mid-descent rather than reaching the bottom. At frame edge, two short grey ledger lines stack up \u2014 'less violet emitted' and 'some absorbed' \u2014 and then both strike through. The strike-throughs ARE the visual of 'still not enough'; the narration never explains them. Motion principle: anticipation \u2014 the lines hold for a beat before the strike lands.",
+          "start_seconds": 16.0,
+          "end_seconds": 19.5,
+          "script_section_id": "s3",
+          "framing": "Split attention by design: absorption band in the top sixth, ledger type at right edge, large empty near-black between them. The emptiness is the composition.",
+          "movement": "Violet rays fade mid-path; ledger lines rise in sequence, hold, then two strike-through rules sweep left-to-right.",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "overlay_notes": "The ledger lines are diegetic to this scene, not overlays \u2014 they are its primary subject. No additional overlays.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "static",
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Dispose of the two partial answers visibly, so the viewer feels the account is still short before the real answer arrives.",
+          "narrative_role": "evidence",
+          "information_role": "Both atmospheric explanations are accounted for and both are insufficient.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "strike-through",
+            "ledger",
+            "absorption band",
+            "negative space",
+            "tracked-wide type"
+          ],
+          "required_assets": [
+            {
+              "type": "bespoke_composition",
+              "description": "Hand-authored Remotion scene: upper-atmosphere absorption band with ray fade-out, plus sequenced ledger type and two strike-through rule sweeps.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-6",
+          "type": "diagram",
+          "description": "INSIDE THE EYE. The hard cut and the single deliberate break between the piece's two scene families \u2014 from atmosphere to biological interior. Three cone-response curves draw themselves over a grey axis at honest peaks: S ~440nm, M ~545nm, L ~565nm. Violet-wavelength light arrives at the S curve and its response reads visibly, measurably small \u2014 the smallest marked quantity in the video, and the answer to the question the whole piece has been holding open. Numbers sourced from the research brief's NCBI data point, not eyeballed.",
+          "start_seconds": 19.5,
+          "end_seconds": 24.0,
+          "script_section_id": "s4",
+          "framing": "Medium-close on the three curves, filling the central band. Tighter than any preceding scene \u2014 the piece has moved from a sky-sized subject to an eye-sized one.",
+          "movement": "Three curves draw in staggered sequence (S, M, L), then a violet marker drops onto the S curve and a short grey measure-line reads off its small height.",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "overlay_notes": "Three grey curve labels at their peaks: 'S 440', 'M 545', 'L 565'. Nothing else.",
+          "shot_language": {
+            "shot_size": "medium_close",
+            "camera_movement": "static",
+            "lighting_key": "low_key",
+            "depth_of_field": "medium",
+            "color_temperature": "neutral"
+          },
+          "shot_intent": "Relocate the explanation from the sky into the viewer's own body, at the exact moment the narration says 'the rest is you'.",
+          "narrative_role": "deliver_payload",
+          "information_role": "The violet-sensitive cone barely answers \u2014 the real resolution of the paradox.",
+          "hero_moment": true,
+          "texture_keywords": [
+            "response curve",
+            "staggered draw",
+            "measure-line",
+            "biological interior",
+            "honest peaks"
+          ],
+          "required_assets": [
+            {
+              "type": "narration_audio",
+              "description": "Section s4 narration via piper_tts: 'The rest is you. Three cones read that light. The violet one barely answers. Your eye says blue.'",
+              "source": "generate"
+            },
+            {
+              "type": "bespoke_composition",
+              "description": "Hand-authored Remotion scene: three hand-plotted cone-sensitivity curves (S 440 / M 545 / L 565nm) with staggered draw-on, violet input marker and response measure-line.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-7",
+          "type": "animation",
+          "description": "THE REPORT, AND THE PULL-BACK. Distinct motion register from every scene before it: this is the only camera-like move in the piece. The three cone responses converge into a single output swatch \u2014 the incoming spectrum is violet-weighted, the swatch that resolves is blue. Then a continuous pull-back out through the pupil and up to open sky, which is now blue. Same light, reported differently. Motion principle: follow-through and arc \u2014 the pull-back decelerates into the final frame rather than stopping dead.",
+          "start_seconds": 24.0,
+          "end_seconds": 27.0,
+          "script_section_id": "s4",
+          "framing": "Begins extreme-close on the swatch and ends wide on open sky \u2014 the widest change of shot size in the video, inside three seconds.",
+          "movement": "Continuous dolly-out with easing, no cuts. Swatch resolve lands at ~0.6s, pull-back runs the remaining time.",
+          "transition_in": "cut",
+          "transition_out": "crossfade",
+          "overlay_notes": "None. The move is the content.",
+          "shot_language": {
+            "shot_size": "extreme_close_up",
+            "camera_movement": "dolly_out",
+            "lens_mm": 35,
+            "lighting_key": "low_key",
+            "depth_of_field": "shallow",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "Collapse the biology and the sky into one continuous space, so the conclusion feels spatial rather than argued.",
+          "narrative_role": "resolution",
+          "information_role": "Your eye says blue \u2014 and that is the sky you have always seen.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "dolly out",
+            "convergence",
+            "output swatch",
+            "deceleration",
+            "single continuous move"
+          ],
+          "required_assets": [
+            {
+              "type": "bespoke_composition",
+              "description": "Hand-authored Remotion scene: cone-response convergence to a single resolved swatch, then an eased continuous scale/translate pull-back from pupil to open sky.",
+              "source": "generate"
+            }
+          ]
+        },
+        {
+          "id": "scene-8",
+          "type": "text_card",
+          "description": "THE LANDING. The blue sky holds, then desaturates one step toward the bluish-white the research says it actually is \u2014 a quiet final correction the narration never claims out loud, and the reason the art direction forbids a saturated sky-blue field anywhere in the piece. The title sets in instrument grey, two weights: 'The Sky Should Be Violet'. Then stop. No CTA, no sign-off, no logo. Hand-authored type treatment \u2014 explicitly not the stock text_card component.",
+          "start_seconds": 27.0,
+          "end_seconds": 30.0,
+          "script_section_id": "s5",
+          "framing": "Centered type over an open sky field, generous margins. The calmest frame in the video, by design.",
+          "movement": "A single slow desaturation step (~1.2s) and a quiet type fade-in. Nothing else moves.",
+          "transition_in": "crossfade",
+          "transition_out": "cut",
+          "overlay_notes": "Title only: 'The Sky Should Be Violet', two weights of one grotesque, tracked wide. No captions on this scene \u2014 the on-screen text differs from the spoken line, so per the captions-vs-type rule only one of them carries the words.",
+          "shot_language": {
+            "shot_size": "wide",
+            "camera_movement": "static",
+            "lighting_key": "low_key",
+            "depth_of_field": "deep",
+            "color_temperature": "cool"
+          },
+          "shot_intent": "End on the claim with a visual admission the voice never makes.",
+          "narrative_role": "resolution",
+          "information_role": "The sky's color is partly your own \u2014 and it was never saturated blue to begin with.",
+          "hero_moment": false,
+          "texture_keywords": [
+            "desaturation",
+            "bluish-white",
+            "tracked-wide title",
+            "stillness",
+            "generous margin"
+          ],
+          "required_assets": [
+            {
+              "type": "narration_audio",
+              "description": "Section s5 narration via piper_tts: 'The sky's color is partly your own.'",
+              "source": "generate"
+            },
+            {
+              "type": "bespoke_composition",
+              "description": "Hand-authored Remotion scene: one-step sky desaturation toward bluish-white plus a bespoke title treatment. NOT the stock text_card component.",
+              "source": "generate"
+            }
+          ]
+        }
+      ],
+      "metadata": {
+        "stage": "scene_plan",
+        "project_id": "why-the-sky-is-blue",
+        "composition_mode": "atelier",
+        "render_runtime": "remotion",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "scene_count": 8,
+        "signature_device": "The full-frame violet flood (scene-3). Used exactly once in the piece. Its scarcity is the source of its weight; reappearance anywhere else is a defect.",
+        "scene_distinctness_inventory": {
+          "scene-1": "the atmospheric corridor \u2014 wide vertical molecule field with two descending waves",
+          "scene-2": "competing scatter-trees \u2014 paired horizontal branching, violet out-branching blue",
+          "scene-3": "the violet flood \u2014 full-frame single-hue color field (signature device)",
+          "scene-4": "the solar emission curve \u2014 instrument panel with a draw-on SVG line",
+          "scene-5": "the ledger \u2014 typographic strike-through plus upper-atmosphere absorption band",
+          "scene-6": "the three cone-response curves \u2014 biological interior, medium-close",
+          "scene-7": "the resolved output swatch and the pull-back \u2014 the only camera move in the piece",
+          "scene-8": "the desaturating sky and the title \u2014 typographic landing",
+          "do_any_two_scenes_share_a_primary_subject": "No. Eight scenes, eight distinct primary visual subjects, across two scene families (atmospheric corridor and instrument panel) plus one deliberate break into the biological interior at scene-6.",
+          "no_hero_component_spine": "Confirmed. There is no single striking visual reused under changing text. The signature device appears in scene-3 only. Removing it from any other scene is impossible because it is not present in any other scene."
+        },
+        "variety_check": {
+          "types_used": [
+            "animation",
+            "diagram",
+            "text_card"
+          ],
+          "max_consecutive_same_type": 3,
+          "shot_size_range": "extreme_wide through extreme_close_up",
+          "camera_moves": "Exactly one (scene-7 dolly_out). Every other scene is static, which is what makes that one move land.",
+          "note": "Three scene types is the schema-vocabulary count. Under atelier mode each scene is a separately hand-authored composition, so the real variety is the eight distinct primary subjects above, not the type labels."
+        },
+        "coverage_check": {
+          "spans": "0.0s to 30.0s, contiguous, no gaps or overlaps",
+          "script_sections_covered": "s1 (scene-1), s2 (scene-2, scene-3), s3 (scene-4, scene-5), s4 (scene-6, scene-7), s5 (scene-8) \u2014 all 5 covered",
+          "enhancement_cues_addressed": "All 9 script enhancement cues map to a scene; scene-2 and scene-3 split s2's two cues, scene-4 and scene-5 split s3's two, scene-6 and scene-7 split s4's two"
+        },
+        "pacing_check": {
+          "playbook_min_hold_seconds": 2.0,
+          "playbook_max_hold_seconds": 6.0,
+          "scene_durations": [
+            5.0,
+            3.5,
+            3.5,
+            4.0,
+            3.5,
+            4.5,
+            3.0,
+            3.0
+          ],
+          "verdict": "all 8 scenes within the playbook's 2.0-6.0s hold window"
+        },
+        "transition_check": {
+          "playbook_allowed": [
+            "crossfade",
+            "cut"
+          ],
+          "used": [
+            "cut",
+            "crossfade"
+          ],
+          "verdict": "compliant \u2014 no transition outside the playbook's two permitted families"
+        },
+        "emphasis_binding": {
+          "note": "Piper cannot stress words, so the script's emphasis_words are discharged visually here.",
+          "shorter_harder": "scene-2 \u2014 violet's tighter period and denser branch cascade",
+          "violet": "scene-3 \u2014 the full-frame flood",
+          "you": "scene-6 \u2014 the hard cut into the eye",
+          "barely": "scene-6 \u2014 the measure-line reading off the S-cone's small response",
+          "your_own": "scene-8 \u2014 the desaturation step"
+        },
+        "atelier_notes": {
+          "scaffold": "python scripts/scaffold_atelier_project.py why-the-sky-is-blue",
+          "art_direction_file": "projects/why-the-sky-is-blue/art-direction.md (to be written at the assets stage)",
+          "stock_registry": "OFF-LIMITS. No imports from src/components or src/Explainer. _run_atelier_checks will fail the render if any source file imports from the stock registry.",
+          "determinism": "Molecule field and all scatter-tree branch positions must use Remotion random(seed), never Math.random(), or the field will flicker across frames.",
+          "scene_local_timing": "Drive each scene's timing from a passed durationInFrames, not useVideoConfig().durationInFrames, which returns the composition length.",
+          "audio_paths": "Narration goes in projects/why-the-sky-is-blue/public/ and is referenced via staticFile() \u2014 <Audio> rejects file:// URLs.",
+          "captions_policy": "Captions carry the narration verbatim on scenes 1-7. Scene-8 is excluded because its on-screen title differs from the spoken line; doubling them would read as amateurish."
+        }
+      }
+    }
+  },
+  "style_playbook": "why-the-sky-is-blue",
+  "review": {
+    "verdict": "passed",
+    "rounds": 1,
+    "critical": [],
+    "notes": [
+      "User approved the scene plan and pre-authorized all remaining gates (see decision_log d-010)"
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}

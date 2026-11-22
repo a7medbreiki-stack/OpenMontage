@@ -1,0 +1,246 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "pipeline_type": "animated-explainer",
+  "stage": "script",
+  "status": "awaiting_human",
+  "timestamp": "2026-11-13T12:10:07.149644+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": false,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "The Sky Should Be Violet",
+      "total_duration_seconds": 30,
+      "voice_performance": {
+        "performance_intent": "A precise explainer who has found the flaw in something you were certain about, and is showing it to you rather than scoring a point. Confident, unhurried, faintly conspiratorial. Never chipper, never 'science presenter'. Pacing profile is 'contemplative' in schema terms: 144 WPM against a 150 WPM conversational baseline, buying room for the three structural pauses.",
+        "pacing_profile": "contemplative",
+        "energy_curve": "Flat and matter-of-fact through the familiar answer (s1) so it sounds like recitation. A lift and slight slowing on the reversal (s2) \u2014 this is the turn. Brisker and more technical through the partial explanations (s3), as if clearing away insufficient answers. Slowing again into s4 as the real answer arrives. The final line (s5) is the slowest and quietest in the piece.",
+        "pause_policy": "Silence is doing structural work in three places and nowhere else: after 'that's the answer you were given' (the recitation lands, then stops), before 'the sky should be violet' (the claim needs room), and before the final line. Everywhere else the sentence-level punctuation carries it. No more than three deliberate pauses in 30 seconds \u2014 Piper's sentence_silence applies on every full stop, so over-punctuating will drag the read past the duration target.",
+        "sample_section_id": "s2",
+        "provider_notes": {
+          "piper": "Piper has no SSML, no emphasis tags and no emotion controls, so delivery must be engineered in the text itself per the voice-performance-director's offline-voice rule. Three levers only: (1) sentence splitting \u2014 every full stop triggers sentence_silence, so short sentences ARE the pacing; (2) sentence_silence, set to 0.32 as the baseline; (3) length_scale, start at 1.0 and tune to land 30s within 5%. Generate each section as its own audio segment so per-section pacing can be adjusted independently rather than re-rendering the whole track. The emphasis_words below cannot be realized by the voice \u2014 they are binding on the VISUALS instead: whatever the voice cannot stress, the animation must.",
+          "general": "Sample section s2 before batch synthesis, not s1 \u2014 s2 carries the reversal and is where a flat read would kill the piece."
+        }
+      },
+      "sections": [
+        {
+          "id": "s1",
+          "label": "Hook \u2014 the familiar answer, recited",
+          "text": "Short waves scatter. Blue scatters most. That's the answer you were given.",
+          "start_seconds": 0,
+          "end_seconds": 5,
+          "speaker_directions": "Deliberately flat and quick \u2014 this should sound like something repeated from memory, not explained. No warmth, no wonder. Full stop after 'given' and then genuine silence; the flatness is what makes the next line land.",
+          "delivery_cues": {
+            "pace": "measured",
+            "energy": "matter-of-fact, almost bored",
+            "emphasis_words": [
+              "given"
+            ],
+            "pause_after_seconds": 0.45,
+            "delivery_note": "Recitation, not explanation. The read should feel like it is finished and settled.",
+            "provider_text": "Short waves scatter. Blue scatters most. That's the answer you were given."
+          },
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Open on near-black. A red sine wave (long period, true ~650nm hue) and a blue sine wave (short period, true ~450nm hue) travel downward through a sparse field of grey molecule dots. Red passes straight through, untouched. Blue strikes a molecule and ricochets sideways. Wavelengths drawn at honest relative periods \u2014 650 vs 450 units. All structure in instrument grey; the only colored elements on screen are the two waves.",
+              "timestamp_seconds": 0.3
+            },
+            {
+              "type": "overlay",
+              "description": "Thin tracked-wide grey label appears beside the blue wave's deflection point: 'scatters 4.3x more than red'. Instrument-panel typography, no box, no glow.",
+              "timestamp_seconds": 3.2
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "research_brief.data_points[0] \u2014 Rayleigh 1/lambda^4, 450nm blue scattered 4.3-4.4x more than 650nm red (The Conversation)"
+        },
+        {
+          "id": "s2",
+          "label": "The reversal \u2014 violet should win",
+          "text": "But violet is shorter than blue. It scatters harder. By rights, the sky should be violet.",
+          "start_seconds": 5,
+          "end_seconds": 12,
+          "speaker_directions": "The turn. Lift slightly on 'But' and slow through the whole section \u2014 this is the one place the piece is allowed to sound like it is enjoying itself. Real pause before 'the sky should be violet', then deliver that clause slowly and plainly, as a statement of fact rather than a provocation.",
+          "delivery_cues": {
+            "pace": "slow",
+            "energy": "quietly conspiratorial \u2014 the flaw being pointed at",
+            "emphasis_words": [
+              "shorter",
+              "harder",
+              "violet"
+            ],
+            "pause_before_seconds": 0.2,
+            "pause_after_seconds": 0.5,
+            "delivery_note": "One delivery idea only: the reversal. Do not also try to sound surprised \u2014 let the content be the surprise.",
+            "provider_text": "But violet is shorter than blue. It scatters harder. By rights. The sky should be violet."
+          },
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "A third wave enters above the blue one \u2014 violet, true ~400nm hue, period visibly tighter than blue's. It hits a molecule and its scatter-tree branches harder and wider than blue's did, visibly out-competing it. Blue's branches dim back as violet's multiply. THE CRITICAL BEAT: the asymmetry must be legible as motion, not stated in text.",
+              "timestamp_seconds": 5.4
+            },
+            {
+              "type": "animation",
+              "description": "The whole frame floods violet \u2014 the first and only time the piece fills the screen with a single color. Molecules and structure read as grey silhouettes against it. Hold roughly 0.8s. This is the physics' verdict, shown before it is contradicted.",
+              "timestamp_seconds": 10.2
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "research_brief.data_points[1] \u2014 violet (~400nm) scatters ~1.6x more strongly than blue (~450nm) yet never appears (Koberlein)"
+        },
+        {
+          "id": "s3",
+          "label": "The insufficient answers",
+          "text": "It never is. The Sun emits less violet, and some gets absorbed high up. Still not enough.",
+          "start_seconds": 12,
+          "end_seconds": 19.5,
+          "speaker_directions": "Brisker and more clipped than s2 \u2014 these are partial answers being set aside, not dwelt on. 'It never is' lands quickly and dryly against the violet frame. No pause before 'Still not enough'; it should arrive as a dismissal, in the same breath.",
+          "delivery_cues": {
+            "pace": "brisk",
+            "energy": "clearing the table \u2014 technical, unsentimental",
+            "emphasis_words": [
+              "never",
+              "Still"
+            ],
+            "pause_after_seconds": 0.35,
+            "delivery_note": "These two facts are true but insufficient, and the read should convey that they are being counted and found short.",
+            "provider_text": "It never is. The Sun emits less violet, and some gets absorbed high up. Still not enough."
+          },
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "The violet flood drains away to near-black. A solar emission curve draws itself left-to-right in instrument grey; the violet end sits measurably lower than the blue end, and a grey tick marks the gap. Then a thin band at the top of the air column absorbs a fraction of the incoming violet rays, which fade out mid-descent.",
+              "timestamp_seconds": 12.3
+            },
+            {
+              "type": "overlay",
+              "description": "Two short grey ledger lines stack at frame edge and then both strike through: 'less violet emitted' and 'some absorbed'. The strike-throughs are the visual of 'still not enough' \u2014 no narration needed to explain them.",
+              "timestamp_seconds": 17.4
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "research_brief.data_points[2] + Met Office \u2014 the Sun emits less violet than blue and some violet is absorbed in the upper atmosphere; neither alone resolves the paradox"
+        },
+        {
+          "id": "s4",
+          "label": "The real answer \u2014 your eye",
+          "text": "The rest is you. Three cones read that light. The violet one barely answers. Your eye says blue.",
+          "start_seconds": 19.5,
+          "end_seconds": 27,
+          "speaker_directions": "Slow back down. 'The rest is you' is the pivot of the whole piece \u2014 land it plainly, with no lift, as if stating something obvious that was simply never mentioned. Then three short declarative sentences, each a beat, each allowed its full stop.",
+          "delivery_cues": {
+            "pace": "measured",
+            "energy": "settling \u2014 the answer arriving rather than being revealed",
+            "emphasis_words": [
+              "you",
+              "barely",
+              "says"
+            ],
+            "pause_before_seconds": 0.3,
+            "pause_after_seconds": 0.5,
+            "delivery_note": "'Your eye says blue' is a report being issued, not a punchline. Flat and final.",
+            "provider_text": "The rest is you. Three cones read that light. The violet one barely answers. Your eye says blue."
+          },
+          "enhancement_cues": [
+            {
+              "type": "animation",
+              "description": "Hard cut inside an eye \u2014 the single deliberate break between the piece's two scene families. Three cone-response curves draw themselves on a grey axis at honest peaks: S ~440nm, M ~545nm, L ~565nm. Violet-wavelength light arrives at the S curve and the response reads visibly, measurably small.",
+              "timestamp_seconds": 19.8
+            },
+            {
+              "type": "animation",
+              "description": "The three cone responses combine into a single output swatch. The incoming spectrum is violet-weighted; the swatch that resolves is blue. Pull back out through the pupil to the sky, now blue \u2014 the same light, reported differently.",
+              "timestamp_seconds": 24.2
+            }
+          ],
+          "pronunciation_guides": [
+            {
+              "word": "cones",
+              "phonetic": "KOHNZ"
+            }
+          ],
+          "source_ref": "research_brief.data_points[2] \u2014 S-cone peak 420-440nm with weak response, L-cones also fire on violet (NCBI); Koberlein on blue cones' lower violet sensitivity"
+        },
+        {
+          "id": "s5",
+          "label": "Landing",
+          "text": "The sky's color is partly your own.",
+          "start_seconds": 27,
+          "end_seconds": 30,
+          "speaker_directions": "The slowest and quietest line in the piece. Real pause before it. No upward inflection, no CTA, no sign-off \u2014 it ends on the claim and stops.",
+          "delivery_cues": {
+            "pace": "slow",
+            "energy": "quiet, conclusive",
+            "emphasis_words": [
+              "your own"
+            ],
+            "pause_before_seconds": 0.55,
+            "delivery_note": "Let the last three words sit. Nothing follows them.",
+            "provider_text": "The sky's color is partly your own."
+          },
+          "enhancement_cues": [
+            {
+              "type": "overlay",
+              "description": "Hold the blue sky, then let it desaturate one step toward the bluish-white the research says it actually is \u2014 a quiet final correction the narration never claims out loud. Title sets in instrument grey, two weights: 'The Sky Should Be Violet'.",
+              "timestamp_seconds": 27.4
+            }
+          ],
+          "pronunciation_guides": [],
+          "source_ref": "research_brief.data_points[5] \u2014 the sky is bluish-white rather than saturated blue (Big Think / Veritasium)"
+        }
+      ],
+      "metadata": {
+        "stage": "script",
+        "project_id": "why-the-sky-is-blue",
+        "concept_id": "c1",
+        "narrative_structure": "myth_busting",
+        "word_count": 70,
+        "word_budget": "65-75 for 30s at ~150 WPM",
+        "wpm_actual": 140,
+        "enhancement_cue_count": 9,
+        "cue_density": "one cue every 3.3s \u2014 well inside the 8-10s requirement",
+        "playbook": "why-the-sky-is-blue",
+        "tts_provider": "piper_tts",
+        "voice_id": "en_US-lessac-medium",
+        "arc": "hook (recited answer) -> reversal (violet should win) -> insufficient answers -> the eye decides -> landing",
+        "transitions": "s1->s2 'But' (reversal). s2->s3 'It never is' (contradiction of the flood). s3->s4 'Still not enough' therefore 'The rest is you'. s4->s5 restatement as takeaway. No 'and then' transitions."
+      }
+    }
+  },
+  "style_playbook": "why-the-sky-is-blue",
+  "review": {
+    "verdict": "passed",
+    "rounds": 1,
+    "critical": [],
+    "suggestions": [
+      "Piper cannot realize the emphasis_words cues; they are bound to the visuals instead and that is stated explicitly in provider_notes so the asset stage cannot silently drop them.",
+      "s2 is the designated sample section rather than s1, per the voice-performance-director rule to sample the most performance-sensitive section."
+    ],
+    "scores": {
+      "hook_power": 5,
+      "word_count_accuracy": 5,
+      "narrative_flow": 5,
+      "enhancement_density": 5,
+      "voice_performance": 4,
+      "jargon_management": 5,
+      "climax_payoff": 5,
+      "cta_relevance": 4
+    },
+    "notes": [
+      "70 words against a 65-75 band for 30s; 140 WPM overall",
+      "Timeline contiguous 0-30s with no gaps or overlaps",
+      "9 enhancement cues, one every 3.3s average, every section covered (requirement is one per 8-10s)",
+      "Every section carries >=2 concrete delivery cues; no section says only read naturally",
+      "Every factual claim carries a source_ref back to a research_brief data point - no invented statistics",
+      "cta_relevance scored 4 deliberately: the piece ends on the claim with no CTA, which suits a 30s myth-buster"
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}

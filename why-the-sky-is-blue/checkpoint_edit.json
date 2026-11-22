@@ -1,0 +1,224 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "pipeline_type": "animated-explainer",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-11-13T12:34:18.303073+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "render_runtime": "remotion",
+      "renderer_family": "explainer-data",
+      "composition_mode": "atelier",
+      "cuts": [
+        {
+          "id": "cut-1",
+          "source": "bespoke-scene-1",
+          "in_seconds": 0,
+          "out_seconds": 5.0,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0.4,
+          "backgroundColor": "#0A0C10",
+          "reason": "the atmospheric corridor \u2014 wide vertical molecule field with two descending waves"
+        },
+        {
+          "id": "cut-2",
+          "source": "bespoke-scene-2",
+          "in_seconds": 5.0,
+          "out_seconds": 8.5,
+          "layer": "primary",
+          "transition_in": "crossfade",
+          "transition_out": "cut",
+          "transition_duration": 0.4,
+          "backgroundColor": "#0A0C10",
+          "reason": "competing scatter-trees \u2014 paired horizontal branching, violet out-branching blue"
+        },
+        {
+          "id": "cut-3",
+          "source": "bespoke-scene-3",
+          "in_seconds": 8.5,
+          "out_seconds": 12.0,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "crossfade",
+          "transition_duration": 0.4,
+          "backgroundColor": "#0A0C10",
+          "reason": "the violet flood \u2014 full-frame single-hue color field (signature device)"
+        },
+        {
+          "id": "cut-4",
+          "source": "bespoke-scene-4",
+          "in_seconds": 12.0,
+          "out_seconds": 16.0,
+          "layer": "primary",
+          "transition_in": "crossfade",
+          "transition_out": "cut",
+          "transition_duration": 0.4,
+          "backgroundColor": "#0A0C10",
+          "reason": "the solar emission curve \u2014 instrument panel with a draw-on SVG line"
+        },
+        {
+          "id": "cut-5",
+          "source": "bespoke-scene-5",
+          "in_seconds": 16.0,
+          "out_seconds": 19.5,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0.4,
+          "backgroundColor": "#0A0C10",
+          "reason": "the ledger \u2014 typographic strike-through plus upper-atmosphere absorption band"
+        },
+        {
+          "id": "cut-6",
+          "source": "bespoke-scene-6",
+          "in_seconds": 19.5,
+          "out_seconds": 24.0,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "cut",
+          "transition_duration": 0.4,
+          "backgroundColor": "#0A0C10",
+          "reason": "the three cone-response curves \u2014 biological interior, medium-close"
+        },
+        {
+          "id": "cut-7",
+          "source": "bespoke-scene-7",
+          "in_seconds": 24.0,
+          "out_seconds": 27.0,
+          "layer": "primary",
+          "transition_in": "cut",
+          "transition_out": "crossfade",
+          "transition_duration": 0.4,
+          "backgroundColor": "#0A0C10",
+          "reason": "the resolved output swatch and the pull-back \u2014 the only camera move in the piece"
+        },
+        {
+          "id": "cut-8",
+          "source": "bespoke-scene-8",
+          "in_seconds": 27.0,
+          "out_seconds": 30.0,
+          "layer": "primary",
+          "transition_in": "crossfade",
+          "transition_out": "cut",
+          "transition_duration": 0.4,
+          "backgroundColor": "#0A0C10",
+          "reason": "the desaturating sky and the title \u2014 typographic landing"
+        }
+      ],
+      "audio": {
+        "narration": {
+          "segments": [
+            {
+              "asset_id": "narration-s1",
+              "start_seconds": 0.0
+            },
+            {
+              "asset_id": "narration-s2",
+              "start_seconds": 5.2
+            },
+            {
+              "asset_id": "narration-s3",
+              "start_seconds": 12.0
+            },
+            {
+              "asset_id": "narration-s4",
+              "start_seconds": 19.8
+            },
+            {
+              "asset_id": "narration-s5",
+              "start_seconds": 27.4
+            }
+          ]
+        },
+        "music": {
+          "asset_id": "music-bg",
+          "volume": 0.12,
+          "fade_in_seconds": 0.8,
+          "fade_out_seconds": 1.2,
+          "ducking": {
+            "enabled": true,
+            "reduction_db": -7.6,
+            "attack_ms": 200,
+            "release_ms": 400
+          }
+        }
+      },
+      "music": {
+        "asset_id": "music-bg",
+        "volume": 0.12,
+        "ducking": true,
+        "fade_in_seconds": 0.8,
+        "fade_out_seconds": 1.2
+      },
+      "subtitles": {
+        "enabled": true,
+        "style": "sentence",
+        "font": "Inter",
+        "font_size": 31,
+        "color": "#E6E8EC",
+        "position": "bottom-center"
+      },
+      "transitions": [
+        {
+          "type": "crossfade",
+          "at_seconds": 5.0,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "crossfade",
+          "at_seconds": 12.0,
+          "duration_seconds": 0.4
+        },
+        {
+          "type": "crossfade",
+          "at_seconds": 27.0,
+          "duration_seconds": 0.4
+        }
+      ],
+      "bespoke": {
+        "entry": "projects/why-the-sky-is-blue/index.tsx",
+        "composition_id": "WhyTheSkyIsBlue",
+        "art_direction": "projects/why-the-sky-is-blue/art-direction.md",
+        "props_path": "C:\\Users\\Sohar\\Documents\\OpenMontage\\projects\\why-the-sky-is-blue\\artifacts\\props.json",
+        "public_dir": "C:\\Users\\Sohar\\Documents\\OpenMontage\\projects\\why-the-sky-is-blue\\public",
+        "crf": 18,
+        "concurrency": 8
+      },
+      "metadata": {
+        "stage": "edit",
+        "project_id": "why-the-sky-is-blue",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "fps": 30,
+        "duration_seconds": 30,
+        "narration_scheduling": "Narration is scheduled inside the composition via <Sequence from=...> + <Audio>, not volume-gated. A volume gate would leave each clip playing from frame 0 and we would hear its middle.",
+        "music_notes": "Pixabay 'Drone Ambient' by mirostar, 137s looped/trimmed to 30s. Ducks to 0.05 under every narration section, returns to 0.12 in the gaps.",
+        "subtitle_notes": "Captions carry the narration verbatim on scenes 1-2 and 4-7. Suppressed 8.5-12.0s (the scene-3 violet flood) because the approved scene_plan specifies a bare frame for the signature beat, and suppressed on scene-8 because its on-screen title differs from the spoken line (captions-vs-on-screen-text rule: one role, never both). Burned in by the composition itself, not by a post pass.",
+        "transition_resolution": "Where a scene's declared transition_in is 'crossfade' the outgoing scene is held an extra 0.4s so the two genuinely overlap; otherwise hard cut. scene-1 declared transition_out 'cut' while scene-2 declared transition_in 'crossfade' - the incoming scene's declaration wins, so 5.0s is a true crossfade rather than a dip to black. Recorded because it resolves an inconsistency in the approved scene_plan."
+      }
+    }
+  },
+  "style_playbook": "why-the-sky-is-blue",
+  "review": {
+    "verdict": "passed",
+    "rounds": 1,
+    "critical": [],
+    "notes": [
+      "render_runtime=remotion and composition_mode=atelier both match the approved proposal - no silent swap",
+      "8 cuts, timeline contiguous 0-30s",
+      "Captions suppressed during the scene-3 flood per the approved scene plan, and on scene-8 per the captions-vs-on-screen-text rule",
+      "Transition inconsistency in the approved scene_plan (scene-1 out=cut vs scene-2 in=crossfade) resolved in favour of the incoming declaration and recorded in metadata"
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}

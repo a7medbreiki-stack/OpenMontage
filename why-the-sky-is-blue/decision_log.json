@@ -1,0 +1,326 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "decisions": [
+    {
+      "decision_id": "d-001",
+      "stage": "proposal",
+      "category": "pipeline_selection",
+      "subject": "Pipeline for a 30-second animated explainer on why the sky is blue",
+      "options_considered": [
+        {
+          "option_id": "o1",
+          "label": "animated-explainer",
+          "score": 1.0,
+          "reason": "Topic-to-fully-generated explainer with research-first pre-production. Production stability. Exactly the shape of this request."
+        },
+        {
+          "option_id": "o2",
+          "label": "animation",
+          "score": 0.6,
+          "reason": "Motion-graphics-first pipeline; plausible given the code-drawn treatment.",
+          "rejected_because": "Skips the research-and-proposal pre-production phase that produced the violet-paradox angle, which is the entire creative value here."
+        },
+        {
+          "option_id": "o3",
+          "label": "cinematic",
+          "score": 0.15,
+          "reason": "Trailer and mood-led edits.",
+          "rejected_because": "The brief is explanatory, not mood-led, and cinematic treatments depend on generated footage that is not configured."
+        }
+      ],
+      "selected": "o1",
+      "reason": "The request is a topic-to-explainer with no source footage and no reference video. animated-explainer is the production-stability pipeline for exactly this, and its research stage is what surfaced the angle the piece is built on.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-002",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Creative concept for the 30-second explainer",
+      "options_considered": [
+        {
+          "option_id": "c1",
+          "label": "The Sky Should Be Violet (myth_busting)",
+          "score": 0.92,
+          "reason": "Targets the widest documented landscape gap; the only concept whose hook threatens an answer the viewer already holds; two-beat structure fits 30s without compressing either half."
+        },
+        {
+          "option_id": "c2",
+          "label": "Your Eyes Decide What Color The Sky Is (journey)",
+          "score": 0.78,
+          "reason": "Strongest single takeaway line and an inverted structure that starts in the retina. Slightly more abstract, and risks feeling like a perception essay rather than an explanation of the sky."
+        },
+        {
+          "option_id": "c3",
+          "label": "What Happens To Light On The Way Down (analogy)",
+          "score": 0.7,
+          "reason": "Most animation-native; every beat is something motion can show and prose cannot. Closest of the four to saturated territory \u2014 the mechanism explained well rather than a new claim."
+        },
+        {
+          "option_id": "c4",
+          "label": "Mars Gets Blue Sunsets. We Don't. (comparison)",
+          "score": 0.62,
+          "reason": "Highest novelty; no explainer in the landscape leads with Mars. A 30s comparison spends most of its runtime on the comparison, leaving the Earth mechanism compressed."
+        }
+      ],
+      "selected": "c1",
+      "reason": "RECOMMENDATION ONLY \u2014 awaiting user selection. On a topic where surface familiarity is near-universal and actual depth is one question deep, confirming what the viewer knows earns nothing. c1 is the only option that attacks that confidence in the first four seconds, and the violet paradox is the one genuinely unoccupied slot in short-form on this topic.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.75
+    },
+    {
+      "decision_id": "d-003",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Composition runtime for the explainer render",
+      "options_considered": [
+        {
+          "option_id": "r1",
+          "label": "Remotion (React/SVG, available)",
+          "score": 0.85,
+          "reason": "Frame-exact deterministic control, which matters for syncing precise visual beats to a tight 30-second narration track. Sole runtime supporting word-level caption burn \u2014 captions are near-essential for a short social piece and silent autoplay. The atelier path renders through it cleanly."
+        },
+        {
+          "option_id": "r2",
+          "label": "HyperFrames (HTML/CSS/GSAP, available)",
+          "score": 0.78,
+          "reason": "GSAP's DrawSVG and MotionPath plugins are purpose-built for exactly this kind of line-drawing and path-tracing animation, which is most of this piece. Tradeoffs: no word-level caption burn in Phase 1, less deterministic frame control, and the tool's own note warns that an 'available' flag does not guarantee a first-render success for a specific composition."
+        },
+        {
+          "option_id": "r3",
+          "label": "FFmpeg only (available)",
+          "score": 0.1,
+          "reason": "Always present and free.",
+          "rejected_because": "Can only pan and zoom over stills. The concept depends on drawn, animated physics; there are no stills to pan over, and no image generation is configured to produce any."
+        }
+      ],
+      "selected": "r1",
+      "reason": "RECOMMENDATION ONLY \u2014 NOT LOCKED. Per the governance contract, render_runtime is deliberately left unset in production_plan until the user picks. Remotion is recommended on two grounds specific to this brief: frame-exact narration sync across tightly-timed visual beats, and word-level caption burn, which HyperFrames does not yet support. HyperFrames is a genuine alternative whose GSAP plugin set fits the line-drawing work well, and would be the better pick if captions are dropped.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.7
+    },
+    {
+      "decision_id": "d-004",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Composition authoring mode",
+      "options_considered": [
+        {
+          "option_id": "m1",
+          "label": "Atelier (hand-authored composition)",
+          "score": 0.97,
+          "reason": "The concept needs sine waves at specified wavelengths, molecular scatter events, and cone-response curves. None exist in the stock catalog; all must be authored."
+        },
+        {
+          "option_id": "m2",
+          "label": "Templated (stock cut.type scene catalog)",
+          "score": 0.08,
+          "reason": "Fast, cheap, reliable for standard explainer beats.",
+          "rejected_because": "The catalog (text_card, stat_card, bar_chart, kpi_grid, callout, comparison, hero_title...) contains no primitive capable of drawing any of this concept's required visuals. Templated mode cannot express the brief, not merely express it worse."
+        }
+      ],
+      "selected": "m1",
+      "reason": "Atelier is a requirement here rather than a preference for hero polish. Flagged to the user that atelier costs more tokens and iteration than templated so the choice is made knowingly.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-005",
+      "stage": "proposal",
+      "category": "playbook_selection",
+      "subject": "Visual style playbook",
+      "options_considered": [
+        {
+          "option_id": "p1",
+          "label": "Custom playbook 'why-the-sky-is-blue' / instrument-optics (generated)",
+          "score": 0.93,
+          "reason": "Near-black ground, single instrument grey for all structure, saturated color reserved exclusively for light at true spectral hues. Derived from the subject: the piece is about which wavelength survives, so wavelength should be the only colored thing on screen."
+        },
+        {
+          "option_id": "p5",
+          "label": "sky-spectrum (pre-existing custom playbook in this repo)",
+          "score": 0.45,
+          "reason": "Already present at styles/custom/sky-spectrum.yaml and its identity.best_for reads 'Science explainers about light, colour and the atmosphere' \u2014 by name and stated purpose it is the closest thing in the repo to a ready-made fit for this exact brief.",
+          "rejected_because": "Its actual design contradicts the design read: #7C3AED purple as primary accent, glowing box-shadows, bouncy overshoot springs (0.8 -> 1.05 -> 1.0) and a mandatory sound effect on every transition. Purple as decoration is also actively confusing in a video whose argument hinges on violet light being a real, specific wavelength that loses to blue. Surfaced to the user as an available option since it is pre-existing repo content, not an agent invention."
+        },
+        {
+          "option_id": "p2",
+          "label": "flat-motion-graphics",
+          "score": 0.5,
+          "reason": "Manifest-recommended, bold and social-native.",
+          "rejected_because": "Its saturated flat-fill grammar is the single most imitated look in science animation, and a saturated sky-blue field would directly contradict the video's own closing claim that the sky is bluish-white."
+        },
+        {
+          "option_id": "p3",
+          "label": "minimalist-diagram",
+          "score": 0.68,
+          "reason": "Closest preset to the design read; technical and restrained.",
+          "rejected_because": "Tuned for architecture and systems diagrams. It has no provision for spectral color as the sole saturated element, which is the one rule the whole art direction turns on."
+        },
+        {
+          "option_id": "p4",
+          "label": "clean-professional",
+          "score": 0.3,
+          "reason": "Manifest-recommended, safe and readable.",
+          "rejected_because": "Corporate register works against a piece whose entire posture is 'the thing you were told is incomplete'."
+        }
+      ],
+      "selected": "p1",
+      "reason": "The subject has its own visual world and the taste-direction skill is explicit that preset availability must not override the design read. The custom direction also enforces a factual constraint the presets cannot: no saturated sky-blue field, because the video argues the sky is not saturated blue. A pre-existing repo playbook named sky-spectrum was found and evaluated; it is surfaced to the user as a real alternative despite the conflict, because it is existing project content rather than something the agent made up.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.85
+    },
+    {
+      "decision_id": "d-006",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Narration TTS provider",
+      "options_considered": [
+        {
+          "option_id": "v1",
+          "label": "piper_tts / en_US-lessac-medium (local, free)",
+          "score": 0.6,
+          "reason": "The only configured TTS provider of 19 in the registry. Free, offline, no key. Its own registry entry describes it as an 'offline narration fallback', so quality is the honest ceiling on this piece."
+        },
+        {
+          "option_id": "v2",
+          "label": "Cloud TTS (ElevenLabs / OpenAI / fal.ai / Azure / Google, ~$0.05-0.30)",
+          "score": 0.9,
+          "reason": "Markedly more natural and expressive delivery.",
+          "rejected_because": "Not configured \u2014 all 18 cloud TTS providers are unavailable. Each is a one-minute env-var fix and this is the single highest-leverage upgrade available; offered to the user at the gate."
+        },
+        {
+          "option_id": "v3",
+          "label": "No narration, on-screen type only",
+          "score": 0.4,
+          "reason": "Sidesteps voice quality entirely and suits silent autoplay.",
+          "rejected_because": "A 30-second explainer carrying a two-beat argument needs the narration channel; text alone would force the visuals to slow down and lose beats."
+        }
+      ],
+      "selected": "v1",
+      "reason": "Proceeding with the only configured provider, with the quality ceiling stated plainly rather than hidden. The user is offered the one-minute cloud-TTS upgrade at the approval gate.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.8
+    },
+    {
+      "decision_id": "d-007",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Background music for the 30-second explainer",
+      "options_considered": [
+        {
+          "option_id": "mu1",
+          "label": "pixabay_music royalty-free search (free, no key)",
+          "score": 0.8,
+          "reason": "Available now with zero setup and zero cost; produced royalty-free tracks cleared for commercial use. Caveat from its registry entry: it scrapes the Pixabay site, so it can break if the site's HTML changes."
+        },
+        {
+          "option_id": "mu2",
+          "label": "User-supplied track via music_library/",
+          "score": 0.75,
+          "reason": "Free and intentional.",
+          "rejected_because": "The music_library/ folder does not exist on this machine, so there is nothing to choose from. The user can create it and drop a track in before the assets stage."
+        },
+        {
+          "option_id": "mu3",
+          "label": "AI-generated bespoke track",
+          "score": 0.85,
+          "reason": "Could be scored to the exact cut.",
+          "rejected_because": "All 8 music-generation providers are unconfigured (music_gen, suno, elevenlabs_soundtrack, google_music, comfyui_music and others)."
+        },
+        {
+          "option_id": "mu4",
+          "label": "No music",
+          "score": 0.6,
+          "reason": "At 30 seconds with wall-to-wall narration, music is atmosphere rather than structure, and silence suits the instrument art direction."
+        }
+      ],
+      "selected": "mu4",
+      "reason": "PLACEHOLDER PENDING USER CHOICE \u2014 recorded as 'none' in production_plan.music_source so the artifact does not assert a decision the user has not made. The recommendation offered at the gate is mu1, a sparse low-register Pixabay bed at low level, with mu4 a legitimate second choice for this particular piece.",
+      "user_visible": true,
+      "user_approved": false,
+      "confidence": 0.5
+    },
+    {
+      "decision_id": "d-008",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "Background music for the 30-second explainer",
+      "options_considered": [
+        {
+          "option_id": "mu1",
+          "label": "pixabay_music royalty-free search (free, no key)",
+          "score": 0.9,
+          "reason": "User's choice. Available now with zero setup and zero cost; produced royalty-free tracks cleared for commercial use. Caveat from its registry entry: it scrapes the Pixabay site, so it can break if their HTML changes \u2014 freesound_music is the documented fallback but is unconfigured."
+        },
+        {
+          "option_id": "mu4",
+          "label": "No music",
+          "score": 0.6,
+          "reason": "Was the placeholder recorded in d-007 while the choice was still pending.",
+          "rejected_because": "CHANGED BY USER. The user selected Pixabay music, superseding the 'none' placeholder carried in d-007."
+        },
+        {
+          "option_id": "mu2",
+          "label": "User-supplied track via music_library/",
+          "score": 0.75,
+          "reason": "Free and intentional.",
+          "rejected_because": "music_library/ does not exist on this machine and the user chose the Pixabay path instead."
+        },
+        {
+          "option_id": "mu3",
+          "label": "AI-generated bespoke track",
+          "score": 0.85,
+          "reason": "Could be scored to the exact cut.",
+          "rejected_because": "All 8 music-generation providers unconfigured."
+        }
+      ],
+      "selected": "mu1",
+      "reason": "REVISED from d-007. The user selected royalty-free Pixabay music over the 'none' placeholder. Appended as a new entry with the identical category and subject per the re-log contract, so the board shows this as the current decision rather than the stale placeholder.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 0.95
+    },
+    {
+      "decision_id": "d-009",
+      "stage": "proposal",
+      "category": "motion_commitment",
+      "subject": "Delivery format and motion floor",
+      "options_considered": [
+        {
+          "option_id": "f1",
+          "label": "16:9 landscape 1920x1080 @30fps, motion-led atelier render",
+          "score": 1.0,
+          "reason": "User-selected aspect ratio. Motion is a hard requirement: the concept's central beat is an asymmetry between how violet and blue scatter, which must be visible as movement on screen rather than narrated."
+        },
+        {
+          "option_id": "f2",
+          "label": "9:16 vertical 1080x1920",
+          "score": 0.7,
+          "reason": "Better for Shorts/Reels/TikTok distribution.",
+          "rejected_because": "User chose 16:9."
+        },
+        {
+          "option_id": "f3",
+          "label": "Still-image animatic fallback",
+          "score": 0.0,
+          "reason": "Would reduce cost and complexity.",
+          "rejected_because": "FORBIDDEN for this brief. Still-led fallback would change the approved deliverable from motion-led to slide-based, and no image generation is configured to produce stills anyway. If the Remotion render fails this is a structured blocker, not a downgrade."
+        }
+      ],
+      "selected": "f1",
+      "reason": "16:9 at 1920x1080/30fps, motion-led. Still-image fallback is explicitly unapproved \u2014 approved_fallback is null in the delivery promise.",
+      "user_visible": true,
+      "user_approved": true,
+      "confidence": 1.0
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "version": "1.0",
+  "project_id": "why-the-sky-is-blue",
+  "pipeline_type": "animated-explainer",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-11-13T12:34:17.893361+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "assets": [
+        {
+          "id": "narration-s1",
+          "type": "narration",
+          "subtype": "narration",
+          "path": "assets/audio/s1.wav",
+          "source_tool": "tts_selector",
+          "provider": "piper",
+          "model": "en_US-lessac-medium",
+          "scene_id": "scene-1",
+          "duration_seconds": 4.225,
+          "cost_usd": 0.0,
+          "format": "wav",
+          "generation_summary": "Piper local TTS, length_scale=0.86, sentence_silence=0.22; tuned to fit the 5s section window.",
+          "voice_performance": {
+            "source_section_id": "s1",
+            "delivery_cues_applied": true,
+            "provider_text_used": true,
+            "provider_settings": {
+              "model": "en_US-lessac-medium",
+              "length_scale": 0.86,
+              "sentence_silence": 0.22,
+              "speaker_id": 0
+            },
+            "sample_approved": true,
+            "sample_path": "assets/audio/sample_s2.wav",
+            "review_notes": "Piper has no SSML or emphasis control, so delivery was engineered only via sentence splitting, sentence_silence and length_scale; the script's emphasis_words are discharged visually instead (scene_plan.metadata.emphasis_binding). Sample gate run on s2 (the reversal, the most performance-sensitive section) before batching, per voice-performance-director. Tuned to fit the 5.0s window."
+          }
+        },
+        {
+          "id": "narration-s2",
+          "type": "narration",
+          "subtype": "narration",
+          "path": "assets/audio/s2.wav",
+          "source_tool": "tts_selector",
+          "provider": "piper",
+          "model": "en_US-lessac-medium",
+          "scene_id": "scene-2",
+          "duration_seconds": 6.057,
+          "cost_usd": 0.0,
+          "format": "wav",
+          "generation_summary": "Piper local TTS, length_scale=1.0, sentence_silence=0.32; tuned to fit the 7s section window.",
+          "voice_performance": {
+            "source_section_id": "s2",
+            "delivery_cues_applied": true,
+            "provider_text_used": true,
+            "provider_settings": {
+              "model": "en_US-lessac-medium",
+              "length_scale": 1.0,
+              "sentence_silence": 0.32,
+              "speaker_id": 0
+            },
+            "sample_approved": true,
+            "sample_path": "assets/audio/sample_s2.wav",
+            "review_notes": "Piper has no SSML or emphasis control, so delivery was engineered only via sentence splitting, sentence_silence and length_scale; the script's emphasis_words are discharged visually instead (scene_plan.metadata.emphasis_binding). Sample gate run on s2 (the reversal, the most performance-sensitive section) before batching, per voice-performance-director. Tuned to fit the 7.0s window."
+          }
+        },
+        {
+          "id": "narration-s3",
+          "type": "narration",
+          "subtype": "narration",
+          "path": "assets/audio/s3.wav",
+          "source_tool": "tts_selector",
+          "provider": "piper",
+          "model": "en_US-lessac-medium",
+          "scene_id": "scene-4",
+          "duration_seconds": 6.097,
+          "cost_usd": 0.0,
+          "format": "wav",
+          "generation_summary": "Piper local TTS, length_scale=1.0, sentence_silence=0.32; tuned to fit the 7.5s section window.",
+          "voice_performance": {
+            "source_section_id": "s3",
+            "delivery_cues_applied": true,
+            "provider_text_used": true,
+            "provider_settings": {
+              "model": "en_US-lessac-medium",
+              "length_scale": 1.0,
+              "sentence_silence": 0.32,
+              "speaker_id": 0
+            },
+            "sample_approved": true,
+            "sample_path": "assets/audio/sample_s2.wav",
+            "review_notes": "Piper has no SSML or emphasis control, so delivery was engineered only via sentence splitting, sentence_silence and length_scale; the script's emphasis_words are discharged visually instead (scene_plan.metadata.emphasis_binding). Sample gate run on s2 (the reversal, the most performance-sensitive section) before batching, per voice-performance-director. Tuned to fit the 7.5s window."
+          }
+        },
+        {
+          "id": "narration-s4",
+          "type": "narration",
+          "subtype": "narration",
+          "path": "assets/audio/s4.wav",
+          "source_tool": "tts_selector",
+          "provider": "piper",
+          "model": "en_US-lessac-medium",
+          "scene_id": "scene-6",
+          "duration_seconds": 6.403,
+          "cost_usd": 0.0,
+          "format": "wav",
+          "generation_summary": "Piper local TTS, length_scale=0.96, sentence_silence=0.3; tuned to fit the 7.5s section window.",
+          "voice_performance": {
+            "source_section_id": "s4",
+            "delivery_cues_applied": true,
+            "provider_text_used": true,
+            "provider_settings": {
+              "model": "en_US-lessac-medium",
+              "length_scale": 0.96,
+              "sentence_silence": 0.3,
+              "speaker_id": 0
+            },
+            "sample_approved": true,
+            "sample_path": "assets/audio/sample_s2.wav",
+            "review_notes": "Piper has no SSML or emphasis control, so delivery was engineered only via sentence splitting, sentence_silence and length_scale; the script's emphasis_words are discharged visually instead (scene_plan.metadata.emphasis_binding). Sample gate run on s2 (the reversal, the most performance-sensitive section) before batching, per voice-performance-director. Tuned to fit the 7.5s window."
+          }
+        },
+        {
+          "id": "narration-s5",
+          "type": "narration",
+          "subtype": "narration",
+          "path": "assets/audio/s5.wav",
+          "source_tool": "tts_selector",
+          "provider": "piper",
+          "model": "en_US-lessac-medium",
+          "scene_id": "scene-8",
+          "duration_seconds": 2.043,
+          "cost_usd": 0.0,
+          "format": "wav",
+          "generation_summary": "Piper local TTS, length_scale=1.0, sentence_silence=0.32; tuned to fit the 3s section window.",
+          "voice_performance": {
+            "source_section_id": "s5",
+            "delivery_cues_applied": true,
+            "provider_text_used": true,
+            "provider_settings": {
+              "model": "en_US-lessac-medium",
+              "length_scale": 1.0,
+              "sentence_silence": 0.32,
+              "speaker_id": 0
+            },
+            "sample_approved": true,
+            "sample_path": "assets/audio/sample_s2.wav",
+            "review_notes": "Piper has no SSML or emphasis control, so delivery was engineered only via sentence splitting, sentence_silence and length_scale; the script's emphasis_words are discharged visually instead (scene_plan.metadata.emphasis_binding). Sample gate run on s2 (the reversal, the most performance-sensitive section) before batching, per voice-performance-director. Tuned to fit the 3.0s window."
+          }
+        },
+        {
+          "id": "music-bg",
+          "type": "music",
+          "subtype": "music",
+          "path": "assets/music/background_music.mp3",
+          "source_tool": "pixabay_music",
+          "provider": "pixabay",
+          "scene_id": "all",
+          "duration_seconds": 137.208,
+          "cost_usd": 0.0,
+          "format": "mp3",
+          "license": "Pixabay Content License (free, no attribution required)",
+          "generation_summary": "Track 'Drone Ambient' by mirostar. Sparse low-register sustained drone, matching the playbook's music_mood (no drums, no arpeggios, no corporate piano). 137s, looped/trimmed to 30s at render."
+        },
+        {
+          "id": "bespoke-scene-1",
+          "type": "animation",
+          "subtype": "bespoke_composition",
+          "path": "Composition.tsx",
+          "source_tool": "atelier/remotion",
+          "provider": "openmontage",
+          "scene_id": "scene-1",
+          "cost_usd": 0.0,
+          "format": "tsx",
+          "resolution": "1920x1080",
+          "duration_seconds": 5.0,
+          "generation_summary": "Hand-authored Remotion scene component. Review still: snapshots/scene-1.png. Primary visual subject: the atmospheric corridor \u2014 wide vertical molecule field with two descending waves"
+        },
+        {
+          "id": "bespoke-scene-2",
+          "type": "animation",
+          "subtype": "bespoke_composition",
+          "path": "Composition.tsx",
+          "source_tool": "atelier/remotion",
+          "provider": "openmontage",
+          "scene_id": "scene-2",
+          "cost_usd": 0.0,
+          "format": "tsx",
+          "resolution": "1920x1080",
+          "duration_seconds": 3.5,
+          "generation_summary": "Hand-authored Remotion scene component. Review still: snapshots/scene-2.png. Primary visual subject: competing scatter-trees \u2014 paired horizontal branching, violet out-branching blue"
+        },
+        {
+          "id": "bespoke-scene-3",
+          "type": "animation",
+          "subtype": "bespoke_composition",
+          "path": "Composition.tsx",
+          "source_tool": "atelier/remotion",
+          "provider": "openmontage",
+          "scene_id": "scene-3",
+          "cost_usd": 0.0,
+          "format": "tsx",
+          "resolution": "1920x1080",
+          "duration_seconds": 3.5,
+          "generation_summary": "Hand-authored Remotion scene component. Review still: snapshots/scene-3.png. Primary visual subject: the violet flood \u2014 full-frame single-hue color field (signature device)"
+        },
+        {
+          "id": "bespoke-scene-4",
+          "type": "animation",
+          "subtype": "bespoke_composition",
+          "path": "Composition.tsx",
+          "source_tool": "atelier/remotion",
+          "provider": "openmontage",
+          "scene_id": "scene-4",
+          "cost_usd": 0.0,
+          "format": "tsx",
+          "resolution": "1920x1080",
+          "duration_seconds": 4.0,
+          "generation_summary": "Hand-authored Remotion scene component. Review still: snapshots/scene-4.png. Primary visual subject: the solar emission curve \u2014 instrument panel with a draw-on SVG line"
+        },
+        {
+          "id": "bespoke-scene-5",
+          "type": "animation",
+          "subtype": "bespoke_composition",
+          "path": "Composition.tsx",
+          "source_tool": "atelier/remotion",
+          "provider": "openmontage",
+          "scene_id": "scene-5",
+          "cost_usd": 0.0,
+          "format": "tsx",
+          "resolution": "1920x1080",
+          "duration_seconds": 3.5,
+          "generation_summary": "Hand-authored Remotion scene component. Review still: snapshots/scene-5.png. Primary visual subject: the ledger \u2014 typographic strike-through plus upper-atmosphere absorption band"
+        },
+        {
+          "id": "bespoke-scene-6",
+          "type": "animation",
+          "subtype": "bespoke_composition",
+          "path": "Composition.tsx",
+          "source_tool": "atelier/remotion",
+          "provider": "openmontage",
+          "scene_id": "scene-6",
+          "cost_usd": 0.0,
+          "format": "tsx",
+          "resolution": "1920x1080",
+          "duration_seconds": 4.5,
+          "generation_summary": "Hand-authored Remotion scene component. Review still: snapshots/scene-6.png. Primary visual subject: the three cone-response curves \u2014 biological interior, medium-close"
+        },
+        {
+          "id": "bespoke-scene-7",
+          "type": "animation",
+          "subtype": "bespoke_composition",
+          "path": "Composition.tsx",
+          "source_tool": "atelier/remotion",
+          "provider": "openmontage",
+          "scene_id": "scene-7",
+          "cost_usd": 0.0,
+          "format": "tsx",
+          "resolution": "1920x1080",
+          "duration_seconds": 3.0,
+          "generation_summary": "Hand-authored Remotion scene component. Review still: snapshots/scene-7.png. Primary visual subject: the resolved output swatch and the pull-back \u2014 the only camera move in the piece"
+        },
+        {
+          "id": "bespoke-scene-8",
+          "type": "animation",
+          "subtype": "bespoke_composition",
+          "path": "Composition.tsx",
+          "source_tool": "atelier/remotion",
+          "provider": "openmontage",
+          "scene_id": "scene-8",
+          "cost_usd": 0.0,
+          "format": "tsx",
+          "resolution": "1920x1080",
+          "duration_seconds": 3.0,
+          "generation_summary": "Hand-authored Remotion scene component. Review still: snapshots/scene-8.png. Primary visual subject: the desaturating sky and the title \u2014 typographic landing"
+        }
+      ],
+      "total_cost_usd": 0.0,
+      "metadata": {
+        "generation_summary": {
+          "narration_sections": 5,
+          "images_generated": 0,
+          "diagrams_generated": 0,
+          "music_tracks": 1,
+          "bespoke_scenes": 8,
+          "music_status": "available (pixabay_music)",
+          "image_generation_status": "not used - 0/31 providers configured and this treatment requires none; every visual is drawn in Remotion",
+          "video_generation_status": "not used - 0/35 providers configured and this treatment requires none",
+          "voice_sample_gate": "s2 sampled first per voice_performance.sample_section_id; 6.32s against a 7.0s window, approved and batched",
+          "snapshot_review": "8 per-scene stills rendered and visually reviewed before compose; 4 defects found and fixed (see render_report.visual_spotcheck)"
+        },
+        "stage": "assets",
+        "project_id": "why-the-sky-is-blue"
+      }
+    }
+  },
+  "style_playbook": "why-the-sky-is-blue",
+  "review": {
+    "verdict": "passed",
+    "rounds": 2,
+    "critical": [],
+    "notes": [
+      "Gate passed under the user full-run pre-authorization logged as decision_log d-010",
+      "Voice sample gate run on s2 (most performance-sensitive section) before batching, per voice-performance-director",
+      "All 5 narration segments tuned to fit their section windows; s1 and s4 retuned after overrunning",
+      "All 14 asset paths resolve on disk",
+      "8 per-scene stills rendered and visually reviewed BEFORE compose; 4 defects found and fixed",
+      "Music: Pixabay Drone Ambient (free licence). Image/video generation unused by design, not by failure"
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  }
+}
