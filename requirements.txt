@@ -18,3 +18,10 @@ watchfiles>=0.21
 
 websockets>=14.0       # Eleven v4 Turbo and realtime audio transports
 pythainlp>=5.0         # Thai word segmentation for karaoke captions
+
+# Local speech-to-text - the `transcriber` tool, narration verification, and the
+# transcript-first pipelines (localization-dub, podcast-repurpose, clip-factory)
+faster-whisper>=1.2.1
+av>=13,<19             # faster-whisper declares a bare `av>=11` but calls
+                       # av.open(..., metadata_errors=...), which PyAV removed in
+                       # 19.0.0 -> TypeError at decode. 18.1.0 is the newest that works.
