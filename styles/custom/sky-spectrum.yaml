@@ -1,14 +1,14 @@
 asset_generation:
   consistency_anchors:
-  - Purple (#7C3AED) as primary accent throughout
-  - Dark slate (#0F172A) backgrounds in all scenes
+  - Sky blue (#3B8BEB) as primary accent throughout
+  - Deep navy (#0B1D3A) backgrounds in all scenes
   - Bold, geometric illustration style
-  - Neon/bright accent pops for emphasis
+  - Warm gold (#F5A623) accent pops for emphasis
   diagram_style: neon outlines on dark background, rounded rectangles, glowing connections
   image_negative_prompt: photorealistic, watercolor, vintage, muted colors, white
     background
-  image_prompt_prefix: 'flat vector illustration, bold colors, dark background, geometric
-    shapes, '
+  image_prompt_prefix: 'flat vector illustration, bold colours, deep navy background,
+    geometric shapes, '
 audio:
   ducking_threshold_db: -4
   music_mood: light, airy, optimistic; soft piano or plucked synth, low percussion

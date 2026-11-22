@@ -1,0 +1,102 @@
+identity:
+  name: public-channel
+  category: minimalist
+  mood: exact, unhurried, checkable
+  pace: slow
+  best_for: Protocol and arithmetic explainers where the integers on screen ARE the
+    argument, and the viewer must be able to tell at a glance which values an
+    adversary can see
+
+visual_language:
+  color_palette:
+    background: '#0B0D0F'
+    text: '#E6E9ED'
+    muted: '#737D89'
+    primary:
+    - '#8A949E'
+    - '#5E6872'
+    accent:
+    - '#E4A33A'
+    - '#3DDC97'
+  composition: three-band stage - a held spatial contract, not a repeated scene
+  texture: clean digital, no grain, no glow, no gradient
+
+chart_palette:
+- '#8A949E'
+- '#E4A33A'
+- '#3DDC97'
+- '#5E6872'
+- '#737D89'
+
+typography:
+  headings:
+    font: Inter
+    weight: 600
+  body:
+    font: Inter
+    weight: 400
+  stat_card:
+    font: JetBrains Mono
+    weight: 500
+  code:
+    font: JetBrains Mono
+    weight: 400
+
+motion:
+  animation_style: reveal and settle - spring with high damping, no overshoot on numerals
+  transitions:
+  - cut
+  - transform
+  - fade
+  pacing_rules:
+    min_scene_hold_seconds: 2.0
+    max_scene_hold_seconds: 8.5
+    text_card_hold_seconds: 3.0
+    stat_card_hold_seconds: 3.0
+    transition_duration_seconds: 0.35
+
+audio:
+  voice_style: measured and level, explanatory rather than dramatic; the voice names
+    what is appearing and defers to the screen. Lift by slowing, never by brightening.
+  music_mood: none by default - the convergence beat is stronger in silence. If a bed
+    is ever added it must be non-melodic and must not pulse, because a pulse implies
+    a rhythm the arithmetic does not have.
+  music_volume: 0.0
+
+asset_generation:
+  image_prompt_prefix: 'exact, unornamented, typographic; near-black ground, no
+    illustration, no iconography, '
+  consistency_anchors:
+  - 'Near-black ground #0B0D0F in every scene'
+  - 'Three semantic colour roles and no fourth: public #8A949E, private #E4A33A,
+    shared secret #3DDC97'
+  - Every integer set in JetBrains Mono, tabular, never in the label face
+  - Public values sit on a drawn wire; private values sit inside a visible enclosure
+  - 'One signature device, used once: a value changes colour role as it crosses into
+    the public channel'
+
+quality_rules:
+- Every integer on screen must survive hand-checking - no number appears that was not
+  computed
+- "Integers are set in the stat_card face (JetBrains Mono), never in the label face.
+   It is chosen for unambiguous digits - a slashed zero, a footed one - and for
+   tabular widths, so a value does not shift position when it changes. An integer
+   set in Inter is a defect."
+- Colour alone must never carry the public/private distinction. The three roles sit
+  within 1.24-1.74 contrast of each other, so they are separated by hue only and fail
+  for colour-blind viewers on their own. Position (which band) and containment (on the
+  wire versus inside an enclosure) are mandatory redundant channels.
+- "Minimum contrast ratio 4.5:1 against the ground for anything a viewer reads.
+   Measured: public 6.31, private 8.90, shared secret 11.02, text 15.99, labels 4.66.
+   Structural rules at #2A3036 (1.46) are decorative only and must never carry text."
+- Maximum three colours on screen plus the ground, and each one must mean something.
+  A hue that does not denote a role does not appear.
+- No analogy imagery of any kind - no paint, no ink, no mixing, no padlocks, no keys,
+  no shields, no envelopes. This style exists to replace them.
+- No characters and no faces. Parties are columns, not people.
+- No binary-digit rain, no hex dumps, no glowing grids, no corporate blue on black.
+- Numerals never slide, drift or bounce into place. They reveal and settle. Motion on a
+  frame where a number needs reading is a defect.
+- Never render the claim 'impossible to reverse'. The true statement is 'no known fast
+  method', and the emphasis belongs on 'known'.
+- Never imply the protocol encrypts anything. It agrees on a key.
