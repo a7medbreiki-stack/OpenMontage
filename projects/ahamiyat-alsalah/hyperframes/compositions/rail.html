@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8" /><title>rail</title></head>
+<body>
+<template>
+<style>
+*{box-sizing:border-box}
+.scripture{font-family:'Amiri',serif;font-weight:400;color:#EDE4D3;text-align:center;
+  line-height:1.95}
+.dawah{font-family:'Cairo',sans-serif;font-weight:400;color:#EDE4D3;text-align:right;
+  line-height:1.75}
+.attr{font-family:'Cairo',sans-serif;font-weight:400;font-size:30px;opacity:0;
+  text-align:center;color:#EDE4D3;letter-spacing:.02em}
+.w{display:inline-block}
+.zone-scripture{position:absolute;left:90px;right:90px;top:560px;min-height:540px;
+  display:flex;align-items:center;justify-content:center}
+.zone-attr{position:absolute;left:90px;right:90px;top:1140px}
+.zone-dawah{position:absolute;left:90px;right:90px;top:1330px;
+  display:flex;align-items:flex-start;justify-content:flex-end}
+.sz-xl{font-size:150px}.sz-lg{font-size:120px}.sz-md{font-size:86px;max-width:900px}
+.sz-dawah{font-size:52px;max-width:880px}
+
+#rail-root{position:absolute;inset:0;overflow:hidden}
+#rail-track{position:absolute;right:30px;top:760px;width:3px;height:400px}
+.rail-bed{position:absolute;right:0;top:0;width:3px;height:400px;background:#EDE4D3;opacity:.14}
+.rail-seg{position:absolute;right:0;width:3px;height:76px;background:#EDE4D3;display:block;
+  transform-origin:top center}
+</style>
+<div id="rail-root" data-composition-id="rail" data-width="1080"
+     data-height="1920" data-duration="42">
+<div id="rail-track"><div class="rail-bed"></div><div class="rail-seg" id="rail-seg-0" style="top:0px"></div><div class="rail-seg" id="rail-seg-1" style="top:81px"></div><div class="rail-seg" id="rail-seg-2" style="top:162px"></div><div class="rail-seg" id="rail-seg-3" style="top:243px"></div><div class="rail-seg" id="rail-seg-4" style="top:324px"></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+tl.fromTo("#rail-seg-0", {scaleY:0}, {scaleY:1, duration:0.7, ease:"power2.out"}, 0.200);
+tl.fromTo("#rail-seg-1", {scaleY:0}, {scaleY:1, duration:0.7, ease:"power2.out"}, 8.200);
+tl.fromTo("#rail-seg-2", {scaleY:0}, {scaleY:1, duration:0.7, ease:"power2.out"}, 16.200);
+tl.fromTo("#rail-seg-3", {scaleY:0}, {scaleY:1, duration:0.7, ease:"power2.out"}, 24.200);
+tl.fromTo("#rail-seg-4", {scaleY:0}, {scaleY:1, duration:0.7, ease:"power2.out"}, 32.200);
+window.__timelines["rail"] = tl;
+</script>
+</template>
+</body>
+</html>

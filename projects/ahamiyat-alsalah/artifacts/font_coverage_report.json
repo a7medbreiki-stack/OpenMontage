@@ -1,0 +1,21 @@
+{
+ "Amiri-Regular.ttf": {},
+ "Amiri-Bold.ttf": {},
+ "AmiriQuran-Regular.ttf": {},
+ "ArefRuqaa-Regular.ttf": {
+  "s2 النساء 103": [
+   "U+06ED(ۭ)"
+  ],
+  "s3 البقرة 45": [
+   "U+06DF(۟)"
+  ]
+ },
+ "Cairo.ttf": {
+  "s2 النساء 103": [
+   "U+06ED(ۭ)"
+  ],
+  "s3 البقرة 45": [
+   "U+06DF(۟)"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8" /><title>sc2</title></head>
+<body>
+<template>
+<style>
+*{box-sizing:border-box}
+.scripture{font-family:'Amiri',serif;font-weight:400;color:#EDE4D3;text-align:center;
+  line-height:1.95}
+.dawah{font-family:'Cairo',sans-serif;font-weight:400;color:#EDE4D3;text-align:right;
+  line-height:1.75}
+.attr{font-family:'Cairo',sans-serif;font-weight:400;font-size:30px;opacity:0;
+  text-align:center;color:#EDE4D3;letter-spacing:.02em}
+.w{display:inline-block}
+.zone-scripture{position:absolute;left:90px;right:90px;top:560px;min-height:540px;
+  display:flex;align-items:center;justify-content:center}
+.zone-attr{position:absolute;left:90px;right:90px;top:1140px}
+.zone-dawah{position:absolute;left:90px;right:90px;top:1330px;
+  display:flex;align-items:flex-start;justify-content:flex-end}
+.sz-xl{font-size:150px}.sz-lg{font-size:120px}.sz-md{font-size:86px;max-width:900px}
+.sz-dawah{font-size:52px;max-width:880px}
+
+#sc2-root{position:absolute;inset:0;background:#2E3A4A;overflow:hidden}
+#sc2-reveal{position:relative;display:inline-block}
+#sc2-cover{position:absolute;inset:-22px -14px;background:#2E3A4A;
+  transform-origin:left center;display:block}
+</style>
+<div id="sc2-root" data-composition-id="sc2" data-width="1080"
+     data-height="1920" data-duration="8">
+<div class="zone-scripture"><div id="sc2-reveal" class="scripture sz-lg"><span id="sc2-kitaban">كِتَٰبًۭا</span> <span id="sc2-mawquut">مَّوْقُوتًۭا</span><div id="sc2-cover" data-layout-allow-occlusion="true"></div></div></div><div class="zone-attr"><div class="attr" id="sc2-attr">النساء ١٠٣</div></div><div class="zone-dawah" id="sc2-line"><div class="dawah sz-dawah"><span class="w" id="sc2-d-w0">فرضٌ</span> <span class="w" id="sc2-d-w1">له</span> <span class="w" id="sc2-d-w2">وقتٌ</span> <span class="w" id="sc2-d-w3">لا</span> <span class="w" id="sc2-d-w4">عبء</span></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+tl.fromTo("#sc2-cover", {scaleX:1}, {scaleX:0, duration:2.6, ease:"power1.inOut"}, 0.500);
+tl.to("#sc2-attr", {opacity:0.55, duration:0.8}, 2.400);
+tl.to("#sc2-mawquut", {color:"#FFF6E4", duration:0.7, yoyo:true, repeat:1, ease:"sine.inOut"}, 3.300);
+tl.fromTo("#sc2-line .w", {opacity:0, y:22}, {opacity:1, y:0, duration:0.50, ease:"power2.out", stagger:0.180}, 4.500);
+window.__timelines["sc2"] = tl;
+</script>
+</template>
+</body>
+</html>

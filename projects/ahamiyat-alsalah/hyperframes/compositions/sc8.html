@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8" /><title>sc8</title></head>
+<body>
+<template>
+<style>
+*{box-sizing:border-box}
+.scripture{font-family:'Amiri',serif;font-weight:400;color:#EDE4D3;text-align:center;
+  line-height:1.95}
+.dawah{font-family:'Cairo',sans-serif;font-weight:400;color:#EDE4D3;text-align:right;
+  line-height:1.75}
+.attr{font-family:'Cairo',sans-serif;font-weight:400;font-size:30px;opacity:0;
+  text-align:center;color:#EDE4D3;letter-spacing:.02em}
+.w{display:inline-block}
+.zone-scripture{position:absolute;left:90px;right:90px;top:560px;min-height:540px;
+  display:flex;align-items:center;justify-content:center}
+.zone-attr{position:absolute;left:90px;right:90px;top:1140px}
+.zone-dawah{position:absolute;left:90px;right:90px;top:1330px;
+  display:flex;align-items:flex-start;justify-content:flex-end}
+.sz-xl{font-size:150px}.sz-lg{font-size:120px}.sz-md{font-size:86px;max-width:900px}
+.sz-dawah{font-size:52px;max-width:880px}
+
+#sc8-root{position:absolute;inset:0;background:#141C2E;overflow:hidden}
+#sc8-orn-wrap{position:absolute;left:120px;top:400px;width:840px;height:840px}
+#sc8-orn-svg polygon,#sc8-orn-svg line{fill:none;stroke:#EDE4D3;stroke-width:1.6}
+.orn-ring{opacity:0}
+#sc8-glow{position:absolute;left:120px;top:400px;width:840px;height:840px;display:block;
+  border-radius:50%;opacity:0;
+  background:radial-gradient(circle,rgba(237,228,211,.30) 0%,rgba(237,228,211,0) 68%)}
+#sc8-hadith{position:absolute;left:60px;right:60px;top:1330px;text-align:center;opacity:0;
+  font-family:'Amiri',serif;font-weight:700;font-size:132px;color:#EDE4D3;
+  text-shadow:0 0 60px rgba(237,228,211,.38)}
+#sc8-attr{position:absolute;left:0;right:0;top:1560px}
+</style>
+<div id="sc8-root" data-composition-id="sc8" data-width="1080"
+     data-height="1920" data-duration="5">
+<div id="sc8-glow"></div><div id="sc8-orn-wrap"><svg id="sc8-orn-svg" viewBox="0 0 840 840" width="840" height="840" aria-hidden="true"><g id="sc8-orn-0" class="orn-ring"><polygon points="516.00,420.00 466.77,447.00 468.00,503.14 420.00,474.00 372.00,503.14 373.23,447.00 324.00,420.00 373.23,393.00 372.00,336.86 420.00,366.00 468.00,336.86 466.77,393.00"/><polygon points="474.00,420.00 447.00,466.77 393.00,466.77 366.00,420.00 393.00,373.23 447.00,373.23"/><line x1="474.00" y1="420.00" x2="516.00" y2="420.00"/><line x1="447.00" y1="466.77" x2="468.00" y2="503.14"/><line x1="393.00" y1="466.77" x2="372.00" y2="503.14"/><line x1="366.00" y1="420.00" x2="324.00" y2="420.00"/><line x1="393.00" y1="373.23" x2="372.00" y2="336.86"/><line x1="447.00" y1="373.23" x2="468.00" y2="336.86"/></g><g id="sc8-orn-1" class="orn-ring"><polygon points="577.06,485.06 496.37,496.37 485.06,577.06 420.00,528.00 354.94,577.06 343.63,496.37 262.94,485.06 312.00,420.00 262.94,354.94 343.63,343.63 354.94,262.94 420.00,312.00 485.06,262.94 496.37,343.63 577.06,354.94 528.00,420.00"/><polygon points="519.78,461.33 461.33,519.78 378.67,519.78 320.22,461.33 320.22,378.67 378.67,320.22 461.33,320.22 519.78,378.67"/><line x1="519.78" y1="461.33" x2="577.06" y2="485.06"/><line x1="461.33" y1="519.78" x2="485.06" y2="577.06"/><line x1="378.67" y1="519.78" x2="354.94" y2="577.06"/><line x1="320.22" y1="461.33" x2="262.94" y2="485.06"/><line x1="320.22" y1="378.67" x2="262.94" y2="354.94"/><line x1="378.67" y1="320.22" x2="354.94" y2="262.94"/><line x1="461.33" y1="320.22" x2="485.06" y2="262.94"/><line x1="519.78" y1="378.67" x2="577.06" y2="354.94"/></g><g id="sc8-orn-2" class="orn-ring"><polygon points="666.00,420.00 587.39,474.39 619.02,564.60 523.45,562.39 496.02,653.96 420.00,596.00 343.98,653.96 316.55,562.39 220.98,564.60 252.61,474.39 174.00,420.00 252.61,365.61 220.98,275.40 316.55,277.61 343.98,186.04 420.00,244.00 496.02,186.04 523.45,277.61 619.02,275.40 587.39,365.61"/><polygon points="596.00,420.00 562.39,523.45 474.39,587.39 365.61,587.39 277.61,523.45 244.00,420.00 277.61,316.55 365.61,252.61 474.39,252.61 562.39,316.55"/><line x1="596.00" y1="420.00" x2="666.00" y2="420.00"/><line x1="562.39" y1="523.45" x2="619.02" y2="564.60"/><line x1="474.39" y1="587.39" x2="496.02" y2="653.96"/><line x1="365.61" y1="587.39" x2="343.98" y2="653.96"/><line x1="277.61" y1="523.45" x2="220.98" y2="564.60"/><line x1="244.00" y1="420.00" x2="174.00" y2="420.00"/><line x1="277.61" y1="316.55" x2="220.98" y2="275.40"/><line x1="365.61" y1="252.61" x2="343.98" y2="186.04"/><line x1="474.39" y1="252.61" x2="496.02" y2="186.04"/><line x1="562.39" y1="316.55" x2="619.02" y2="275.40"/></g><g id="sc8-orn-3" class="orn-ring"><polygon points="731.03,503.34 634.77,544.00 647.69,647.69 544.00,634.77 503.34,731.03 420.00,668.00 336.66,731.03 296.00,634.77 192.31,647.69 205.23,544.00 108.97,503.34 172.00,420.00 108.97,336.66 205.23,296.00 192.31,192.31 296.00,205.23 336.66,108.97 420.00,172.00 503.34,108.97 544.00,205.23 647.69,192.31 634.77,296.00 731.03,336.66 668.00,420.00"/><polygon points="659.55,484.19 595.36,595.36 484.19,659.55 355.81,659.55 244.64,595.36 180.45,484.19 180.45,355.81 244.64,244.64 355.81,180.45 484.19,180.45 595.36,244.64 659.55,355.81"/><line x1="659.55" y1="484.19" x2="731.03" y2="503.34"/><line x1="595.36" y1="595.36" x2="647.69" y2="647.69"/><line x1="484.19" y1="659.55" x2="503.34" y2="731.03"/><line x1="355.81" y1="659.55" x2="336.66" y2="731.03"/><line x1="244.64" y1="595.36" x2="192.31" y2="647.69"/><line x1="180.45" y1="484.19" x2="108.97" y2="503.34"/><line x1="180.45" y1="355.81" x2="108.97" y2="336.66"/><line x1="244.64" y1="244.64" x2="192.31" y2="192.31"/><line x1="355.81" y1="180.45" x2="336.66" y2="108.97"/><line x1="484.19" y1="180.45" x2="503.34" y2="108.97"/><line x1="595.36" y1="244.64" x2="647.69" y2="192.31"/><line x1="659.55" y1="355.81" x2="731.03" y2="336.66"/></g><g id="sc8-orn-4" class="orn-ring"><polygon points="810.00,420.00 729.93,481.65 780.31,569.25 682.74,595.56 695.77,695.77 595.56,682.74 569.25,780.31 481.65,729.93 420.00,810.00 358.35,729.93 270.75,780.31 244.44,682.74 144.23,695.77 157.26,595.56 59.69,569.25 110.07,481.65 30.00,420.00 110.07,358.35 59.69,270.75 157.26,244.44 144.23,144.23 244.44,157.26 270.75,59.69 358.35,110.07 420.00,30.00 481.65,110.07 569.25,59.69 595.56,157.26 695.77,144.23 682.74,244.44 780.31,270.75 729.93,358.35"/><polygon points="736.00,420.00 711.95,540.93 643.45,643.45 540.93,711.95 420.00,736.00 299.07,711.95 196.55,643.45 128.05,540.93 104.00,420.00 128.05,299.07 196.55,196.55 299.07,128.05 420.00,104.00 540.93,128.05 643.45,196.55 711.95,299.07"/><line x1="736.00" y1="420.00" x2="810.00" y2="420.00"/><line x1="711.95" y1="540.93" x2="780.31" y2="569.25"/><line x1="643.45" y1="643.45" x2="695.77" y2="695.77"/><line x1="540.93" y1="711.95" x2="569.25" y2="780.31"/><line x1="420.00" y1="736.00" x2="420.00" y2="810.00"/><line x1="299.07" y1="711.95" x2="270.75" y2="780.31"/><line x1="196.55" y1="643.45" x2="144.23" y2="695.77"/><line x1="128.05" y1="540.93" x2="59.69" y2="569.25"/><line x1="104.00" y1="420.00" x2="30.00" y2="420.00"/><line x1="128.05" y1="299.07" x2="59.69" y2="270.75"/><line x1="196.55" y1="196.55" x2="144.23" y2="144.23"/><line x1="299.07" y1="128.05" x2="270.75" y2="59.69"/><line x1="420.00" y1="104.00" x2="420.00" y2="30.00"/><line x1="540.93" y1="128.05" x2="569.25" y2="59.69"/><line x1="643.45" y1="196.55" x2="695.77" y2="144.23"/><line x1="711.95" y1="299.07" x2="780.31" y2="270.75"/></g></svg></div><div id="sc8-hadith">وَالصَّلَاةُ نُورٌ</div><div id="sc8-attr" class="attr">مسلم ٢٢٣</div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+tl.fromTo(".orn-ring", {opacity:0, scale:0.82, rotation:-7}, {opacity:1, scale:1, rotation:0, duration:1.0, ease:"power2.out", stagger:0.34}, 0.000);
+tl.fromTo("#sc8-glow", {opacity:0, scale:0.2}, {opacity:1, scale:1.5, duration:1.8, ease:"power2.out"}, 1.400);
+tl.fromTo("#sc8-hadith", {opacity:0, scale:0.94}, {opacity:1, scale:1, duration:1.2, ease:"power2.out"}, 2.000);
+tl.to("#sc8-attr", {opacity:0.5, duration:0.7}, 3.200);
+window.__timelines["sc8"] = tl;
+</script>
+</template>
+</body>
+</html>

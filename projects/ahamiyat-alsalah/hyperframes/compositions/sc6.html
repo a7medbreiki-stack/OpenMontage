@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8" /><title>sc6</title></head>
+<body>
+<template>
+<style>
+*{box-sizing:border-box}
+.scripture{font-family:'Amiri',serif;font-weight:400;color:#EDE4D3;text-align:center;
+  line-height:1.95}
+.dawah{font-family:'Cairo',sans-serif;font-weight:400;color:#EDE4D3;text-align:right;
+  line-height:1.75}
+.attr{font-family:'Cairo',sans-serif;font-weight:400;font-size:30px;opacity:0;
+  text-align:center;color:#EDE4D3;letter-spacing:.02em}
+.w{display:inline-block}
+.zone-scripture{position:absolute;left:90px;right:90px;top:560px;min-height:540px;
+  display:flex;align-items:center;justify-content:center}
+.zone-attr{position:absolute;left:90px;right:90px;top:1140px}
+.zone-dawah{position:absolute;left:90px;right:90px;top:1330px;
+  display:flex;align-items:flex-start;justify-content:flex-end}
+.sz-xl{font-size:150px}.sz-lg{font-size:120px}.sz-md{font-size:86px;max-width:900px}
+.sz-dawah{font-size:52px;max-width:880px}
+
+#sc6-root{position:absolute;inset:0;background:#141C2E;overflow:hidden}
+#sc6-root .scripture{font-size:76px;line-height:2.05;max-width:900px}
+#sc6-root .zone-scripture{top:430px;min-height:620px}
+#sc6-root .zone-attr{top:1130px}
+#sc6-line{top:1400px}
+#sc6-h .w{opacity:0;color:#807865}
+</style>
+<div id="sc6-root" data-composition-id="sc6" data-width="1080"
+     data-height="1920" data-duration="10">
+<div class="zone-scripture"><div class="scripture" id="sc6-h"><span class="w" id="sc6-h-w0">مَن</span> <span class="w" id="sc6-h-w1">حافظَ</span> <span class="w" id="sc6-h-w2">عليها</span> <span class="w" id="sc6-h-w3">كانت</span> <span class="w" id="sc6-h-w4">له</span> <span class="w" id="sc6-h-w5">نوراً</span> <span class="w" id="sc6-h-w6">وبرهاناً</span> <span class="w" id="sc6-h-w7">ونجاة</span></div></div><div class="zone-attr"><div class="attr" id="sc6-attr">أخرجه أحمد ٦٥٧٦ — صححه العراقي والدمياطي</div></div><div class="zone-dawah" id="sc6-line"><div class="dawah sz-dawah"><span class="w" id="sc6-d-w0">ويُطوى</span> <span class="w" id="sc6-d-w1">يومُك</span> <span class="w" id="sc6-d-w2">على</span> <span class="w" id="sc6-d-w3">خمسةِ</span> <span class="w" id="sc6-d-w4">لقاءات</span></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+tl.fromTo("#sc6-h .w", {opacity:0, y:18}, {opacity:1, y:0, duration:0.5, ease:"power2.out", stagger:0.30}, 0.500);
+tl.to("#sc6-h .w", {color:"#EDE4D3", duration:0.8, ease:"sine.inOut", stagger:0.30}, 1.100);
+tl.fromTo("#sc6-h-w5", {scale:1}, {scale:1.07, duration:0.5, yoyo:true, repeat:1, ease:"sine.inOut"}, 3.000);
+tl.fromTo("#sc6-h-w6", {scale:1}, {scale:1.07, duration:0.5, yoyo:true, repeat:1, ease:"sine.inOut"}, 3.420);
+tl.fromTo("#sc6-h-w7", {scale:1}, {scale:1.07, duration:0.5, yoyo:true, repeat:1, ease:"sine.inOut"}, 3.840);
+tl.to("#sc6-attr", {opacity:0.55, duration:0.8}, 3.900);
+tl.fromTo("#sc6-line .w", {opacity:0, y:22}, {opacity:1, y:0, duration:0.50, ease:"power2.out", stagger:0.180}, 6.800);
+window.__timelines["sc6"] = tl;
+</script>
+</template>
+</body>
+</html>

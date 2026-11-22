@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "renderer_family": "animation-first",
+  "render_runtime": "hyperframes",
+  "composition_mode": "atelier",
+  "cuts": [
+    {
+      "id": "cut-1",
+      "source": "hyperframes:compositions/sc1.html",
+      "in_seconds": 0,
+      "out_seconds": 8,
+      "layer": "primary",
+      "transition_in": "fade",
+      "transition_out": "none",
+      "transition_duration": 0.0,
+      "reason": "الفراغ — غياب الموعد نفسه"
+    },
+    {
+      "id": "cut-2",
+      "source": "hyperframes:compositions/sc2.html",
+      "in_seconds": 8,
+      "out_seconds": 16,
+      "layer": "primary",
+      "transition_in": "none",
+      "transition_out": "none",
+      "transition_duration": 0.0,
+      "reason": "الخط المرسوم — الآية كجسم يُرسم"
+    },
+    {
+      "id": "cut-3",
+      "source": "hyperframes:compositions/sc3.html",
+      "in_seconds": 16,
+      "out_seconds": 24,
+      "layer": "primary",
+      "transition_in": "none",
+      "transition_out": "none",
+      "transition_duration": 0.0,
+      "reason": "شبكة الازدحام تنفرج أمام الآية"
+    },
+    {
+      "id": "cut-4",
+      "source": "hyperframes:compositions/sc4.html",
+      "in_seconds": 24,
+      "out_seconds": 32,
+      "layer": "primary",
+      "transition_in": "none",
+      "transition_out": "none",
+      "transition_duration": 0.0,
+      "reason": "المسار المنحرف بخمس نقاط تصحيح"
+    },
+    {
+      "id": "cut-5",
+      "source": "hyperframes:compositions/sc5.html",
+      "in_seconds": 32,
+      "out_seconds": 40,
+      "layer": "primary",
+      "transition_in": "none",
+      "transition_out": "none",
+      "transition_duration": 0.0,
+      "reason": "حرف مفرَّغ يُملأ من داخله"
+    },
+    {
+      "id": "cut-6",
+      "source": "hyperframes:compositions/sc6.html",
+      "in_seconds": 40,
+      "out_seconds": 50,
+      "layer": "primary",
+      "transition_in": "none",
+      "transition_out": "none",
+      "transition_duration": 0.0,
+      "reason": "الضوء يتراكم داخل الحروف"
+    },
+    {
+      "id": "cut-7",
+      "source": "hyperframes:compositions/sc7.html",
+      "in_seconds": 50,
+      "out_seconds": 55,
+      "layer": "primary",
+      "transition_in": "none",
+      "transition_out": "none",
+      "transition_duration": 0.0,
+      "reason": "كلمتان متقابلتان تُوزنان"
+    },
+    {
+      "id": "cut-8",
+      "source": "hyperframes:compositions/sc8.html",
+      "in_seconds": 55,
+      "out_seconds": 60,
+      "layer": "primary",
+      "transition_in": "none",
+      "transition_out": "fade",
+      "transition_duration": 0.0,
+      "reason": "الشبكة الكاملة — الجهاز المميز لأول وآخر مرة"
+    },
+    {
+      "id": "cut-rail",
+      "source": "hyperframes:compositions/rail.html",
+      "in_seconds": 8,
+      "out_seconds": 50,
+      "layer": "overlay",
+      "transition_in": "none",
+      "transition_out": "none",
+      "transition_duration": 0.0,
+      "reason": "شريط تقدّم هامشي عبر المحطات الخمس وحدها. عنصر بنائي صامت، ليس الجهاز المميز وليس موضوعاً بصرياً لأي مشهد."
+    }
+  ],
+  "audio": {
+    "music": {
+      "asset_id": "music-bed-60s",
+      "volume": 1.0,
+      "fade_in_seconds": 2.0,
+      "fade_out_seconds": 3.5
+    }
+  },
+  "subtitles": {
+    "enabled": false
+  },
+  "metadata": {
+    "delivery_mode": "silent",
+    "composition_architecture": "modular: index.html رقيق (9 فتحات + مسار صوتي واحد في الجذر) + compositions/<scene>.html لكل مشهد. البناء الأول كان monolithic فرفضه lint بعشر ملاحظات (nested_structure_needs_subcomposition × 9 + timeline_track_too_dense)، و composition-patterns.md «Pick modular when» ينطبق على هذا المقطع في كل سطر: ثمانية قطوع واضحة، ومسار صوتي متصل فوق مقاطع بصرية متعدّدة. أُعيد البناء modular.",
+    "no_subtitles_reason": "لا كلام يُترجَم (d-017). النص كله معروض على الشاشة أصلاً فالترجمة تكرار حرفي. مخالفة مقصودة ومعلنة لقاعدة edit-director «Subtitles are mandatory for all explainer content» — القاعدة مكتوبة لمقطع ناطق.",
+    "no_ducking_reason": "لا تعليق يُخفَض الموسيقى تحته. مسار صوتي واحد.",
+    "gates_run": {
+      "lint": "0 errors, 0 warnings",
+      "validate": "0 console errors, 20 text elements pass WCAG AA",
+      "inspect": "0 layout issues across 9 samples",
+      "snapshot_review": "كل المشاهد الثمانية فُحصت بصرياً قبل الإخراج"
+    },
+    "arabic_shaping_verified": "المخاطرة التنفيذية الأولى المعلنة منذ خطة المشاهد — صحة تشكيل الحروف واتصالها واتجاه RTL — أُغلقت بالمعاينة: اللقطات تُظهر اتصالاً سليماً وتراكباً صحيحاً لعلامات الرسم العثماني. السبب البنيوي: النص نص حقيقي بخط مضمَّن، لا مسارات SVG مستخرجة."
+  }
+}

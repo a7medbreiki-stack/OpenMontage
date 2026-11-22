@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8" /><title>sc4</title></head>
+<body>
+<template>
+<style>
+*{box-sizing:border-box}
+.scripture{font-family:'Amiri',serif;font-weight:400;color:#EDE4D3;text-align:center;
+  line-height:1.95}
+.dawah{font-family:'Cairo',sans-serif;font-weight:400;color:#EDE4D3;text-align:right;
+  line-height:1.75}
+.attr{font-family:'Cairo',sans-serif;font-weight:400;font-size:30px;opacity:0;
+  text-align:center;color:#EDE4D3;letter-spacing:.02em}
+.w{display:inline-block}
+.zone-scripture{position:absolute;left:90px;right:90px;top:560px;min-height:540px;
+  display:flex;align-items:center;justify-content:center}
+.zone-attr{position:absolute;left:90px;right:90px;top:1140px}
+.zone-dawah{position:absolute;left:90px;right:90px;top:1330px;
+  display:flex;align-items:flex-start;justify-content:flex-end}
+.sz-xl{font-size:150px}.sz-lg{font-size:120px}.sz-md{font-size:86px;max-width:900px}
+.sz-dawah{font-size:52px;max-width:880px}
+
+#sc4-root{position:absolute;inset:0;background:#C9A14A;overflow:hidden}
+#sc4-root .scripture,#sc4-root .dawah,#sc4-root .attr{color:#141C2E}
+.seg{position:absolute;height:3px;background:#141C2E;opacity:.85;display:block;
+  transform-origin:left center}
+.dot{position:absolute;width:26px;height:26px;border-radius:50%;display:block;
+  border:3px solid #141C2E;background:#C9A14A;opacity:0}
+</style>
+<div id="sc4-root" data-composition-id="sc4" data-width="1080"
+     data-height="1920" data-duration="8">
+<div id="sc4-diagram"><div class="seg" id="sc4-seg-0" style="left:120px;top:760px;width:240.8px;transform:rotate(-41.63deg)"></div><div class="seg" id="sc4-seg-1" style="left:300px;top:600px;width:208.8px;transform:rotate(16.70deg)"></div><div class="seg" id="sc4-seg-2" style="left:500px;top:660px;width:268.7px;transform:rotate(-45.00deg)"></div><div class="seg" id="sc4-seg-3" style="left:690px;top:470px;width:177.2px;transform:rotate(16.39deg)"></div><div class="seg" id="sc4-seg-4" style="left:860px;top:520px;width:236.0px;transform:rotate(-53.62deg)"></div><div class="dot" id="sc4-dot-0" style="left:287px;top:587px"></div><div class="dot" id="sc4-dot-1" style="left:487px;top:647px"></div><div class="dot" id="sc4-dot-2" style="left:677px;top:457px"></div><div class="dot" id="sc4-dot-3" style="left:847px;top:507px"></div><div class="dot" id="sc4-dot-4" style="left:987px;top:317px"></div></div><div class="zone-scripture"><div class="scripture sz-md" id="sc4-q"><span class="w" id="sc4-q-w0">إِنَّ</span> <span class="w" id="sc4-q-w1">ٱلصَّلَوٰةَ</span> <span class="w" id="sc4-q-w2">تَنْهَىٰ</span> <span class="w" id="sc4-q-w3">عَنِ</span> <span class="w" id="sc4-q-w4">ٱلْفَحْشَآءِ</span> <span class="w" id="sc4-q-w5">وَٱلْمُنكَرِ</span></div></div><div class="zone-attr"><div class="attr" id="sc4-attr">العنكبوت ٤٥</div></div><div class="zone-dawah" id="sc4-line"><div class="dawah sz-dawah"><span class="w" id="sc4-d-w0">وقفةٌ</span> <span class="w" id="sc4-d-w1">تصحّح</span> <span class="w" id="sc4-d-w2">المسار</span></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+tl.fromTo(".seg", {scaleX:0}, {scaleX:1, duration:0.52, ease:"power1.inOut", stagger:0.46}, 0.200);
+tl.fromTo(".dot", {opacity:0, scale:0.4}, {opacity:1, scale:1, duration:0.34, ease:"back.out(2)", stagger:0.46}, 0.600);
+tl.fromTo("#sc4-q .w", {opacity:0, y:0}, {opacity:1, y:0, duration:0.80, ease:"power2.out", stagger:0.300}, 0.100);
+tl.to("#sc4-attr", {opacity:0.55, duration:0.8}, 2.600);
+tl.fromTo("#sc4-line .w", {opacity:0, y:22}, {opacity:1, y:0, duration:0.50, ease:"power2.out", stagger:0.170}, 5.800);
+window.__timelines["sc4"] = tl;
+</script>
+</template>
+</body>
+</html>

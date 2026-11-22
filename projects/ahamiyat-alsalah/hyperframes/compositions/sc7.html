@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8" /><title>sc7</title></head>
+<body>
+<template>
+<style>
+*{box-sizing:border-box}
+.scripture{font-family:'Amiri',serif;font-weight:400;color:#EDE4D3;text-align:center;
+  line-height:1.95}
+.dawah{font-family:'Cairo',sans-serif;font-weight:400;color:#EDE4D3;text-align:right;
+  line-height:1.75}
+.attr{font-family:'Cairo',sans-serif;font-weight:400;font-size:30px;opacity:0;
+  text-align:center;color:#EDE4D3;letter-spacing:.02em}
+.w{display:inline-block}
+.zone-scripture{position:absolute;left:90px;right:90px;top:560px;min-height:540px;
+  display:flex;align-items:center;justify-content:center}
+.zone-attr{position:absolute;left:90px;right:90px;top:1140px}
+.zone-dawah{position:absolute;left:90px;right:90px;top:1330px;
+  display:flex;align-items:flex-start;justify-content:flex-end}
+.sz-xl{font-size:150px}.sz-lg{font-size:120px}.sz-md{font-size:86px;max-width:900px}
+.sz-dawah{font-size:52px;max-width:880px}
+
+#sc7-root{position:absolute;inset:0;background:#141C2E;overflow:hidden}
+#sc7-pair{position:absolute;left:0;right:0;top:470px;text-align:center;
+  font-family:'Cairo',sans-serif;font-size:116px;color:#EDE4D3}
+#sc7-cost,#sc7-appt{display:block;padding:30px 0;opacity:0}
+#sc7-rule{width:620px;height:2px;margin:26px auto;display:block;
+  background:#EDE4D3;opacity:.5;transform-origin:center}
+#sc7-cta{position:absolute;left:90px;right:90px;top:1120px;text-align:center;opacity:0;
+  font-family:'Cairo',sans-serif;font-size:62px;color:#EDE4D3;line-height:1.7}
+</style>
+<div id="sc7-root" data-composition-id="sc7" data-width="1080"
+     data-height="1920" data-duration="5">
+<div id="sc7-pair"><div id="sc7-cost">تكاليف</div><div id="sc7-rule"></div><div id="sc7-appt">مواعيد</div></div><div id="sc7-cta">صلاتُك القادمة… في وقتها</div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+tl.fromTo("#sc7-cost,#sc7-appt", {opacity:0, y:20}, {opacity:1, y:0, duration:0.6, ease:"power2.out", stagger:0.22}, 0.400);
+tl.fromTo("#sc7-rule", {scaleX:0}, {scaleX:1, duration:0.7, ease:"power2.inOut"}, 0.900);
+tl.to("#sc7-cost", {opacity:0.42, duration:1.0, ease:"sine.inOut"}, 1.500);
+tl.fromTo("#sc7-appt", {scale:1}, {scale:1.06, duration:1.0, ease:"power2.out"}, 1.500);
+tl.fromTo("#sc7-cta", {opacity:0, y:26}, {opacity:1, y:0, duration:0.9, ease:"power2.out"}, 2.400);
+window.__timelines["sc7"] = tl;
+</script>
+</template>
+</body>
+</html>

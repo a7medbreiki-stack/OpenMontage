@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8" /><title>sc5</title></head>
+<body>
+<template>
+<style>
+*{box-sizing:border-box}
+.scripture{font-family:'Amiri',serif;font-weight:400;color:#EDE4D3;text-align:center;
+  line-height:1.95}
+.dawah{font-family:'Cairo',sans-serif;font-weight:400;color:#EDE4D3;text-align:right;
+  line-height:1.75}
+.attr{font-family:'Cairo',sans-serif;font-weight:400;font-size:30px;opacity:0;
+  text-align:center;color:#EDE4D3;letter-spacing:.02em}
+.w{display:inline-block}
+.zone-scripture{position:absolute;left:90px;right:90px;top:560px;min-height:540px;
+  display:flex;align-items:center;justify-content:center}
+.zone-attr{position:absolute;left:90px;right:90px;top:1140px}
+.zone-dawah{position:absolute;left:90px;right:90px;top:1330px;
+  display:flex;align-items:flex-start;justify-content:flex-end}
+.sz-xl{font-size:150px}.sz-lg{font-size:120px}.sz-md{font-size:86px;max-width:900px}
+.sz-dawah{font-size:52px;max-width:880px}
+
+#sc5-root{position:absolute;inset:0;overflow:hidden;
+  background:radial-gradient(circle at 50% 46%,#B4562F 0%,#8C3F22 62%,#6E3119 100%)}
+#sc5-glyph,#sc5-glyph-fill{position:absolute;left:0;right:0;top:560px;text-align:center;
+  font-family:'Amiri',serif;font-size:540px;line-height:1}
+#sc5-glyph{-webkit-text-stroke:4px rgba(237,228,211,.5);color:transparent}
+#sc5-glyph-fill{color:#EDE4D3;opacity:0}
+#sc5-root .zone-scripture{top:210px;min-height:230px}
+#sc5-root .zone-attr{top:470px}
+#sc5-line{top:1420px;justify-content:center}
+#sc5-line .dawah{font-size:76px;text-align:center}
+</style>
+<div id="sc5-root" data-composition-id="sc5" data-width="1080"
+     data-height="1920" data-duration="8">
+<div id="sc5-glyph">ص</div><div id="sc5-glyph-fill">ص</div><div class="zone-scripture"><div class="scripture sz-md" id="sc5-q"><span class="w" id="sc5-q-w0">وَأَقِمِ</span> <span class="w" id="sc5-q-w1">ٱلصَّلَوٰةَ</span> <span class="w" id="sc5-q-w2">لِذِكْرِىٓ</span></div></div><div class="zone-attr"><div class="attr" id="sc5-attr">طه ١٤</div></div><div class="zone-dawah" id="sc5-line"><div class="dawah"><span class="w" id="sc5-d-w0">أن</span> <span class="w" id="sc5-d-w1">تَذكُر…</span> <span class="w" id="sc5-d-w2">وأن</span> <span class="w" id="sc5-d-w3">تُذكَر</span></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+tl.fromTo("#sc5-q .w", {opacity:0, y:0}, {opacity:1, y:0, duration:0.90, ease:"power2.out", stagger:0.380}, 0.500);
+tl.fromTo("#sc5-glyph-fill", {opacity:0, scale:0.86}, {opacity:1, scale:1, duration:2.4, ease:"power2.out"}, 1.400);
+tl.to("#sc5-attr", {opacity:0.55, duration:0.8}, 2.300);
+tl.fromTo("#sc5-line .w", {opacity:0, y:22}, {opacity:1, y:0, duration:0.50, ease:"power2.out", stagger:0.340}, 4.500);
+tl.to("#sc5-d-w3", {color:"#FFF6E4", duration:1.0, ease:"sine.inOut"}, 5.900);
+window.__timelines["sc5"] = tl;
+</script>
+</template>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-11-18",
+  "mode": "silent",
+  "rule": "Qur'an+hadith -> Amiri family only; da'wah+attribution -> Cairo only",
+  "fonts_tested": {
+    "Amiri-Regular": 1699,
+    "Amiri-Bold": 1548,
+    "AmiriQuran-Regular": 266,
+    "Cairo": 699
+  },
+  "strings_tested": 22,
+  "gaps": [],
+  "note": "إعادة فحص كاملة بعد تغيير نصوص الشاشة في النمط الصامت. كل حرف في كل سلسلة جديدة مُغطّى بالخط المسنَد إليه حسب نظام الخطوط الثنائي. Cairo لا يزال ينقصه U+06ED و U+06DF لكنه لا يحمل أي نص شرعي فلا أثر."
+}

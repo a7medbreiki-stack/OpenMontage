@@ -1,0 +1,80 @@
+{
+  "version": "1.0",
+  "output_path": "projects/ahamiyat-alsalah/renders/final.mp4",
+  "status": "pass",
+  "checks": {
+    "technical_probe": {
+      "valid_container": true,
+      "duration_seconds": 60.0,
+      "resolution": "1080x1920",
+      "fps": 30,
+      "has_audio": true,
+      "codec": "h264 / aac 48kHz stereo",
+      "file_size_bytes": 5156475,
+      "issues": []
+    },
+    "visual_spotcheck": {
+      "frames_sampled": 8,
+      "frame_paths": [
+        "renders/.verify/00.png",
+        "renders/.verify/01.png",
+        "renders/.verify/02.png",
+        "renders/.verify/03.png",
+        "renders/.verify/04.png",
+        "renders/.verify/05.png",
+        "renders/.verify/06.png",
+        "renders/.verify/07.png"
+      ],
+      "black_frames_detected": false,
+      "broken_overlays": false,
+      "missing_assets": false,
+      "unreadable_text": false,
+      "issues": []
+    },
+    "audio_spotcheck": {
+      "narration_present": false,
+      "music_present": true,
+      "unexpected_silence": false,
+      "clipping_detected": false,
+      "mix_intelligible": true,
+      "issues": [
+        "لا تعليق صوتي بقرار المستخدم (d-015, d-018) — narration_present=false مقصود لا عيب"
+      ]
+    },
+    "promise_preservation": {
+      "promise_type": "motion_led",
+      "motion_required": true,
+      "motion_delivered": true,
+      "quality_floor": "presentable",
+      "floor_met": true,
+      "runtime_swap_detected": false,
+      "render_runtime_used": "hyperframes",
+      "notes": "وعد التسليم محفوظ: الحركة هي العمود وقد نُفّذت — 54 حركة موزّعة على تسع تراكيب فرعية، ولا لقطة ساكنة. ما سقط هو التعليق الصوتي وهو طبقة ثانية لا العمود، وسقوطه باعتماد صريح من المستخدم."
+    },
+    "subtitle_check": {
+      "subtitles_present": false,
+      "burned_in": false,
+      "timing_accurate": null,
+      "notes": "مُسقطة عمداً (d-017): لا كلام يُترجَم، والنص كله معروض على الشاشة أصلاً. مطلب «يُفهَم بلا صوت» محقَّق ببنية المقطع لا بطبقة ترجمة."
+    }
+  },
+  "issues_found": [],
+  "recommended_action": "present_to_user",
+  "metadata": {
+    "delivery_mode": "silent",
+    "render_time": "4m 40.7s · 1800 frames · 1 worker · screenshot capture",
+    "measured_loudness": "Integrated -17.9 LUFS (target -18) · LRA 2.6 LU · peak -4.93 dBFS",
+    "automated_checks": {
+      "blackdetect": "none",
+      "silencedetect(-50dB/1.5s)": "none",
+      "hyperframes lint": "0 errors 0 warnings",
+      "hyperframes validate": "0 console errors · 20 text elements pass WCAG AA",
+      "hyperframes inspect": "0 layout issues across 9 samples"
+    },
+    "reverse_distinctness_review": "اختبار التميّز العكسي (art-direction §6.3): هل يمكن لإطار واحد أن ينتمي إلى فيديو دعوي آخر؟ لا. ثمانية مشاهد بثمانية مواضيع بصرية متمايزة — الفراغ، الآية تُرسم، شبكة ازدحام تنفرج، مسار منحرف بخمس نقاط، حرف مفرَّغ يُملأ، ضوء يتراكم في الحروف، كلمتان تُوزنان، ثم الشبكة الزخرفية الكاملة. ولا واحد من الأنماط المرفوضة في §7 حاضر: لا صورة مسجد، لا سماء ساكنة، لا خط افتراضي، لا نبرة تخويف، لا ادعاء رقمي. الجهاز المميز ظهر مرة واحدة في sc8 كما يقضي bespoke-composition §1.5.",
+    "scripture_integrity": "كل نص قرآني على الشاشة مُتحقَّق آلياً كسلسلة فرعية حرفية من research_brief (المصدر: api.alquran.cloud رسم عثماني) — لا حرف كُتب من الذاكرة ولا مُرّر إلى مولّد صور. الحديثان بالرسم الإملائي مع تخريجهما ظاهراً على الشاشة.",
+    "open_risks": [
+      "المراجعة البصرية تمّت على لقطات ثابتة وإطارات مستخرجة، لا بمشاهدة متصلة — إيقاع الانتقالات بين المشاهد لم يُقيَّم إلا على الورق."
+    ]
+  }
+}

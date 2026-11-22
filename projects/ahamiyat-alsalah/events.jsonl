@@ -1,0 +1,8 @@
+{"ts": "2026-11-18T14:50:00.529772+00:00", "call_id": "7b3cbdc7e3354dd390e9ea9a2c237872", "tool": "pixabay_music", "event": "start", "output_path": "projects/ahamiyat-alsalah/assets/music/background_music.mp3"}
+{"ts": "2026-11-18T14:50:04.343158+00:00", "call_id": "7b3cbdc7e3354dd390e9ea9a2c237872", "tool": "pixabay_music", "event": "finish", "output_path": "projects/ahamiyat-alsalah/assets/music/background_music.mp3", "success": true, "cost_usd": 0.0, "duration_s": 3.83}
+{"ts": "2026-11-18T15:12:08.297025+00:00", "call_id": "930fa860a8fd4ad699be283a4039b8a9", "tool": "audio_mixer", "event": "start", "output_path": "C:\\Users\\Sohar\\Documents\\OpenMontage\\projects\\ahamiyat-alsalah\\assets\\music\\music_bed_60s.mp3"}
+{"ts": "2026-11-18T15:12:16.877516+00:00", "call_id": "930fa860a8fd4ad699be283a4039b8a9", "tool": "audio_mixer", "event": "finish", "output_path": "C:\\Users\\Sohar\\Documents\\OpenMontage\\projects\\ahamiyat-alsalah\\assets\\music\\music_bed_60s.mp3", "success": true, "cost_usd": 0.0, "duration_s": 8.58}
+{"ts": "2026-11-22T17:45:23.636804+00:00", "call_id": "d2cc58fcbe254c63aa75b9513066c278", "tool": "export_bundle", "event": "start"}
+{"ts": "2026-11-22T17:45:23.877997+00:00", "call_id": "d2cc58fcbe254c63aa75b9513066c278", "tool": "export_bundle", "event": "finish", "success": true, "cost_usd": 0.0, "duration_s": 0.25}
+{"ts": "2026-11-22T17:45:49.602488+00:00", "call_id": "c48383b31ab34a78bd1dfb538a89cb62", "tool": "export_bundle", "event": "start"}
+{"ts": "2026-11-22T17:45:49.828989+00:00", "call_id": "c48383b31ab34a78bd1dfb538a89cb62", "tool": "export_bundle", "event": "finish", "success": true, "cost_usd": 0.0, "duration_s": 0.22}

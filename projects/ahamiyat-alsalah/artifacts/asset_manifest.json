@@ -1,0 +1,122 @@
+{
+  "version": "1.0",
+  "assets": [
+    {
+      "id": "music-bg",
+      "type": "music",
+      "subtype": "background",
+      "path": "assets/music/background_music.mp3",
+      "source_tool": "pixabay_music",
+      "scene_id": "all",
+      "provider": "pixabay",
+      "license": "Pixabay Content License (free, no attribution required)",
+      "duration_seconds": 113.711,
+      "format": "mp3",
+      "cost_usd": 0.0,
+      "generation_summary": "بحث وتنزيل من Pixabay Music باستعلام «calm ambient oud strings meditative instrumental». المسار: «Ambient Calm» للفنان AtlasAudio. 113.7 ثانية @ 256kbps — أطول من مدة المقطع (60ث) فلا يحتاج تكراراً. تحقّق مستقل بـ ffprobe: format=mp3, duration=113.711, bit_rate=256000. ملاحظة: الأداة أرجعت HTTP 403 في المحاولة الأولى ثم نجحت في إعادة المحاولة — متوقّع لأنها تعمل بكشط الموقع."
+    },
+    {
+      "id": "font-amiri-regular",
+      "type": "font",
+      "path": "assets/fonts/Amiri-Regular.ttf",
+      "source_tool": "curl",
+      "scene_id": "sc2,sc3,sc4,sc5,sc6,sc8",
+      "provider": "google_fonts",
+      "license": "OFL 1.1",
+      "cost_usd": 0.0,
+      "original_url": "https://github.com/google/fonts/raw/main/ofl/amiri/Amiri-Regular.ttf",
+      "generation_summary": "الخط النَسخي المعتمد لكل النص الشرعي. تغطية كاملة مُختبَرة لكل علامات الرسم العثماني في المقطع."
+    },
+    {
+      "id": "font-amiri-bold",
+      "type": "font",
+      "path": "assets/fonts/Amiri-Bold.ttf",
+      "source_tool": "curl",
+      "scene_id": "sc8",
+      "provider": "google_fonts",
+      "license": "OFL 1.1",
+      "cost_usd": 0.0,
+      "original_url": "https://github.com/google/fonts/raw/main/ofl/amiri/Amiri-Bold.ttf",
+      "generation_summary": "وزن ثقيل لحديث الذروة «والصلاةُ نور». تغطية كاملة مُختبَرة."
+    },
+    {
+      "id": "font-amiriquran",
+      "type": "font",
+      "path": "assets/fonts/AmiriQuran-Regular.ttf",
+      "source_tool": "curl",
+      "scene_id": "sc2,sc3,sc4,sc5",
+      "provider": "google_fonts",
+      "license": "OFL 1.1",
+      "cost_usd": 0.0,
+      "original_url": "https://github.com/google/fonts/raw/main/ofl/amiriquran/AmiriQuran-Regular.ttf",
+      "generation_summary": "بديل احتياطي مخصّص للنص القرآني (تصميمه موجَّه للمصحف). تغطية كاملة مُختبَرة. يُستخدم إن ظهر خلل في تراكب العلامات عند الإخراج."
+    },
+    {
+      "id": "font-cairo",
+      "type": "font",
+      "path": "assets/fonts/Cairo.ttf",
+      "source_tool": "curl",
+      "scene_id": "sc1,sc2,sc3,sc4,sc5,sc6,sc7,sc8",
+      "provider": "google_fonts",
+      "license": "OFL 1.1",
+      "cost_usd": 0.0,
+      "original_url": "https://github.com/google/fonts/raw/main/ofl/cairo/Cairo-variable.ttf",
+      "generation_summary": "الخط الهندسي الحديث المتغيّر (slnt,wght) للنص التوعوي وحده. تغطية كاملة لكل النص التوعوي والأرقام العربية-الهندية. ينقصه U+06ED و U+06DF (علامتا ضبط قرآنيتان) — غير مؤثّر لأنه لا يحمل نصاً شرعياً إطلاقاً بحكم نظام الخطوط الثنائي."
+    },
+    {
+      "id": "font-coverage-report",
+      "type": "font",
+      "path": "artifacts/font_coverage_report.json",
+      "source_tool": "fontTools",
+      "scene_id": "all",
+      "cost_usd": 0.0,
+      "generation_summary": "تقرير اختبار تغطية الحروف: فحص cmap لكل خط مقابل كل نص شرعي وتوعوي في المقطع حرفاً بحرف."
+    },
+    {
+      "id": "music-bed-60s",
+      "type": "music",
+      "subtype": "final_bed",
+      "path": "assets/music/music_bed_60s.mp3",
+      "source_tool": "ffmpeg",
+      "scene_id": "all",
+      "provider": "pixabay",
+      "license": "Pixabay Content License (free, no attribution required)",
+      "duration_seconds": 60.0,
+      "format": "mp3",
+      "cost_usd": 0.0,
+      "generation_summary": "الصوت الوحيد في المقطع. قُصّ من background_music.mp3 (113.7ث) إلى 60.000ث بالضبط، مع تلاشٍ داخل 0→2ث وتلاشٍ خارج 56.5→60ث، وتسوية جهارة loudnorm I=-18 LUFS / TP=-1.5. مستوى -18 LUFS أخفض من المعتاد لمقطع ناطق: لا تعليق يزاحمه، فالموسيقى تحمل الزمن ولا تطلب الانتباه. لم يُستخدم audio_mixer لأن عملية mix لا تقصّ: مخرجها بقي 113.7ث فوقع التلاشي الخارج عند 110ث بدل نهاية الفيلم — عيب كان سيظهر في الإخراج النهائي. تُحقّق بـ ffprobe: duration=60.000000, 192kbps."
+    },
+    {
+      "id": "font-coverage-report-silent",
+      "type": "font",
+      "subtype": "verification_report",
+      "path": "artifacts/font_coverage_report_silent.json",
+      "source_tool": "fontTools",
+      "scene_id": "all",
+      "cost_usd": 0.0,
+      "generation_summary": "إعادة فحص تغطية الحروف على نصوص الشاشة الجديدة بعد التحوّل إلى النمط الصامت — النصوص تغيّرت فالتقرير الأول لم يبقَ كافياً. صفر فجوات: كل حرف في كل سلسلة مُغطّى بالخط المسنَد إليه."
+    }
+  ],
+  "total_cost_usd": 0.0,
+  "metadata": {
+    "project_id": "ahamiyat-alsalah",
+    "stage": "assets",
+    "status": "complete",
+    "completed": [
+      "music",
+      "music_bed_60s",
+      "fonts",
+      "font_coverage_verification",
+      "screen_text_read_time_audit",
+      "quran_provenance_gate"
+    ],
+    "pending": [],
+    "font_coverage_finding": "اختبار حاسم أُجري بـ fontTools على cmap كل خط مقابل كل نص شرعي في المقطع: Amiri-Regular و Amiri-Bold و AmiriQuran-Regular تغطي كل علامات الرسم العثماني تغطيةً كاملة. أما Aref Ruqaa و Cairo فينقصهما U+06ED (ميم صغيرة عالية) و U+06DF (صفر مستدير صغير عالٍ) — وهما واردتان فعلاً في آيتي النساء 103 والبقرة 45 المعروضتين في المقطع. الأثر: Aref Ruqaa أُقصي نهائياً من المشروع، وCairo حُصر في النص التوعوي وحده (وهو ما لا يحمل أي علامة قرآنية، وتغطيته له كاملة). لو استُخدم أيٌّ منهما للنص القرآني لظهرت العلامتان مربعاً فارغاً أو حُذفتا صامتاً — تحريف بصري لنص قرآني على الشاشة.",
+    "music_note": "freesound_music وكل مزوّدي توليد الموسيقى الثمانية غير مُهيَّئين؛ pixabay_music نجح فلا حاجة إلى music_library/.",
+    "tts_blocker": "ELEVENLABS_API_KEY موجود في .env بقيمة فارغة، وelevenlabs_tts وfal_elevenlabs_tts كلاهما unavailable في السجل (تم التحقق ثلاث مرات في ثلاث جولات متتالية). التعليق الصوتي السبعة مقاطع لم يُولَّد ولم يُستدعَ أي توليد مدفوع. لن يُستبدل المزوّد بغيره صامتاً ولن يُحوَّل المقطع إلى إصدار صامت بلا قرار معلن من المستخدم.",
+    "delivery_mode": "silent",
+    "narration_note": "لا تعليق صوتي (d-015, d-018 باعتماد المستخدم). المقاطع السبعة لم تُولَّد ولم يُستدعَ أي توليد مدفوع في المشروع كله. الكلفة الكلية 0.00$ مقابل 0.22$ مقدَّرة في المقترح.",
+    "subtitle_note": "أُسقطت subtitle_gen: لا كلام يُترجَم، والنص كله معروض على الشاشة أصلاً فالترجمة تكرار حرفي. مطلب «يُفهَم بلا صوت» صار محقَّقاً بنية المقطع لا بطبقة إضافية (d-017).",
+    "audio_note": "مسار صوتي واحد: الموسيقى. لا خفض (ducking) لأنه لا تعليق يُخفَض تحته."
+  }
+}

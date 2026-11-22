@@ -1,0 +1,184 @@
+{
+  "version": "1.0",
+  "project_id": "ahamiyat-alsalah",
+  "pipeline_type": "animated-explainer",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-11-22T17:43:47.668106+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "render_grammar": "animation-first",
+      "render_time_seconds": 280.7,
+      "outputs": [
+        {
+          "path": "projects/ahamiyat-alsalah/renders/final.mp4",
+          "format": "mp4",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "resolution": "1080x1920",
+          "fps": 30,
+          "duration_seconds": 60.0,
+          "file_size_bytes": 5156475,
+          "platform_target": "vertical-9x16"
+        }
+      ],
+      "slideshow_risk_score": {
+        "average": 0.1,
+        "verdict": "low \u2014 motion is continuous and native to each scene (text reveals, drawn chart path, rotating geometric figure, animated rail); no still image is held as a cut. blackdetect found no frozen black holds, and the 8 sampled frames show distinct in-scene motion states rather than static cards."
+      },
+      "decision_log_ref": "projects/ahamiyat-alsalah/artifacts/decision_log.json",
+      "final_review_ref": "projects/ahamiyat-alsalah/artifacts/final_review.json",
+      "verification_notes": [
+        "ffprobe: container mov,mp4,m4a,3gp,3g2,mj2 \u00b7 60.000000s \u00b7 688 kb/s \u00b7 5,156,475 bytes. Video h264 (High) yuv420p 1080x1920 @ 30/1 fps, 1800 frames (exact, 0.0% deviation from the 60s target). Audio aac (LC) 48000 Hz stereo fltp.",
+        "ebur128 (independent re-measure): Integrated -17.9 LUFS (target -18 LUFS, within 0.1 LU) \u00b7 LRA 2.6 LU (low -19.7, high -17.1) \u00b7 threshold -28.1 LUFS \u00b7 true peak -4.4 dBFS. No clipping.",
+        "Peak discrepancy vs final_review.json: that artifact records 'peak -4.93 dBFS' (sample peak) while this pass measured true peak -4.4 dBFS. Both are far below 0 dBFS; the difference is the measurement type, not a change in the file.",
+        "blackdetect (d=0.1, pix_th=0.10): no matches \u2014 no black or near-black stretches anywhere in the 60s.",
+        "silencedetect (n=-50dB, d=1.5): no matches \u2014 the music bed is continuous end to end, consistent with the silent (no-narration) delivery mode in d-015/d-018.",
+        "Visual spot-check: 8 sampled frames in renders/.verify/ (00-07) plus the contact sheet reviewed. All 8 scenes render; Arabic shaping and ligatures correct in Uthmani script, naskh body, and the oversized '\u0635' glyph; no broken overlays, no missing assets, text legible at 9:16. Partially-faded secondary lines in samples 03/04/06 are mid-transition states of the native text reveals, not defects.",
+        "Runtime promise preserved: edit_decisions.render_runtime = hyperframes and the render was produced by HyperFrames screenshot capture (1800 frames, 1 worker). No runtime swap.",
+        "Subtitles absent by design (d-017); no subtitle track expected or found."
+      ],
+      "warnings": [
+        "Review of motion quality was performed on sampled stills and the ffprobe/ebur128 probes, not on continuous playback. Inter-frame judder, if any, would not be caught by this method. Carried forward from final_review.json as the single open risk."
+      ],
+      "metadata": {
+        "project_id": "ahamiyat-alsalah",
+        "pipeline": "animated-explainer",
+        "render_runtime": "hyperframes",
+        "composition_mode": "atelier",
+        "renderer_family": "animation-first",
+        "delivery_mode": "silent",
+        "render_method": "screenshot capture \u00b7 1800 frames \u00b7 1 worker",
+        "render_log": "projects/ahamiyat-alsalah/renders/render.log",
+        "verification_frames": "projects/ahamiyat-alsalah/renders/.verify/",
+        "verified_at": "2026-11-22",
+        "verification_scope": "independent re-probe of the delivered file; not a transcription of the earlier review"
+      }
+    },
+    "final_review": {
+      "version": "1.0",
+      "output_path": "projects/ahamiyat-alsalah/renders/final.mp4",
+      "status": "pass",
+      "checks": {
+        "technical_probe": {
+          "valid_container": true,
+          "duration_seconds": 60.0,
+          "resolution": "1080x1920",
+          "fps": 30,
+          "has_audio": true,
+          "codec": "h264 / aac 48kHz stereo",
+          "file_size_bytes": 5156475,
+          "issues": []
+        },
+        "visual_spotcheck": {
+          "frames_sampled": 8,
+          "frame_paths": [
+            "renders/.verify/00.png",
+            "renders/.verify/01.png",
+            "renders/.verify/02.png",
+            "renders/.verify/03.png",
+            "renders/.verify/04.png",
+            "renders/.verify/05.png",
+            "renders/.verify/06.png",
+            "renders/.verify/07.png"
+          ],
+          "black_frames_detected": false,
+          "broken_overlays": false,
+          "missing_assets": false,
+          "unreadable_text": false,
+          "issues": []
+        },
+        "audio_spotcheck": {
+          "narration_present": false,
+          "music_present": true,
+          "unexpected_silence": false,
+          "clipping_detected": false,
+          "mix_intelligible": true,
+          "issues": [
+            "\u0644\u0627 \u062a\u0639\u0644\u064a\u0642 \u0635\u0648\u062a\u064a \u0628\u0642\u0631\u0627\u0631 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645 (d-015, d-018) \u2014 narration_present=false \u0645\u0642\u0635\u0648\u062f \u0644\u0627 \u0639\u064a\u0628"
+          ]
+        },
+        "promise_preservation": {
+          "promise_type": "motion_led",
+          "motion_required": true,
+          "motion_delivered": true,
+          "quality_floor": "presentable",
+          "floor_met": true,
+          "runtime_swap_detected": false,
+          "render_runtime_used": "hyperframes",
+          "notes": "\u0648\u0639\u062f \u0627\u0644\u062a\u0633\u0644\u064a\u0645 \u0645\u062d\u0641\u0648\u0638: \u0627\u0644\u062d\u0631\u0643\u0629 \u0647\u064a \u0627\u0644\u0639\u0645\u0648\u062f \u0648\u0642\u062f \u0646\u064f\u0641\u0651\u0630\u062a \u2014 54 \u062d\u0631\u0643\u0629 \u0645\u0648\u0632\u0651\u0639\u0629 \u0639\u0644\u0649 \u062a\u0633\u0639 \u062a\u0631\u0627\u0643\u064a\u0628 \u0641\u0631\u0639\u064a\u0629\u060c \u0648\u0644\u0627 \u0644\u0642\u0637\u0629 \u0633\u0627\u0643\u0646\u0629. \u0645\u0627 \u0633\u0642\u0637 \u0647\u0648 \u0627\u0644\u062a\u0639\u0644\u064a\u0642 \u0627\u0644\u0635\u0648\u062a\u064a \u0648\u0647\u0648 \u0637\u0628\u0642\u0629 \u062b\u0627\u0646\u064a\u0629 \u0644\u0627 \u0627\u0644\u0639\u0645\u0648\u062f\u060c \u0648\u0633\u0642\u0648\u0637\u0647 \u0628\u0627\u0639\u062a\u0645\u0627\u062f \u0635\u0631\u064a\u062d \u0645\u0646 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645."
+        },
+        "subtitle_check": {
+          "subtitles_present": false,
+          "burned_in": false,
+          "timing_accurate": null,
+          "notes": "\u0645\u064f\u0633\u0642\u0637\u0629 \u0639\u0645\u062f\u0627\u064b (d-017): \u0644\u0627 \u0643\u0644\u0627\u0645 \u064a\u064f\u062a\u0631\u062c\u064e\u0645\u060c \u0648\u0627\u0644\u0646\u0635 \u0643\u0644\u0647 \u0645\u0639\u0631\u0648\u0636 \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0623\u0635\u0644\u0627\u064b. \u0645\u0637\u0644\u0628 \u00ab\u064a\u064f\u0641\u0647\u064e\u0645 \u0628\u0644\u0627 \u0635\u0648\u062a\u00bb \u0645\u062d\u0642\u064e\u0651\u0642 \u0628\u0628\u0646\u064a\u0629 \u0627\u0644\u0645\u0642\u0637\u0639 \u0644\u0627 \u0628\u0637\u0628\u0642\u0629 \u062a\u0631\u062c\u0645\u0629."
+        }
+      },
+      "issues_found": [],
+      "recommended_action": "present_to_user",
+      "metadata": {
+        "delivery_mode": "silent",
+        "render_time": "4m 40.7s \u00b7 1800 frames \u00b7 1 worker \u00b7 screenshot capture",
+        "measured_loudness": "Integrated -17.9 LUFS (target -18) \u00b7 LRA 2.6 LU \u00b7 peak -4.93 dBFS",
+        "automated_checks": {
+          "blackdetect": "none",
+          "silencedetect(-50dB/1.5s)": "none",
+          "hyperframes lint": "0 errors 0 warnings",
+          "hyperframes validate": "0 console errors \u00b7 20 text elements pass WCAG AA",
+          "hyperframes inspect": "0 layout issues across 9 samples"
+        },
+        "reverse_distinctness_review": "\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u062a\u0645\u064a\u0651\u0632 \u0627\u0644\u0639\u0643\u0633\u064a (art-direction \u00a76.3): \u0647\u0644 \u064a\u0645\u0643\u0646 \u0644\u0625\u0637\u0627\u0631 \u0648\u0627\u062d\u062f \u0623\u0646 \u064a\u0646\u062a\u0645\u064a \u0625\u0644\u0649 \u0641\u064a\u062f\u064a\u0648 \u062f\u0639\u0648\u064a \u0622\u062e\u0631\u061f \u0644\u0627. \u062b\u0645\u0627\u0646\u064a\u0629 \u0645\u0634\u0627\u0647\u062f \u0628\u062b\u0645\u0627\u0646\u064a\u0629 \u0645\u0648\u0627\u0636\u064a\u0639 \u0628\u0635\u0631\u064a\u0629 \u0645\u062a\u0645\u0627\u064a\u0632\u0629 \u2014 \u0627\u0644\u0641\u0631\u0627\u063a\u060c \u0627\u0644\u0622\u064a\u0629 \u062a\u064f\u0631\u0633\u0645\u060c \u0634\u0628\u0643\u0629 \u0627\u0632\u062f\u062d\u0627\u0645 \u062a\u0646\u0641\u0631\u062c\u060c \u0645\u0633\u0627\u0631 \u0645\u0646\u062d\u0631\u0641 \u0628\u062e\u0645\u0633 \u0646\u0642\u0627\u0637\u060c \u062d\u0631\u0641 \u0645\u0641\u0631\u064e\u0651\u063a \u064a\u064f\u0645\u0644\u0623\u060c \u0636\u0648\u0621 \u064a\u062a\u0631\u0627\u0643\u0645 \u0641\u064a \u0627\u0644\u062d\u0631\u0648\u0641\u060c \u0643\u0644\u0645\u062a\u0627\u0646 \u062a\u064f\u0648\u0632\u0646\u0627\u0646\u060c \u062b\u0645 \u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u0632\u062e\u0631\u0641\u064a\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629. \u0648\u0644\u0627 \u0648\u0627\u062d\u062f \u0645\u0646 \u0627\u0644\u0623\u0646\u0645\u0627\u0637 \u0627\u0644\u0645\u0631\u0641\u0648\u0636\u0629 \u0641\u064a \u00a77 \u062d\u0627\u0636\u0631: \u0644\u0627 \u0635\u0648\u0631\u0629 \u0645\u0633\u062c\u062f\u060c \u0644\u0627 \u0633\u0645\u0627\u0621 \u0633\u0627\u0643\u0646\u0629\u060c \u0644\u0627 \u062e\u0637 \u0627\u0641\u062a\u0631\u0627\u0636\u064a\u060c \u0644\u0627 \u0646\u0628\u0631\u0629 \u062a\u062e\u0648\u064a\u0641\u060c \u0644\u0627 \u0627\u062f\u0639\u0627\u0621 \u0631\u0642\u0645\u064a. \u0627\u0644\u062c\u0647\u0627\u0632 \u0627\u0644\u0645\u0645\u064a\u0632 \u0638\u0647\u0631 \u0645\u0631\u0629 \u0648\u0627\u062d\u062f\u0629 \u0641\u064a sc8 \u0643\u0645\u0627 \u064a\u0642\u0636\u064a bespoke-composition \u00a71.5.",
+        "scripture_integrity": "\u0643\u0644 \u0646\u0635 \u0642\u0631\u0622\u0646\u064a \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0645\u064f\u062a\u062d\u0642\u064e\u0651\u0642 \u0622\u0644\u064a\u0627\u064b \u0643\u0633\u0644\u0633\u0644\u0629 \u0641\u0631\u0639\u064a\u0629 \u062d\u0631\u0641\u064a\u0629 \u0645\u0646 research_brief (\u0627\u0644\u0645\u0635\u062f\u0631: api.alquran.cloud \u0631\u0633\u0645 \u0639\u062b\u0645\u0627\u0646\u064a) \u2014 \u0644\u0627 \u062d\u0631\u0641 \u0643\u064f\u062a\u0628 \u0645\u0646 \u0627\u0644\u0630\u0627\u0643\u0631\u0629 \u0648\u0644\u0627 \u0645\u064f\u0631\u0651\u0631 \u0625\u0644\u0649 \u0645\u0648\u0644\u0651\u062f \u0635\u0648\u0631. \u0627\u0644\u062d\u062f\u064a\u062b\u0627\u0646 \u0628\u0627\u0644\u0631\u0633\u0645 \u0627\u0644\u0625\u0645\u0644\u0627\u0626\u064a \u0645\u0639 \u062a\u062e\u0631\u064a\u062c\u0647\u0645\u0627 \u0638\u0627\u0647\u0631\u0627\u064b \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629.",
+        "open_risks": [
+          "\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0628\u0635\u0631\u064a\u0629 \u062a\u0645\u0651\u062a \u0639\u0644\u0649 \u0644\u0642\u0637\u0627\u062a \u062b\u0627\u0628\u062a\u0629 \u0648\u0625\u0637\u0627\u0631\u0627\u062a \u0645\u0633\u062a\u062e\u0631\u062c\u0629\u060c \u0644\u0627 \u0628\u0645\u0634\u0627\u0647\u062f\u0629 \u0645\u062a\u0635\u0644\u0629 \u2014 \u0625\u064a\u0642\u0627\u0639 \u0627\u0644\u0627\u0646\u062a\u0642\u0627\u0644\u0627\u062a \u0628\u064a\u0646 \u0627\u0644\u0645\u0634\u0627\u0647\u062f \u0644\u0645 \u064a\u064f\u0642\u064a\u064e\u0651\u0645 \u0625\u0644\u0627 \u0639\u0644\u0649 \u0627\u0644\u0648\u0631\u0642."
+        ]
+      }
+    }
+  },
+  "review": {
+    "success_criteria": [
+      {
+        "criterion": "Schema-valid render_report with output paths",
+        "result": "pass",
+        "evidence": "jsonschema.validate against schemas/artifacts/render_report.schema.json passed; outputs[0].path = projects/ahamiyat-alsalah/renders/final.mp4"
+      },
+      {
+        "criterion": "Output file exists and passes ffprobe validation",
+        "result": "pass",
+        "evidence": "ffprobe: 60.000s, 1080x1920, 30/1 fps, 1800 frames, h264 High yuv420p + aac 48kHz stereo, 5,156,475 bytes"
+      }
+    ],
+    "independent_verification": [
+      "ebur128: I -17.9 LUFS (target -18), LRA 2.6 LU, true peak -4.4 dBFS, no clipping",
+      "blackdetect: no matches",
+      "silencedetect (-50dB/1.5s): no matches - music bed continuous end to end",
+      "visual spot-check of 8 sampled frames + contact sheet: all scenes render, Arabic shaping correct, no broken overlays, text legible at 9:16"
+    ],
+    "runtime_promise": "hyperframes declared in edit_decisions.render_runtime; hyperframes used. No swap.",
+    "open_risks": [
+      "Motion reviewed on sampled stills and probes, not continuous playback; inter-frame judder would not be caught by this method."
+    ],
+    "discrepancies": [
+      "final_review.json records peak -4.93 dBFS (sample peak); this pass measured true peak -4.4 dBFS. Measurement-type difference, not a file change."
+    ]
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "total_reserved_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  },
+  "metadata": {
+    "style_playbook_declared": "custom (projects/ahamiyat-alsalah/art-direction.md) - a hand-written art direction, not a styles/ catalog playbook; the top-level field is left unset, matching the six earlier checkpoints of this project.",
+    "render_runtime": "hyperframes",
+    "composition_mode": "atelier",
+    "delivery_mode": "silent",
+    "render_time_seconds": 280.7,
+    "paid_api_calls_this_stage": 0,
+    "documented_retroactively": "Render completed 2026-11-18; the compose stage was documented and independently re-verified on 2026-11-22."
+  }
+}

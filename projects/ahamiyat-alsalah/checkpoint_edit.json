@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "project_id": "ahamiyat-alsalah",
+  "pipeline_type": "animated-explainer",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-11-18T16:26:32.800152+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "renderer_family": "animation-first",
+      "render_runtime": "hyperframes",
+      "composition_mode": "atelier",
+      "cuts": [
+        {
+          "id": "cut-1",
+          "source": "hyperframes:compositions/sc1.html",
+          "in_seconds": 0,
+          "out_seconds": 8,
+          "layer": "primary",
+          "transition_in": "fade",
+          "transition_out": "none",
+          "transition_duration": 0.0,
+          "reason": "\u0627\u0644\u0641\u0631\u0627\u063a \u2014 \u063a\u064a\u0627\u0628 \u0627\u0644\u0645\u0648\u0639\u062f \u0646\u0641\u0633\u0647"
+        },
+        {
+          "id": "cut-2",
+          "source": "hyperframes:compositions/sc2.html",
+          "in_seconds": 8,
+          "out_seconds": 16,
+          "layer": "primary",
+          "transition_in": "none",
+          "transition_out": "none",
+          "transition_duration": 0.0,
+          "reason": "\u0627\u0644\u062e\u0637 \u0627\u0644\u0645\u0631\u0633\u0648\u0645 \u2014 \u0627\u0644\u0622\u064a\u0629 \u0643\u062c\u0633\u0645 \u064a\u064f\u0631\u0633\u0645"
+        },
+        {
+          "id": "cut-3",
+          "source": "hyperframes:compositions/sc3.html",
+          "in_seconds": 16,
+          "out_seconds": 24,
+          "layer": "primary",
+          "transition_in": "none",
+          "transition_out": "none",
+          "transition_duration": 0.0,
+          "reason": "\u0634\u0628\u0643\u0629 \u0627\u0644\u0627\u0632\u062f\u062d\u0627\u0645 \u062a\u0646\u0641\u0631\u062c \u0623\u0645\u0627\u0645 \u0627\u0644\u0622\u064a\u0629"
+        },
+        {
+          "id": "cut-4",
+          "source": "hyperframes:compositions/sc4.html",
+          "in_seconds": 24,
+          "out_seconds": 32,
+          "layer": "primary",
+          "transition_in": "none",
+          "transition_out": "none",
+          "transition_duration": 0.0,
+          "reason": "\u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u0645\u0646\u062d\u0631\u0641 \u0628\u062e\u0645\u0633 \u0646\u0642\u0627\u0637 \u062a\u0635\u062d\u064a\u062d"
+        },
+        {
+          "id": "cut-5",
+          "source": "hyperframes:compositions/sc5.html",
+          "in_seconds": 32,
+          "out_seconds": 40,
+          "layer": "primary",
+          "transition_in": "none",
+          "transition_out": "none",
+          "transition_duration": 0.0,
+          "reason": "\u062d\u0631\u0641 \u0645\u0641\u0631\u064e\u0651\u063a \u064a\u064f\u0645\u0644\u0623 \u0645\u0646 \u062f\u0627\u062e\u0644\u0647"
+        },
+        {
+          "id": "cut-6",
+          "source": "hyperframes:compositions/sc6.html",
+          "in_seconds": 40,
+          "out_seconds": 50,
+          "layer": "primary",
+          "transition_in": "none",
+          "transition_out": "none",
+          "transition_duration": 0.0,
+          "reason": "\u0627\u0644\u0636\u0648\u0621 \u064a\u062a\u0631\u0627\u0643\u0645 \u062f\u0627\u062e\u0644 \u0627\u0644\u062d\u0631\u0648\u0641"
+        },
+        {
+          "id": "cut-7",
+          "source": "hyperframes:compositions/sc7.html",
+          "in_seconds": 50,
+          "out_seconds": 55,
+          "layer": "primary",
+          "transition_in": "none",
+          "transition_out": "none",
+          "transition_duration": 0.0,
+          "reason": "\u0643\u0644\u0645\u062a\u0627\u0646 \u0645\u062a\u0642\u0627\u0628\u0644\u062a\u0627\u0646 \u062a\u064f\u0648\u0632\u0646\u0627\u0646"
+        },
+        {
+          "id": "cut-8",
+          "source": "hyperframes:compositions/sc8.html",
+          "in_seconds": 55,
+          "out_seconds": 60,
+          "layer": "primary",
+          "transition_in": "none",
+          "transition_out": "fade",
+          "transition_duration": 0.0,
+          "reason": "\u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u2014 \u0627\u0644\u062c\u0647\u0627\u0632 \u0627\u0644\u0645\u0645\u064a\u0632 \u0644\u0623\u0648\u0644 \u0648\u0622\u062e\u0631 \u0645\u0631\u0629"
+        },
+        {
+          "id": "cut-rail",
+          "source": "hyperframes:compositions/rail.html",
+          "in_seconds": 8,
+          "out_seconds": 50,
+          "layer": "overlay",
+          "transition_in": "none",
+          "transition_out": "none",
+          "transition_duration": 0.0,
+          "reason": "\u0634\u0631\u064a\u0637 \u062a\u0642\u062f\u0651\u0645 \u0647\u0627\u0645\u0634\u064a \u0639\u0628\u0631 \u0627\u0644\u0645\u062d\u0637\u0627\u062a \u0627\u0644\u062e\u0645\u0633 \u0648\u062d\u062f\u0647\u0627. \u0639\u0646\u0635\u0631 \u0628\u0646\u0627\u0626\u064a \u0635\u0627\u0645\u062a\u060c \u0644\u064a\u0633 \u0627\u0644\u062c\u0647\u0627\u0632 \u0627\u0644\u0645\u0645\u064a\u0632 \u0648\u0644\u064a\u0633 \u0645\u0648\u0636\u0648\u0639\u0627\u064b \u0628\u0635\u0631\u064a\u0627\u064b \u0644\u0623\u064a \u0645\u0634\u0647\u062f."
+        }
+      ],
+      "audio": {
+        "music": {
+          "asset_id": "music-bed-60s",
+          "volume": 1.0,
+          "fade_in_seconds": 2.0,
+          "fade_out_seconds": 3.5
+        }
+      },
+      "subtitles": {
+        "enabled": false
+      },
+      "metadata": {
+        "delivery_mode": "silent",
+        "composition_architecture": "modular: index.html \u0631\u0642\u064a\u0642 (9 \u0641\u062a\u062d\u0627\u062a + \u0645\u0633\u0627\u0631 \u0635\u0648\u062a\u064a \u0648\u0627\u062d\u062f \u0641\u064a \u0627\u0644\u062c\u0630\u0631) + compositions/<scene>.html \u0644\u0643\u0644 \u0645\u0634\u0647\u062f. \u0627\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0623\u0648\u0644 \u0643\u0627\u0646 monolithic \u0641\u0631\u0641\u0636\u0647 lint \u0628\u0639\u0634\u0631 \u0645\u0644\u0627\u062d\u0638\u0627\u062a (nested_structure_needs_subcomposition \u00d7 9 + timeline_track_too_dense)\u060c \u0648 composition-patterns.md \u00abPick modular when\u00bb \u064a\u0646\u0637\u0628\u0642 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0645\u0642\u0637\u0639 \u0641\u064a \u0643\u0644 \u0633\u0637\u0631: \u062b\u0645\u0627\u0646\u064a\u0629 \u0642\u0637\u0648\u0639 \u0648\u0627\u0636\u062d\u0629\u060c \u0648\u0645\u0633\u0627\u0631 \u0635\u0648\u062a\u064a \u0645\u062a\u0635\u0644 \u0641\u0648\u0642 \u0645\u0642\u0627\u0637\u0639 \u0628\u0635\u0631\u064a\u0629 \u0645\u062a\u0639\u062f\u0651\u062f\u0629. \u0623\u064f\u0639\u064a\u062f \u0627\u0644\u0628\u0646\u0627\u0621 modular.",
+        "no_subtitles_reason": "\u0644\u0627 \u0643\u0644\u0627\u0645 \u064a\u064f\u062a\u0631\u062c\u064e\u0645 (d-017). \u0627\u0644\u0646\u0635 \u0643\u0644\u0647 \u0645\u0639\u0631\u0648\u0636 \u0639\u0644\u0649 \u0627\u0644\u0634\u0627\u0634\u0629 \u0623\u0635\u0644\u0627\u064b \u0641\u0627\u0644\u062a\u0631\u062c\u0645\u0629 \u062a\u0643\u0631\u0627\u0631 \u062d\u0631\u0641\u064a. \u0645\u062e\u0627\u0644\u0641\u0629 \u0645\u0642\u0635\u0648\u062f\u0629 \u0648\u0645\u0639\u0644\u0646\u0629 \u0644\u0642\u0627\u0639\u062f\u0629 edit-director \u00abSubtitles are mandatory for all explainer content\u00bb \u2014 \u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0645\u0643\u062a\u0648\u0628\u0629 \u0644\u0645\u0642\u0637\u0639 \u0646\u0627\u0637\u0642.",
+        "no_ducking_reason": "\u0644\u0627 \u062a\u0639\u0644\u064a\u0642 \u064a\u064f\u062e\u0641\u064e\u0636 \u0627\u0644\u0645\u0648\u0633\u064a\u0642\u0649 \u062a\u062d\u062a\u0647. \u0645\u0633\u0627\u0631 \u0635\u0648\u062a\u064a \u0648\u0627\u062d\u062f.",
+        "gates_run": {
+          "lint": "0 errors, 0 warnings",
+          "validate": "0 console errors, 20 text elements pass WCAG AA",
+          "inspect": "0 layout issues across 9 samples",
+          "snapshot_review": "\u0643\u0644 \u0627\u0644\u0645\u0634\u0627\u0647\u062f \u0627\u0644\u062b\u0645\u0627\u0646\u064a\u0629 \u0641\u064f\u062d\u0635\u062a \u0628\u0635\u0631\u064a\u0627\u064b \u0642\u0628\u0644 \u0627\u0644\u0625\u062e\u0631\u0627\u062c"
+        },
+        "arabic_shaping_verified": "\u0627\u0644\u0645\u062e\u0627\u0637\u0631\u0629 \u0627\u0644\u062a\u0646\u0641\u064a\u0630\u064a\u0629 \u0627\u0644\u0623\u0648\u0644\u0649 \u0627\u0644\u0645\u0639\u0644\u0646\u0629 \u0645\u0646\u0630 \u062e\u0637\u0629 \u0627\u0644\u0645\u0634\u0627\u0647\u062f \u2014 \u0635\u062d\u0629 \u062a\u0634\u0643\u064a\u0644 \u0627\u0644\u062d\u0631\u0648\u0641 \u0648\u0627\u062a\u0635\u0627\u0644\u0647\u0627 \u0648\u0627\u062a\u062c\u0627\u0647 RTL \u2014 \u0623\u064f\u063a\u0644\u0642\u062a \u0628\u0627\u0644\u0645\u0639\u0627\u064a\u0646\u0629: \u0627\u0644\u0644\u0642\u0637\u0627\u062a \u062a\u064f\u0638\u0647\u0631 \u0627\u062a\u0635\u0627\u0644\u0627\u064b \u0633\u0644\u064a\u0645\u0627\u064b \u0648\u062a\u0631\u0627\u0643\u0628\u0627\u064b \u0635\u062d\u064a\u062d\u0627\u064b \u0644\u0639\u0644\u0627\u0645\u0627\u062a \u0627\u0644\u0631\u0633\u0645 \u0627\u0644\u0639\u062b\u0645\u0627\u0646\u064a. \u0627\u0644\u0633\u0628\u0628 \u0627\u0644\u0628\u0646\u064a\u0648\u064a: \u0627\u0644\u0646\u0635 \u0646\u0635 \u062d\u0642\u064a\u0642\u064a \u0628\u062e\u0637 \u0645\u0636\u0645\u064e\u0651\u0646\u060c \u0644\u0627 \u0645\u0633\u0627\u0631\u0627\u062a SVG \u0645\u0633\u062a\u062e\u0631\u062c\u0629."
+      }
+    }
+  },
+  "review": {
+    "rounds": 1,
+    "verdict": "pass",
+    "findings": []
+  },
+  "cost_snapshot": {
+    "total_spent_usd": 0.0,
+    "total_reserved_usd": 0.0,
+    "budget_remaining_usd": 2.0
+  },
+  "metadata": {
+    "delivery_mode": "silent",
+    "render_runtime": "hyperframes"
+  }
+}

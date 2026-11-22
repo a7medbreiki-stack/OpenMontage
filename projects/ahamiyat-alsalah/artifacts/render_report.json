@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "render_grammar": "animation-first",
+  "render_time_seconds": 280.7,
+  "outputs": [
+    {
+      "path": "projects/ahamiyat-alsalah/renders/final.mp4",
+      "format": "mp4",
+      "codec": "h264",
+      "audio_codec": "aac",
+      "resolution": "1080x1920",
+      "fps": 30,
+      "duration_seconds": 60.0,
+      "file_size_bytes": 5156475,
+      "platform_target": "vertical-9x16"
+    }
+  ],
+  "slideshow_risk_score": {
+    "average": 0.1,
+    "verdict": "low — motion is continuous and native to each scene (text reveals, drawn chart path, rotating geometric figure, animated rail); no still image is held as a cut. blackdetect found no frozen black holds, and the 8 sampled frames show distinct in-scene motion states rather than static cards."
+  },
+  "decision_log_ref": "projects/ahamiyat-alsalah/artifacts/decision_log.json",
+  "final_review_ref": "projects/ahamiyat-alsalah/artifacts/final_review.json",
+  "verification_notes": [
+    "ffprobe: container mov,mp4,m4a,3gp,3g2,mj2 · 60.000000s · 688 kb/s · 5,156,475 bytes. Video h264 (High) yuv420p 1080x1920 @ 30/1 fps, 1800 frames (exact, 0.0% deviation from the 60s target). Audio aac (LC) 48000 Hz stereo fltp.",
+    "ebur128 (independent re-measure): Integrated -17.9 LUFS (target -18 LUFS, within 0.1 LU) · LRA 2.6 LU (low -19.7, high -17.1) · threshold -28.1 LUFS · true peak -4.4 dBFS. No clipping.",
+    "Peak discrepancy vs final_review.json: that artifact records 'peak -4.93 dBFS' (sample peak) while this pass measured true peak -4.4 dBFS. Both are far below 0 dBFS; the difference is the measurement type, not a change in the file.",
+    "blackdetect (d=0.1, pix_th=0.10): no matches — no black or near-black stretches anywhere in the 60s.",
+    "silencedetect (n=-50dB, d=1.5): no matches — the music bed is continuous end to end, consistent with the silent (no-narration) delivery mode in d-015/d-018.",
+    "Visual spot-check: 8 sampled frames in renders/.verify/ (00-07) plus the contact sheet reviewed. All 8 scenes render; Arabic shaping and ligatures correct in Uthmani script, naskh body, and the oversized 'ص' glyph; no broken overlays, no missing assets, text legible at 9:16. Partially-faded secondary lines in samples 03/04/06 are mid-transition states of the native text reveals, not defects.",
+    "Runtime promise preserved: edit_decisions.render_runtime = hyperframes and the render was produced by HyperFrames screenshot capture (1800 frames, 1 worker). No runtime swap.",
+    "Subtitles absent by design (d-017); no subtitle track expected or found."
+  ],
+  "warnings": [
+    "Review of motion quality was performed on sampled stills and the ffprobe/ebur128 probes, not on continuous playback. Inter-frame judder, if any, would not be caught by this method. Carried forward from final_review.json as the single open risk."
+  ],
+  "metadata": {
+    "project_id": "ahamiyat-alsalah",
+    "pipeline": "animated-explainer",
+    "render_runtime": "hyperframes",
+    "composition_mode": "atelier",
+    "renderer_family": "animation-first",
+    "delivery_mode": "silent",
+    "render_method": "screenshot capture · 1800 frames · 1 worker",
+    "render_log": "projects/ahamiyat-alsalah/renders/render.log",
+    "verification_frames": "projects/ahamiyat-alsalah/renders/.verify/",
+    "verified_at": "2026-11-22",
+    "verification_scope": "independent re-probe of the delivered file; not a transcription of the earlier review"
+  }
+}
